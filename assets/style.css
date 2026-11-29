@@ -1,19 +1,19 @@
 /* CGC Labs: engineering studio. Tokens and rationale: DESIGN.md. */
 :root {
-  /* Sanzo Wada combination 279: https://sanzo-wada.dmbk.io/combination/279 */
-  --canvas:#f7f4ed;
-  --white:#fdfbf6;
-  --soft:#e8e3d5;
-  --ink:#0d2b52;
-  --muted:#546376;
-  --line:#c0b490;
-  --accent:#f59994;
-  --accent-hover:#f9b5ad;
-  --sienna:#b85e00;
-  --sienna-ink:#995000;
-  --ink-hover:#173e69;
-  --inverse-muted:#c0b490;
-  --inverse-line:#82919c;
+  /* Sanzo Wada combination 140: https://sanzo-wada.dmbk.io/combination/140 */
+  --canvas:#f5f8fa;
+  --white:#ffffff;
+  --soft:#e3edf1;
+  --ink:#1b3644;
+  --muted:#4c6270;
+  --line:#a8bcc4;
+  --accent:#fa9442;
+  --accent-hover:#ffac6c;
+  --sienna:#008aa1;
+  --sienna-ink:#005568;
+  --ink-hover:#284e60;
+  --inverse-muted:#d6e4e8;
+  --inverse-line:#829fae;
   --display:'Cabinet Grotesk',Arial,sans-serif;
   --body:'General Sans',Arial,sans-serif;
 }
@@ -238,7 +238,7 @@ h4,.h4 {
   transition:box-shadow .2s;
 }
 .nav.scrolled {
-  box-shadow:0 4px 18px #0d2b5208;
+  box-shadow:0 4px 18px #1b364408;
 }
 .nav-inner {
   height:86px;
@@ -307,7 +307,7 @@ h4,.h4 {
   inset:0;
   z-index:39;
   pointer-events:none;
-  background:#0d2b5266;
+  background:#1b364466;
   opacity:0;
   transition:opacity .24s;
 }

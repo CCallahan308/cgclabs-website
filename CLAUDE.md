@@ -19,7 +19,7 @@ The library-level rules apply here in full: `../CLAUDE.md` (non-negotiables, bra
 - Copy: first person, founder-voiced, short sentences. No hype words, no emojis, no em dashes in any new copy.
 - Verified proof points only (see `../CLAUDE.md` #4). Prior employer stays "a rural Critical Access Hospital in the Midwestern US."
 - Prices: only the locked numbers on `analytics.html` ($8,500 diagnostic, $15,000/mo). No prices on other pages.
-- Follow DESIGN.md: Cabinet Grotesk and General Sans, forest ink, bright neutrals, lime contact panel, native workflow schematics, and restrained motion.
+- Follow DESIGN.md: Cabinet Grotesk and General Sans, slate ink, cool neutrals, amber contact panel, native workflow schematics, and restrained motion.
 
 ## Commands
 - Preview: `vercel dev --listen 8000` in this folder, which handles the clean routes in `vercel.json`.
