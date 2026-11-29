@@ -7,6 +7,9 @@ Run `vercel dev --listen 8000` in this folder and visit http://localhost:8000. P
 Edit the HTML files directly. After any copy edit, run the greps in TESTING.md (banned words, proof points, pricing). Keep sentences short; no em dashes.
 
 ## Deploy
+
+Production source: `CCallahan308/cgclabs-website`, branch `main`, Vercel project `cgclabs-website` (`prj_NMXWgMxgeZG8ur34kbn2sZnj0rwR`). The public domain is `cgclabs.org`. The separate `cgc-labs` React project is an older website-focused site; it is not the production source for this domain.
+
 Any static host:
 - **Vercel:** import the folder as a project, framework preset "Other", output directory `.`.
 - **Netlify:** drag the folder into Netlify Drop.

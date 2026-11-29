@@ -2,7 +2,7 @@
 
 The source of truth is DESIGN.md, implemented in assets/style.css. The October 22, 2026 full rebuild supersedes earlier paper, serif, and Brick styling rules.
 
-Use bright neutral surfaces, forest ink, and a restrained lime accent. Cabinet Grotesk provides display type; General Sans provides body and UI type through the official Fontshare API. Do not commit Fontshare binaries into this public repository.
+Use warm neutral surfaces, navy ink, cinnamon accents, and readable sienna interaction states. Cabinet Grotesk provides display type; General Sans provides body and UI type through the official Fontshare API. Do not commit Fontshare binaries into this public repository.
 
 Use the original stacked CGC / LABS logo from `assets/logo.png` in navigation, the mobile drawer, and footers. Keep its proportions and original artwork. The routing diagram is not the company logo.
 

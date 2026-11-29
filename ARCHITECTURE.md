@@ -11,7 +11,7 @@ One of four sibling site projects in the CGC Labs library (with `measuremap-mark
 
 ## Boundaries
 - Copy and claims are governed by the library `../CLAUDE.md` non-negotiables. This repo's code never overrides those.
-- This site does not host MeasureMap product copy; that stays on the MeasureMap site. MeasureMap is referenced on the analytics page only as the bundled proprietary registry.
+- MeasureMap has a concise homepage introduction and direct navigation links. Detailed product, deployment, and licensing copy stays on the MeasureMap site. The analytics page retains its bundled proprietary registry offer.
 
 ## Ownership
 Solo operator (founder) owns content decisions; agents edit files under the guardrails above.

@@ -10,9 +10,9 @@ Brand identity: retain the original stacked CGC / LABS artwork in `assets/logo.p
 
 ## Tokens
 
-- Canvas `#f6f8f4`; white `#ffffff`; soft surface `#eaf0e9`.
-- Forest ink `#142b24`; secondary ink `#526259`; rules `#d3ddd4`.
-- Lime `#d5f36b`, used for action, a routing node, and one accent word.
+- Wada combination 279: https://sanzo-wada.dmbk.io/combination/279. Canvas `#f7f4ed`; raised surface `#fdfbf6`; soft Ecru tint `#e8e3d5`.
+- Dark Tyrian Blue ink `#0d2b52`; secondary ink `#546376`; Ecru rules `#c0b490`.
+- Vinaceous Cinnamon `#f59994` for action, routing nodes, and one accent word. Raw Sienna `#b85e00` for diagram details; darkened Sienna `#995000` for readable links and focus.
 - Display: Cabinet Grotesk 800. Body: General Sans 400/500/600. System sans fallbacks. Tabular figures for evidence.
 - Official Fontshare CSS with `display=swap`. Fonts are not redistributed in this public repository. License: https://www.fontshare.com/licenses/itf-ffl.
 - Home H1 clamp 56-96px, section headings 36-56px, body 16-19px, supporting proof and contact text 14px, schematic labels 11-12px. Short line lengths, tight display leading, and display tracking of -0.035em.
@@ -23,7 +23,7 @@ Brand identity: retain the original stacked CGC / LABS artwork in `assets/logo.p
 
 Home: split hero and routing artwork, prior-work evidence strip, asymmetric service directory, three delivery steps, founder introduction, concise contact panel. Service pages: distinct schematic, deliverable rows, relevant evidence, contact. Analytics retains its engagement terms. Legal pages use a readable text column.
 
-Navigation has three service choices and one lime email action. Preserve clean routes, metadata, bookmarks, and accessible dialog behavior. A selectable fallback email and copy action accompany the initial inquiry; the address and reply guidance also accompany the closing action. Copy feedback includes manual-copy guidance when clipboard access fails. Touch targets are at least 44px. No content waits for entrance animation. Footer headings use level two with a compact visual class.
+Navigation has three service choices and one cinnamon email action. Preserve clean routes, metadata, bookmarks, and accessible dialog behavior. A selectable fallback email and copy action accompany the initial inquiry; the address and reply guidance also accompany the closing action. Copy feedback includes manual-copy guidance when clipboard access fails. Touch targets are at least 44px. No content waits for entrance animation. Footer headings use level two with a compact visual class.
 
 ## Motion and responsive behavior
 

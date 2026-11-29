@@ -97,6 +97,17 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
   }
 });
 
+test("homepage retains contract data engineering, BI, and the MeasureMap product", () => {
+  const html = read("index.html");
+  const text = visibleText(html);
+  assert.match(text, /contract data engineer and BI analyst/i);
+  assert.match(text, /pipelines/i);
+  assert.match(text, /MeasureMap/);
+  assert.match(html, /class="feature-service" href="\/data-engineering"/);
+  assert.match(html, /href="https:\/\/measuremap\.cgclabs\.org\/"/);
+  assert.match(text, /metric definitions, owners, formulas, and source references/i);
+});
+
 test("historical outcome figures retain their original work context", () => {
   for (const page of ["index.html", "data-engineering.html"]) {
     assert.doesNotMatch(visibleText(read(page)), /\b(?:4\s*(?:years?|yr)|four years)\b/i);

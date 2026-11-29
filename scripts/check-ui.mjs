@@ -337,7 +337,7 @@ for (const file of pages) {
     }
     assert.equal([...html.matchAll(/<h2 class="footer-heading">(?:Services|About)<\/h2>/g)].length, 2, `${file}: footer heading structure changed`);
     assert.doesNotMatch(html, /<h6\b/);
-    assert.match(html, /assets\/style\.css\?v=20261128-visual-1/);
+    assert.match(html, /assets\/style\.css\?v=20261129-wada-279/);
     assert.match(html, /assets\/site\.js\?v=20261128-visual-1/);
     if (file !== "privacy.html" && file !== "cookies.html") {
       const fallback = html.match(/<div class="email-fallback">([\s\S]*?)<\/div>/)?.[1];
