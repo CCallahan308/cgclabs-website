@@ -9,8 +9,8 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const source = readFileSync(resolve(root, "assets/site.js"), "utf8");
 const pages = ["index.html", "data-engineering.html", "analytics.html", "website.html", "privacy.html", "cookies.html"];
 
-// Only the DOM behavior used by the drawer is modeled. Live browser checks must
-// also verify layout, the native Tab order, and actual inert behavior.
+// Drawer and clipboard UI behavior are modeled. Live browser checks must also
+// verify layout, native Tab order, actual inert behavior, and clipboard permission.
 class Element {
   constructor(tagName, classes = "", attributes = {}) {
     this.tagName = tagName.toUpperCase();
@@ -93,7 +93,7 @@ class Element {
   getClientRects() { return this.hidden ? [] : [{}]; }
 }
 
-function fixture({ activePage = false } = {}) {
+function fixture({ activePage = false, email = false, clipboard, emailHref = "mailto:christian.g.callahan@gmail.com?subject=Project" } = {}) {
   const document = new Element("document");
   const body = new Element("body");
   const header = new Element("header", "nav");
@@ -109,6 +109,12 @@ function fixture({ activePage = false } = {}) {
   const last = new Element("a", "btn", { href: "mailto:christian.g.callahan@gmail.com" });
   const main = new Element("main");
   const backgroundLink = new Element("a", "", { href: "/analytics" });
+  const emailFallback = new Element("div", "email-fallback");
+  const emailLink = new Element("a", "", { href: emailHref });
+  const emailCopy = new Element("button", "email-copy", { type: "button" });
+  const emailStatus = new Element("span", "email-copy-status", { role: "status" });
+  emailLink.textContent = "christian.g.callahan@gmail.com";
+  emailCopy.hidden = true;
   const existingInert = new Element("section");
   existingInert.inert = true;
   drawer.inert = true;
@@ -120,6 +126,10 @@ function fixture({ activePage = false } = {}) {
   }
   drawer.append(first, close, service, last);
   main.append(backgroundLink);
+  if (email) {
+    emailFallback.append(emailLink, emailCopy, emailStatus);
+    main.append(emailFallback);
+  }
   body.append(header, scrim, drawer, main, existingInert);
   document.append(body);
   document.body = body;
@@ -134,9 +144,10 @@ function fixture({ activePage = false } = {}) {
     matchMedia: (query) => query.includes("min-width") ? desktop : { matches: true },
     addEventListener: (name, handler) => windowListeners.set(name, handler),
   };
-  runInNewContext(source, { window, document, HTMLElement: Element, console }, { filename: "assets/site.js", timeout: 1000 });
+  runInNewContext(source, { window, document, navigator: { clipboard }, HTMLElement: Element, console }, { filename: "assets/site.js", timeout: 1000 });
   return {
     document, body, header, logo, activeLink, trigger, scrim, drawer, first, close, service, last, main, backgroundLink, existingInert,
+    emailFallback, emailLink, emailCopy, emailStatus,
     key: (key, shiftKey = false) => document.dispatch("keydown", { key, shiftKey }),
     resize: () => {
       desktop.matches = true;
@@ -234,6 +245,74 @@ test("Escape and Tab leave background focus alone while the menu is closed", () 
   assert.equal(ui.document.activeElement, ui.backgroundLink);
 });
 
+function clickCopy(ui) {
+  const handler = ui.emailCopy.listeners.get("click")?.[0];
+  assert.ok(handler, "Copy handler is missing");
+  return handler();
+}
+
+test("copying email uses the visible link address and announces success", async () => {
+  const copied = [];
+  const ui = fixture({ email: true, clipboard: { writeText: async (value) => copied.push(value) } });
+  assert.equal(ui.emailCopy.hidden, false);
+  await clickCopy(ui);
+  assert.deepEqual(copied, [ui.emailLink.textContent]);
+  assert.equal(ui.emailStatus.textContent, "Email address copied.");
+  assert.equal(ui.emailCopy.disabled, false);
+});
+
+test("missing clipboard access gives manual-copy guidance and keeps the address", async () => {
+  const ui = fixture({ email: true });
+  await clickCopy(ui);
+  assert.equal(ui.emailStatus.textContent, "Select the email address and copy it manually.");
+  assert.equal(ui.emailLink.textContent, "christian.g.callahan@gmail.com");
+  assert.equal(ui.emailCopy.disabled, false);
+});
+
+test("clipboard rejection gives manual-copy guidance and permits retry", async () => {
+  let calls = 0;
+  const ui = fixture({ email: true, clipboard: { writeText: async () => {
+    calls += 1;
+    if (calls === 1) throw new Error("Clipboard denied");
+  } } });
+  await clickCopy(ui);
+  assert.equal(ui.emailStatus.textContent, "Select the email address and copy it manually.");
+  assert.equal(ui.emailCopy.disabled, false);
+  await clickCopy(ui);
+  assert.equal(calls, 2);
+  assert.equal(ui.emailStatus.textContent, "Email address copied.");
+});
+
+test("repeated copy requests do not overlap an in-flight clipboard write", async () => {
+  let calls = 0;
+  let finish;
+  const ui = fixture({ email: true, clipboard: { writeText: () => {
+    calls += 1;
+    return new Promise((resolve) => { finish = resolve; });
+  } } });
+  const pending = clickCopy(ui);
+  assert.equal(ui.emailCopy.disabled, true);
+  await clickCopy(ui);
+  assert.equal(calls, 1);
+  finish();
+  await pending;
+  assert.equal(ui.emailCopy.disabled, false);
+  assert.equal(ui.emailStatus.textContent, "Email address copied.");
+});
+
+test("invalid email markup does not expose a nonfunctional copy button", () => {
+  const ui = fixture({ email: true, emailHref: "mailto:not-an-email" });
+  assert.equal(ui.emailCopy.hidden, true);
+  assert.equal(ui.emailCopy.listeners.has("click"), false);
+});
+
+test("pages without email fallback markup initialize the existing navigation", () => {
+  const ui = fixture();
+  assert.equal(ui.emailCopy.listeners.has("click"), false);
+  ui.trigger.dispatch("click");
+  assert.equal(ui.drawer.inert, false);
+});
+
 for (const file of pages) {
   test(`${file}: dialog is closed before scripts run and inquiry links describe email`, () => {
     const html = readFileSync(resolve(root, file), "utf8");
@@ -255,6 +334,17 @@ for (const file of pages) {
       const body = url.searchParams.get("body");
       assert.ok(body, `${file}: email prompts missing`);
       for (const prompt of ["Sources:", "Goal:", "Timeline:"]) assert.ok(body.includes(prompt), `${file}: ${prompt} prompt missing`);
+    }
+    assert.equal([...html.matchAll(/<h2 class="footer-heading">(?:Services|About)<\/h2>/g)].length, 2, `${file}: footer heading structure changed`);
+    assert.doesNotMatch(html, /<h6\b/);
+    assert.match(html, /assets\/style\.css\?v=20261128-visual-1/);
+    assert.match(html, /assets\/site\.js\?v=20261128-visual-1/);
+    if (file !== "privacy.html" && file !== "cookies.html") {
+      const fallback = html.match(/<div class="email-fallback">([\s\S]*?)<\/div>/)?.[1];
+      assert.ok(fallback, `${file}: static email fallback missing`);
+      assert.match(fallback, /<a href="mailto:[^"]+">christian\.g\.callahan@gmail\.com<\/a>/);
+      assert.match(fallback, /<button[^>]+\bhidden>Copy email<\/button>/);
+      assert.match(fallback, /role="status" aria-live="polite"/);
     }
   });
 }

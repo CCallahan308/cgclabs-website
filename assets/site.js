@@ -94,6 +94,35 @@
     });
   }
 
+  /* The address remains selectable without JavaScript or clipboard access. */
+  var emailFallback = document.querySelector(".email-fallback");
+  if (emailFallback) {
+    var emailLink = emailFallback.querySelector("a");
+    var emailCopy = emailFallback.querySelector(".email-copy");
+    var emailStatus = emailFallback.querySelector(".email-copy-status");
+    var emailHref = emailLink && emailLink.getAttribute("href");
+    var emailAddress = emailHref && emailHref.indexOf("mailto:") === 0 ? emailHref.slice(7).split("?")[0] : "";
+    if (emailCopy && emailStatus && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailAddress)) {
+      emailCopy.addEventListener("click", async function () {
+        if (emailCopy.disabled) return;
+        emailCopy.disabled = true;
+        try {
+          if (typeof navigator === "undefined" || !navigator.clipboard || typeof navigator.clipboard.writeText !== "function") {
+            emailStatus.textContent = "Select the email address and copy it manually.";
+            return;
+          }
+          await navigator.clipboard.writeText(emailAddress);
+          emailStatus.textContent = "Email address copied.";
+        } catch {
+          emailStatus.textContent = "Select the email address and copy it manually.";
+        } finally {
+          emailCopy.disabled = false;
+        }
+      });
+      emailCopy.hidden = false;
+    }
+  }
+
   /* Footer year */
   var year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());

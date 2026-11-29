@@ -15,7 +15,7 @@ Brand identity: retain the original stacked CGC / LABS artwork in `assets/logo.p
 - Lime `#d5f36b`, used for action, a routing node, and one accent word.
 - Display: Cabinet Grotesk 800. Body: General Sans 400/500/600. System sans fallbacks. Tabular figures for evidence.
 - Official Fontshare CSS with `display=swap`. Fonts are not redistributed in this public repository. License: https://www.fontshare.com/licenses/itf-ffl.
-- H1 clamp 56-100px, H2 36-64px, body 16-19px, labels 11-12px. Short line lengths, tight display leading.
+- Home H1 clamp 56-96px, section headings 36-56px, body 16-19px, supporting proof and contact text 14px, schematic labels 11-12px. Short line lengths, tight display leading, and display tracking of -0.035em.
 - Container 1280px maximum; 48px desktop gutters, 24px tablet, 20px mobile. Sections 72-96px desktop and 52-64px mobile.
 - Square composition edges; 4px buttons; rounded nodes only where the diagram needs them.
 
@@ -23,13 +23,13 @@ Brand identity: retain the original stacked CGC / LABS artwork in `assets/logo.p
 
 Home: split hero and routing artwork, prior-work evidence strip, asymmetric service directory, three delivery steps, founder introduction, concise contact panel. Service pages: distinct schematic, deliverable rows, relevant evidence, contact. Analytics retains its engagement terms. Legal pages use a readable text column.
 
-Navigation has three service choices and one email action. Preserve clean routes, metadata, bookmarks, and accessible dialog behavior. A fallback email and reply guidance accompany the closing action. Touch targets are at least 44px. No content waits for entrance animation.
+Navigation has three service choices and one lime email action. Preserve clean routes, metadata, bookmarks, and accessible dialog behavior. A selectable fallback email and copy action accompany the initial inquiry; the address and reply guidance also accompany the closing action. Copy feedback includes manual-copy guidance when clipboard access fails. Touch targets are at least 44px. No content waits for entrance animation. Footer headings use level two with a compact visual class.
 
 ## Motion and responsive behavior
 
 Restrained 180-240ms interaction transitions. One small routing marker animates inside the hero artwork. Disable animation and smooth scrolling under reduced motion. No count-up numbers, custom scroll engine, or particle effects.
 
-At 900px navigation changes to a modal drawer. Tablet heroes stack. On phones service rows, proof, steps, and contact stack. No fixed desktop canvas or clipped content.
+At 900px navigation changes to a modal drawer. Tablet service heroes stack; the home hero keeps its two-column composition. On phones the home hero reads as copy, prior-work evidence, then schematic. Proof labels sit below values. Service rows, steps, and contact stack. Below 360px, metrics and pricing use compact type and padding so they fit the viewport. No fixed desktop canvas or clipped content.
 
 ## References and review
 
