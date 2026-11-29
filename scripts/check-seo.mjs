@@ -98,10 +98,12 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
 });
 
 test("historical outcome figures retain their original work context", () => {
+  for (const page of ["index.html", "data-engineering.html"]) {
+    assert.doesNotMatch(visibleText(read(page)), /\b(?:4\s*(?:years?|yr)|four years)\b/i);
+  }
   const engineering = visibleText(read("data-engineering.html"));
   assert.match(engineering, /a rural Critical Access Hospital in the Midwestern US/i);
   assert.match(engineering, /\b200\s*\+/);
-  assert.match(engineering, /\b(?:4\s*(?:years?|yr)|four years)\b/i);
   assert.match(engineering, /\b(?:0|zero)\s+missed\b/i);
   assert.match(engineering, /Veradigm/i);
   assert.match(engineering, /Paragon/i);
