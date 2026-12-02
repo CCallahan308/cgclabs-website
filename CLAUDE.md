@@ -10,6 +10,7 @@ The library-level rules apply here in full: `../CLAUDE.md` (non-negotiables, bra
 
 ## Files
 - `index.html`, `analytics.html`, `website.html`, `data-engineering.html`: pages
+- `hire-a-data-engineer.html`, `healthcare-data-engineering.html`, `rural-hospital-analytics.html`: SEO service pages (December 2026)
 - `assets/style.css`: all current design tokens and components; see DESIGN.md
 - `assets/site.js`: mobile nav drawer and nav scroll state
 - `assets/favicon.svg`
@@ -18,7 +19,7 @@ The library-level rules apply here in full: `../CLAUDE.md` (non-negotiables, bra
 - Current contact email: `christian.g.callahan@gmail.com`. Use it in displayed addresses, every mailto link, and organization structured data until the user requests another change.
 - Copy: first person, founder-voiced, short sentences. No hype words, no emojis, no em dashes in any new copy.
 - Verified proof points only (see `../CLAUDE.md` #4). Prior employer stays "a rural Critical Access Hospital in the Midwestern US."
-- Prices: only the locked numbers on `analytics.html` ($8,500 diagnostic, $15,000/mo). No prices on other pages.
+- Prices: only the locked numbers on `analytics.html` ($8,500 diagnostic, $15,000/mo). The three SEO service pages (`hire-a-data-engineer.html`, `healthcare-data-engineering.html`, `rural-hospital-analytics.html`) repeat those same two prices on request of the owner. No other prices anywhere.
 - Follow DESIGN.md: Cabinet Grotesk and General Sans, slate ink, cool neutrals, amber contact panel, native workflow schematics, and restrained motion.
 
 ## Commands

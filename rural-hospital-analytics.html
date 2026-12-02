@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rural Hospital Analytics &amp; KPI Reporting | CGC Labs</title>
+<meta name="description" content="Analytics for rural and Critical Access Hospitals: KPI definitions, automated reports, and dashboards from a former in-house hospital BI analyst.">
+<link rel="canonical" href="https://cgclabs.org/rural-hospital-analytics">
+<meta property="og:title" content="Rural Hospital Analytics &amp; KPI Reporting | CGC Labs">
+<meta property="og:description" content="Analytics for rural and Critical Access Hospitals: KPI definitions, automated reports, and dashboards from a former in-house hospital BI analyst.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cgclabs.org/rural-hospital-analytics">
+<meta property="og:site_name" content="CGC Labs">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://cgclabs.org/assets/logo.png">
+<meta property="og:image:width" content="314">
+<meta property="og:image:height" content="160">
+<meta property="og:image:alt" content="CGC Labs">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Rural Hospital Analytics &amp; KPI Reporting | CGC Labs">
+<meta name="twitter:description" content="Analytics for rural and Critical Access Hospitals: KPI definitions, automated reports, and dashboards from a former in-house hospital BI analyst.">
+<meta name="twitter:image" content="https://cgclabs.org/assets/logo.png">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261022-2">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800&amp;display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&amp;display=swap">
+<link rel="stylesheet" href="/assets/style.css?v=20261129-wada-140">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cgclabs.org/#organization",
+      "name": "CGC Labs",
+      "legalName": "CGC Ventures Holdings LLC",
+      "url": "https://cgclabs.org/",
+      "email": "christian.g.callahan@gmail.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cgclabs.org/assets/logo.png",
+        "width": 314,
+        "height": 160
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cgclabs.org/#website",
+      "name": "CGC Labs",
+      "url": "https://cgclabs.org/",
+      "publisher": {
+        "@id": "https://cgclabs.org/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cgclabs.org/rural-hospital-analytics#webpage",
+      "name": "Rural Hospital Analytics & KPI Reporting | CGC Labs",
+      "url": "https://cgclabs.org/rural-hospital-analytics",
+      "description": "Analytics for rural and Critical Access Hospitals: KPI definitions, automated reports, and dashboards from a former in-house hospital BI analyst.",
+      "isPartOf": {
+        "@id": "https://cgclabs.org/#website"
+      },
+      "publisher": {
+        "@id": "https://cgclabs.org/#organization"
+      },
+      "inLanguage": "en-US",
+      "mainEntity": {
+        "@id": "https://cgclabs.org/rural-hospital-analytics#service"
+      },
+      "breadcrumb": {
+        "@id": "https://cgclabs.org/rural-hospital-analytics#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://cgclabs.org/rural-hospital-analytics#service",
+      "name": "Rural hospital analytics",
+      "serviceType": "Healthcare analytics consulting",
+      "description": "KPI definitions, automated recurring reports, dashboards, and diagnostic analysis for rural and Critical Access Hospitals.",
+      "url": "https://cgclabs.org/rural-hospital-analytics",
+      "provider": {
+        "@id": "https://cgclabs.org/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://cgclabs.org/rural-hospital-analytics#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "CGC Labs",
+          "item": "https://cgclabs.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rural hospital analytics",
+          "item": "https://cgclabs.org/rural-hospital-analytics"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cgclabs.org/rural-hospital-analytics#faq",
+      "url": "https://cgclabs.org/rural-hospital-analytics",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a Critical Access Hospital?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Critical Access Hospital is a small rural hospital with a federal Medicare designation. My in-house BI experience comes from working at one in the Midwestern US."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which KPIs do you work on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You choose the measures that matter to your hospital. In my prior role, I worked on patient experience results, including Net Promoter Score and HCAHPS, and on the automated reports and submissions the hospital had to produce on schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this different from a vendor implementation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In my prior role, custom reporting replaced a $150,000 vendor implementation and saved $10,000 a year. You keep the model and queries, and you can see how each number is calculated."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 30-Day Diagnostic is $8,500 and is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month, with no initiation fee, a one-month initial term, then month-to-month with 30 days notice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need MeasureMap?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. MeasureMap is my self-hosted KPI registry for metric definitions. It is included with the retainer at no separate fee, and standalone licenses are listed on the MeasureMap site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I send first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send the metric or report you need to trust, where the data lives, and your timeline. I'll reply within one business day."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="text/plain" href="https://cgclabs.org/llms.txt" title="LLM-readable site summary">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="/" aria-label="CGC Labs, home"><img src="/assets/logo.png" width="314" height="160" alt="CGC Labs"></a>
+    <ul class="nav-links">
+      <li><a href="/data-engineering">Data engineering</a></li>
+      <li><a href="/analytics">Analytics</a></li>
+      <li><a href="/website">Websites</a></li>
+      <li><a href="https://measuremap.cgclabs.org/">MeasureMap</a></li>
+    </ul>
+    <a class="btn btn-primary nav-cta" href="mailto:christian.g.callahan@gmail.com?subject=Rural%20hospital%20analytics%20inquiry&amp;body=Sources%3A%0D%0A%0D%0AGoal%3A%0D%0A%0D%0ATimeline%3A%0D%0A">Email your question</a>
+    <button class="hamburger" aria-expanded="false" aria-controls="drawer" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-label="Menu" inert aria-hidden="true">
+  <div class="drawer-head">
+    <a class="logo" href="/"><img src="/assets/logo.png" width="314" height="160" alt="CGC Labs"></a>
+    <button class="drawer-close" aria-label="Close menu">&times;</button>
+  </div>
+  <ul class="drawer-links">
+    <li><a href="/data-engineering">Data engineering</a></li>
+    <li><a href="/analytics">Analytics</a></li>
+    <li><a href="/website">Websites</a></li>
+    <li><a href="https://measuremap.cgclabs.org/">MeasureMap</a></li>
+  </ul>
+  <div class="drawer-cta">
+    <a class="btn btn-primary" href="mailto:christian.g.callahan@gmail.com?subject=Rural%20hospital%20analytics%20inquiry&amp;body=Sources%3A%0D%0A%0D%0AGoal%3A%0D%0A%0D%0ATimeline%3A%0D%0A">Email your question</a>
+  <p class="drawer-note">Independent data engineering.<br>For organizations of every size.</p>
+</div>
+</aside>
+
+<main id="main">
+  <section class="service-hero">
+    <div class="container">
+      <div class="service-top"><span class="eyebrow">Rural hospital analytics</span></div>
+      <div class="service-hero-grid">
+        <div>
+          <h1>Rural hospital analytics.<br>Metrics you can trace.</h1>
+          <p class="lead">I build the reports, dashboards, and metric definitions that a small hospital team can run. I learned the job as the in-house BI analyst at a rural Critical Access Hospital.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:christian.g.callahan@gmail.com?subject=Rural%20hospital%20analytics%20inquiry&amp;body=Sources%3A%0D%0A%0D%0AGoal%3A%0D%0A%0D%0ATimeline%3A%0D%0A">Email your question <span aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn-text" href="#proof">See in-house results <span aria-hidden="true">&darr;</span></a>
+          </div>
+          <p class="reply-note">Send the metric you need to trust. I'll reply within one business day.</p>
+          <div class="email-fallback">
+            <a href="mailto:christian.g.callahan@gmail.com?subject=Rural%20hospital%20analytics%20inquiry&amp;body=Sources%3A%0D%0A%0D%0AGoal%3A%0D%0A%0D%0ATimeline%3A%0D%0A">christian.g.callahan@gmail.com</a>
+            <button class="email-copy" type="button" aria-describedby="email-copy-status" hidden>Copy email</button>
+            <span id="email-copy-status" class="email-copy-status" role="status" aria-live="polite" aria-atomic="true"></span>
+          </div>
+        </div>
+        <div class="service-art">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="rural-title rural-desc">
+            <title id="rural-title">A metric with an owner, a formula, and a source</title>
+            <desc id="rural-desc">A table row shows one metric with its owner and its source system, so anyone can trace the number.</desc>
+            <rect x="12" y="22" width="536" height="316" rx="28" fill="var(--soft)"/>
+            <rect x="60" y="62" width="440" height="236" rx="4" fill="var(--white)" stroke="var(--ink)" stroke-width="2"/>
+            <rect x="61" y="123" width="438" height="58" fill="var(--accent)"/>
+            <path d="M60 123H500M60 181H500M60 239H500M207 62V298M354 62V298" fill="none" stroke="var(--ink)" stroke-width="2"/>
+            <text x="133" y="102" text-anchor="middle" fill="var(--ink)" font-size="22" font-weight="600">Metric</text>
+            <text x="280" y="102" text-anchor="middle" fill="var(--ink)" font-size="22" font-weight="600">Owner</text>
+            <text x="427" y="102" text-anchor="middle" fill="var(--ink)" font-size="22" font-weight="600">Source</text>
+            <path d="M84 152h98M231 152h98M378 152h98M84 210h70M231 210h82M378 210h56M84 268h86M231 268h60M378 268h90" stroke="var(--ink)" stroke-width="3"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="problem">
+    <div class="container">
+      <div class="section-intro"><span class="eyebrow">The problem</span><h2>A small team<br>owns every report.</h2>
+        <p>A Critical Access Hospital is a small rural hospital with a federal Medicare designation. Its analytics team is often one person or a few. The same people build the dashboard, answer the board's question, and meet the submission deadline.</p>
+        <p>Three problems are common in small teams. Reports are rebuilt by hand each cycle, so one absence stops them. Metrics are defined in someone's head, so two people calculate the same measure two ways. And a vendor implementation can cost far more than the question needed.</p>
+        <p>The fix is not a bigger tool. It is a metric with a written definition, a pipeline that builds the report the same way every time, and a person who can trace any number back to its source.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="deliver">
+    <div class="container">
+      <div class="section-intro"><span class="eyebrow">What you receive</span><h2>Follow the metric<br>back to the data.</h2>
+      </div>
+      <div class="deliverable-list">
+        <article class="deliverable"><span class="item-number">01</span><h3>Written KPI definitions</h3><p>I record a definition, owner, formula, and source for each metric. Your team can check how a number is calculated. <a href="https://measuremap.cgclabs.org/">MeasureMap</a>, my KPI registry, is included with the retainer.</p></article>
+        <article class="deliverable"><span class="item-number">02</span><h3>Automated recurring reports</h3><p>I build the data pipelines and automated reporting behind your reports and submissions, including Tableau Server work. You keep the model and queries.</p></article>
+        <article class="deliverable"><span class="item-number">03</span><h3>Executive dashboards</h3><p>I build views for operations, finance, and patient experience. Check changes by team and date to focus your next question.</p></article>
+        <article class="deliverable"><span class="item-number">04</span><h3>Patient experience reporting</h3><p>In my prior role, my survey analysis informed changes to two discharge touchpoints. I build the reporting that lets your team review survey results by team and date.</p></article>
+        <article class="deliverable"><span class="item-number">05</span><h3>Diagnostic analysis</h3><p>I test the proposed intervention against your data. Use the findings to decide whether a larger build is justified.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="definitions">
+    <div class="container">
+      <div class="section-intro"><span class="eyebrow">Metric governance</span><h2>What a usable<br>definition names.</h2>
+      </div>
+      <div class="split-note"><h3>The measure itself</h3><div><p>The name, the population counted, the units, the reporting period, and the time zone. Say who is in and who is out.</p></div></div>
+      <div class="split-note"><h3>The calculation</h3><div><p>The formula, the input fields, how duplicates are handled, how missing values are treated, and what happens when the denominator is zero.</p></div></div>
+      <div class="split-note"><h3>The accountable owner</h3><div><p>The person who maintains the definition, the source system the data comes from, and the report that consumes it. This list follows the <a href="https://measuremap.cgclabs.org/kpi-definitions">KPI and data definitions guide</a> on the MeasureMap site, which also offers a <a href="https://measuremap.cgclabs.org/docs">ten-field CSV template</a>.</p></div></div>
+    </div>
+  </section>
+
+  <section class="section method-section" id="how">
+    <div class="container">
+      <div class="section-intro"><span class="eyebrow">How it works</span><h2>Start with one question.<br>Decide what comes next.</h2>
+      </div>
+      <div class="step-grid">
+        <article class="step"><span class="item-number">01</span><h3>Diagnose it.</h3><p>Start with one specific business question. The 30-Day Diagnostic ends in a written brief on the problem, the proposed intervention, the cost, and the evidence your data supports.</p></article>
+        <article class="step"><span class="item-number">02</span><h3>Build it.</h3><p>If a build is justified, I define the measures with you before building the views. Balanced Scorecard, CRISP-DM, and Parmenter's measure discipline guide the work.</p></article>
+        <article class="step"><span class="item-number">03</span><h3>Keep it running.</h3><p>The retainer covers ongoing dashboard and analysis work, with metric governance and MeasureMap included.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-intro"><span class="eyebrow">Ways to work together</span><h2>The diagnostic leads<br>into the retainer.</h2>
+        <p>The diagnostic leads into the retainer. The full terms are on the <a href="/analytics">business analytics</a> page, and pipeline-only projects are covered on the <a href="/hire-a-data-engineer">hire a data engineer</a> page.</p>
+      </div>
+      <div class="price-grid">
+        <article class="price-card">
+          <h3>30-Day Diagnostic</h3>
+          <p class="price">$8,500</p>
+          <p>Start with a specific business question. I deliver a written brief covering the problem, proposed intervention, cost, and evidence your data supports.</p>
+          <p class="price-note">Credited in full against month 1 of a retainer signed within 90 days.</p>
+        </article>
+        <article class="price-card">
+          <h3>Monthly Retainer</h3>
+          <p class="price">$15,000<span>/mo</span></p>
+          <p>For ongoing dashboard and analysis work. The retainer includes metric governance and <a href="https://measuremap.cgclabs.org/">MeasureMap</a> at no separate fee.</p>
+          <p class="price-note">No initiation fee. One-month initial term, then month-to-month with 30 days notice.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stack">
+    <div class="container">
+      <div class="section-intro"><span class="eyebrow">Tools and stack</span><h2>Tools your team<br>can maintain.</h2>
+      </div>
+      <div class="split-note"><h3>Tableau and Tableau Server</h3><div><p>I built Tableau dashboards and automated recurring reports in my prior role, and I include Tableau Server work in client reporting.</p></div></div>
+      <div class="split-note"><h3>SQL and Python</h3><div><p>Pipelines, data models, and reporting systems are built in SQL and Python. Examples are on my <a href="https://www.christiangcallahan.tech/">portfolio</a>, including a public project on <a href="https://github.com/CCallahan308/ed-operations-scotland">emergency department operations data</a>.</p></div></div>
+      <div class="split-note"><h3>MeasureMap</h3><div><p>A self-hosted KPI registry you run on your own infrastructure. It documents what each metric means and who owns it. It is not a calculation engine, so your existing tools keep running the numbers. See its <a href="https://measuremap.cgclabs.org/pricing">pricing page</a> for standalone licenses.</p></div></div>
+    </div>
+  </section>
+
+  <section class="section evidence" id="proof">
+    <div class="container">
+      <div class="section-intro"><span class="eyebrow">Prior in-house work</span><h2>Results with context.</h2>
+        <p>These results come from my prior in-house BI role at a rural Critical Access Hospital in the Midwestern US.</p>
+      </div>
+      <div class="stat-grid stat-grid--4">
+        <div class="stat"><p class="metric">22 <span class="unit">pt</span></p><p class="stat-label">Hospital Net Promoter Score lift in eleven months</p></div>
+        <div class="stat"><p class="metric">75<span class="unit">th</span></p><p class="stat-label">HCAHPS patient experience percentile, reached for the first time</p></div>
+        <div class="stat"><p class="metric">$150<span class="unit">K</span></p><p class="stat-label">Vendor implementation replaced</p></div>
+        <div class="stat"><p class="metric">200+</p><p class="stat-label">Automated reports and submissions</p></div>
+      </div>
+      <!-- CASE STUDY SLOT: add an approved rural hospital client engagement here once one can be published with permission. Do not add numbers without a source. -->
+      <div class="split-note"><h3>My part in that work</h3><p>My survey analysis informed changes to two discharge touchpoints. The hospital's patient experience scores improved during that work. Custom reporting replaced a $150,000 vendor implementation and saved $10,000 a year.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-intro"><span class="eyebrow">Questions</span><h2>Rural hospital<br>analytics: FAQ.</h2>
+      </div>
+      <div class="deliverable-list">
+        <article class="deliverable"><span class="item-number">01</span><h3>What is a Critical Access Hospital?</h3><p>A Critical Access Hospital is a small rural hospital with a federal Medicare designation. My in-house BI experience comes from working at one in the Midwestern US.</p></article>
+        <article class="deliverable"><span class="item-number">02</span><h3>Which KPIs do you work on?</h3><p>You choose the measures that matter to your hospital. In my prior role, I worked on patient experience results, including Net Promoter Score and HCAHPS, and on the automated reports and submissions the hospital had to produce on schedule.</p></article>
+        <article class="deliverable"><span class="item-number">03</span><h3>How is this different from a vendor implementation?</h3><p>In my prior role, custom reporting replaced a $150,000 vendor implementation and saved $10,000 a year. You keep the model and queries, and you can see how each number is calculated.</p></article>
+        <article class="deliverable"><span class="item-number">04</span><h3>What does it cost?</h3><p>The 30-Day Diagnostic is $8,500 and is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month, with no initiation fee, a one-month initial term, then month-to-month with 30 days notice.</p></article>
+        <article class="deliverable"><span class="item-number">05</span><h3>Do I need MeasureMap?</h3><p>No. MeasureMap is my self-hosted KPI registry for metric definitions. It is included with the retainer at no separate fee, and standalone licenses are listed on the MeasureMap site.</p></article>
+        <article class="deliverable"><span class="item-number">06</span><h3>What should I send first?</h3><p>Send the metric or report you need to trust, where the data lives, and your timeline. I'll reply within one business day.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="related">
+    <div class="container">
+      <div class="section-intro"><span class="eyebrow">Related</span><h2>Keep reading.</h2>
+      </div>
+      <div class="deliverable-list">
+        <article class="deliverable"><span class="item-number">01</span><h3><a href="/healthcare-data-engineering">Healthcare data engineering</a></h3><p>Pipelines, quality checks, and reporting for hospital data.</p></article>
+        <article class="deliverable"><span class="item-number">02</span><h3><a href="/hire-a-data-engineer">Hire a data engineer</a></h3><p>How an engagement runs, what to send, and what you own at the end.</p></article>
+        <article class="deliverable"><span class="item-number">03</span><h3><a href="/analytics">Business analytics</a></h3><p>Dashboards, diagnostic analysis, and the full terms for the diagnostic and retainer.</p></article>
+        <article class="deliverable"><span class="item-number">04</span><h3><a href="/data-engineering">Data engineering overview</a></h3><p>The core service: migration, quality checks, ETL, and handoff.</p></article>
+        <article class="deliverable"><span class="item-number">05</span><h3><a href="https://measuremap.cgclabs.org/">MeasureMap</a></h3><p>My KPI registry for metric definitions, owners, formulas, and source references.</p></article>
+        <article class="deliverable"><span class="item-number">06</span><h3><a href="/">CGC Labs home</a></h3><p>All services in one place.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-panel">
+    <div class="container">
+      <div class="cta-grid">
+        <div>
+          <span class="eyebrow">Start a conversation</span>
+          <h2>Which metric needs<br>a closer look?</h2>
+        </div>
+        <div>
+          <p>Send your question, data sources, and timeline. I'll reply within one business day so we can discuss the scope.</p>
+          <a class="btn btn-primary" href="mailto:christian.g.callahan@gmail.com?subject=Rural%20hospital%20analytics%20inquiry&amp;body=Sources%3A%0D%0A%0D%0AGoal%3A%0D%0A%0D%0ATimeline%3A%0D%0A">Email your question <span aria-hidden="true">&rarr;</span></a>
+          <p class="cta-contact"><a href="mailto:christian.g.callahan@gmail.com">christian.g.callahan@gmail.com</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/" aria-label="CGC Labs, home"><img src="/assets/logo.png" width="314" height="160" alt="CGC Labs"></a>
+        <p class="footer-tag">Data engineering for organizations of every size.</p>
+        <p class="footer-contact"><a href="mailto:christian.g.callahan@gmail.com">christian.g.callahan@gmail.com</a><br>Reply within one business day.</p>
+      </div>
+      <nav aria-label="Services">
+        <h2 class="footer-heading">Services</h2>
+        <ul class="footer-links">
+          <li><a href="/data-engineering">Data engineering</a></li>
+          <li><a href="/hire-a-data-engineer">Hire a data engineer</a></li>
+          <li><a href="/healthcare-data-engineering">Healthcare data engineering</a></li>
+          <li><a href="/rural-hospital-analytics">Rural hospital analytics</a></li>
+          <li><a href="/analytics">Business analytics</a></li>
+          <li><a href="/website">Websites</a></li>
+          <li><a href="https://measuremap.cgclabs.org/">MeasureMap</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="About">
+        <h2 class="footer-heading">About</h2>
+        <ul class="footer-links">
+          <li><a href="/#method">How I work</a></li>
+          <li><a href="/#operator">Background</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-fine">
+      <span>&copy; <span data-year>2026</span> CGC Ventures Holdings LLC. 30 N Gould St #46383, Sheridan, WY 82801.</span>
+      <span><a href="/privacy">Privacy</a> &middot; <a href="/cookies">Cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js?v=20261128-visual-1"></script>
+</body>
+</html>

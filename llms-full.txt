@@ -12,6 +12,15 @@ Teams with data to move or reports to maintain, of any size. Strong fit: hospita
 - Documented handoff: code, field mappings, quality rules and a runbook so the client's team can run and maintain the pipeline.
 - Scope and price are agreed before work starts.
 
+## Hire a data engineer (https://cgclabs.org/hire-a-data-engineer)
+Guide to hiring an independent contract data engineer (also called a freelance data engineer or data engineering consultant). Covers what the client receives (legacy migration, quality checks, ETL pipelines, maintainable reporting, documented handoff), how an engagement runs (scope it, build it, own it), what to send in a first email (sources, output, timeline), and tools (SQL, Python, DuckDB, Parquet, Tableau). Pipeline and migration projects are priced after scope is agreed. Replies within one business day.
+
+## Healthcare data engineering (https://cgclabs.org/healthcare-data-engineering)
+Data engineering for hospital data: migration data mapping, data quality checks, scheduled loads for recurring reports and submissions, Tableau Server reporting, and metric definitions. Experience is from a prior in-house BI role at a rural Critical Access Hospital in the Midwestern US, including BI-side work on the Veradigm to Paragon migration alongside Altera. The site makes no compliance claims.
+
+## Rural hospital analytics (https://cgclabs.org/rural-hospital-analytics)
+Analytics for rural and Critical Access Hospitals: written KPI definitions (definition, owner, formula, source), automated recurring reports, dashboards, patient experience reporting, and diagnostic analysis. Starts with the 30-Day Diagnostic ($8,500), which leads into the monthly retainer ($15,000/mo). Results cited are from the prior in-house role described on the analytics page.
+
 ## Business analytics (https://cgclabs.org/analytics)
 - Executive dashboards, reporting the client can maintain (including Tableau Server work), diagnostic analysis, and metric governance (definition, owner, formula, source per metric).
 - Methods referenced on the site: Balanced Scorecard, CRISP-DM, Parmenter's measure discipline.

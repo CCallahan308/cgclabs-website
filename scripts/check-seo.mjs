@@ -10,6 +10,9 @@ const pages = new Map([
   ["index.html", "/"],
   ["data-engineering.html", "/data-engineering"],
   ["analytics.html", "/analytics"],
+  ["hire-a-data-engineer.html", "/hire-a-data-engineer"],
+  ["healthcare-data-engineering.html", "/healthcare-data-engineering"],
+  ["rural-hospital-analytics.html", "/rural-hospital-analytics"],
   ["website.html", "/website"],
   ["privacy.html", "/privacy"],
   ["cookies.html", "/cookies"],
@@ -92,8 +95,14 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
   assert.match(text, /Credited in full against month 1 of a retainer signed within 90 days\./i);
   assert.match(text, /No initiation fee\./i);
   assert.match(text, /One-month initial term, then month-to-month with 30 days notice\./i);
+  const pricePages = new Set(["analytics.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html"]);
   for (const [file] of pages) {
-    if (file !== "analytics.html") assert.doesNotMatch(visibleText(read(file)), /\$\s*\d/, `${file}: price outside analytics`);
+    if (!pricePages.has(file)) assert.doesNotMatch(visibleText(read(file)), /\$\s*\d/, `${file}: price outside analytics`);
+  }
+  // Service pages may repeat only the two locked analytics prices (and the prior-role figures).
+  const allowed = /^\$\s*(?:8,500|15,000|150,000|10,000|150)\b/;
+  for (const file of [...pricePages].filter((name) => name !== "analytics.html")) {
+    for (const [price] of visibleText(read(file)).matchAll(/\$\s*[\d,]+/g)) assert.match(price, allowed, `${file}: unexpected price ${price}`);
   }
 });
 
@@ -134,7 +143,8 @@ test("robots advertises the sitemap and allows public crawling", () => {
   assert.match(robots, /^User-agent: \*$/m);
   assert.match(robots, /^Allow: \/$/m);
   assert.match(robots, /^Sitemap: https:\/\/cgclabs\.org\/sitemap\.xml$/m);
-  assert.doesNotMatch(robots, /^Disallow:\s*\//m);
+  // Only Bytespider is blocked; every other group allows the whole site.
+  assert.doesNotMatch(robots.replace(/User-agent: Bytespider\nDisallow: \//, ""), /^Disallow:\s*\//m);
 });
 
 test("sitemap lists each canonical public URL once", () => {
