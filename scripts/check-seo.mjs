@@ -100,7 +100,7 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
     if (!pricePages.has(file)) assert.doesNotMatch(visibleText(read(file)), /\$\s*\d/, `${file}: price outside analytics`);
   }
   // Service pages may repeat only the locked analytics prices, the $125 hourly rate, the MeasureMap
-  // price ($12,500 per deployment plus $125 per seat), and the prior-role figures.
+  // price ($12,500 one-time per deployment plus $125 per seat per month), and the prior-role figures.
   const allowed = /^\$\s*(?:8,500|15,000|150,000|10,000|150|125|12,500)\b/;
   for (const file of [...pricePages].filter((name) => name !== "analytics.html")) {
     for (const [price] of visibleText(read(file)).matchAll(/\$\s*[\d,]+/g)) assert.match(price, allowed, `${file}: unexpected price ${price}`);
@@ -123,10 +123,10 @@ test("service pages carry the hourly rate in copy, FAQ, and Service offers, with
 test("MeasureMap pricing is current and portfolio links are absent in the model files", () => {
   for (const file of ["llms.txt", "llms-full.txt"]) {
     const text = read(file);
-    assert.match(text, /\$12,500 per deployment plus \$125 per seat/, `${file}: MeasureMap price missing`);
+    assert.match(text, /\$12,500 one-time per deployment plus \$125 per seat per month/, `${file}: MeasureMap price missing`);
     assert.doesNotMatch(text, /7,500|25,000|christiangcallahan\.tech|github\.com/i, `${file}: stale price or portfolio link`);
   }
-  assert.match(visibleText(read("rural-hospital-analytics.html")), /\$12,500 per deployment plus \$125 per seat/);
+  assert.match(visibleText(read("rural-hospital-analytics.html")), /\$12,500 one-time per deployment plus \$125 per seat per month/);
 });
 
 test("homepage retains contract data engineering, BI, and the MeasureMap product", () => {

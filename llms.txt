@@ -13,7 +13,7 @@ Notes: Pricing below is from the live site. Data analytics and data engineering 
 - [Storefront websites](https://cgclabs.org/website): Storefronts for independent retailers and Etsy/eBay catalog migration; client keeps domain, code and customer list
 
 ## Product
-- [MeasureMap](https://measuremap.cgclabs.org/): Self-hosted KPI registry for metric definitions, owners, formulas and source references. $12,500 per deployment plus $125 per seat; volume pricing and a 12-month payment plan discount available (contact for volume pricing)
+- [MeasureMap](https://measuremap.cgclabs.org/): Self-hosted KPI registry for metric definitions, owners, formulas and source references. $12,500 one-time per deployment plus $125 per seat per month; volume pricing and a 12-month payment plan discount available (contact for volume pricing)
 
 ## Optional
 - [Privacy](https://cgclabs.org/privacy)
