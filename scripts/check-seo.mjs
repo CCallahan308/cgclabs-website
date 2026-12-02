@@ -99,11 +99,34 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
   for (const [file] of pages) {
     if (!pricePages.has(file)) assert.doesNotMatch(visibleText(read(file)), /\$\s*\d/, `${file}: price outside analytics`);
   }
-  // Service pages may repeat only the two locked analytics prices (and the prior-role figures).
-  const allowed = /^\$\s*(?:8,500|15,000|150,000|10,000|150)\b/;
+  // Service pages may repeat only the locked analytics prices, the $125 hourly rate, the MeasureMap
+  // price ($12,500 per deployment plus $125 per seat), and the prior-role figures.
+  const allowed = /^\$\s*(?:8,500|15,000|150,000|10,000|150|125|12,500)\b/;
   for (const file of [...pricePages].filter((name) => name !== "analytics.html")) {
     for (const [price] of visibleText(read(file)).matchAll(/\$\s*[\d,]+/g)) assert.match(price, allowed, `${file}: unexpected price ${price}`);
   }
+});
+
+test("service pages carry the hourly rate in copy, FAQ, and Service offers, with no portfolio or GitHub references", () => {
+  for (const file of ["hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html"]) {
+    const html = read(file);
+    assert.match(visibleText(html), /\$\s*125 per hour/i, `${file}: hourly rate missing`);
+    const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])["@graph"];
+    const service = graph.find((node) => node["@type"] === "Service");
+    const prices = (service?.offers ?? []).map((offer) => Number(offer.price ?? offer.priceSpecification?.price));
+    assert.deepEqual(prices.sort((a, b) => a - b), [125, 8500, 15000], `${file}: Service offers are stale`);
+    assert.doesNotMatch(html, /christiangcallahan\.tech|github\.com|NY SPARCS|DuckDB|Parquet/i, `${file}: portfolio or GitHub reference`);
+  }
+  assert.match(visibleText(read("hire-a-data-engineer.html")), /How much does it cost to hire a data engineer\?/);
+});
+
+test("MeasureMap pricing is current and portfolio links are absent in the model files", () => {
+  for (const file of ["llms.txt", "llms-full.txt"]) {
+    const text = read(file);
+    assert.match(text, /\$12,500 per deployment plus \$125 per seat/, `${file}: MeasureMap price missing`);
+    assert.doesNotMatch(text, /7,500|25,000|christiangcallahan\.tech|github\.com/i, `${file}: stale price or portfolio link`);
+  }
+  assert.match(visibleText(read("rural-hospital-analytics.html")), /\$12,500 per deployment plus \$125 per seat/);
 });
 
 test("homepage retains contract data engineering, BI, and the MeasureMap product", () => {

@@ -5,6 +5,12 @@ CGC Labs (legal name CGC Ventures Holdings LLC) is an independent data engineeri
 ## Who it is for
 Teams with data to move or reports to maintain, of any size. Strong fit: hospitals, rural and Critical Access Hospitals, healthcare operations, and any organization migrating legacy records.
 
+## Pricing summary
+- Hourly: data analytics and data engineering are billed starting at $125 per hour.
+- 30-Day Diagnostic: $8,500, credited in full against month 1 of a retainer signed within 90 days.
+- Monthly retainer: $15,000/mo, no initiation fee, one-month initial term, then month-to-month with 30 days notice. MeasureMap is included.
+- MeasureMap on its own: $12,500 per deployment plus $125 per seat. Volume pricing and a 12-month payment plan discount are available; contact for volume pricing.
+
 ## Data engineering (https://cgclabs.org/data-engineering)
 - Legacy data migration: map old fields to the new structure, review duplicates, reconcile record counts.
 - Data quality checks: missing fields, record counts and totals; agree how invalid records are handled before they reach reports.
@@ -13,13 +19,13 @@ Teams with data to move or reports to maintain, of any size. Strong fit: hospita
 - Scope and price are agreed before work starts.
 
 ## Hire a data engineer (https://cgclabs.org/hire-a-data-engineer)
-Guide to hiring an independent contract data engineer (also called a freelance data engineer or data engineering consultant). Covers what the client receives (legacy migration, quality checks, ETL pipelines, maintainable reporting, documented handoff), how an engagement runs (scope it, build it, own it), what to send in a first email (sources, output, timeline), and tools (SQL, Python, DuckDB, Parquet, Tableau). Pipeline and migration projects are priced after scope is agreed. Replies within one business day.
+Guide to hiring an independent contract data engineer (also called a freelance data engineer or data engineering consultant). Covers what the client receives (legacy migration, quality checks, ETL pipelines, maintainable reporting, documented handoff), how an engagement runs (scope it, build it, own it), what to send in a first email (sources, output, timeline), and the reporting tools used (Tableau Server, MeasureMap). Data engineering and data analytics are billed starting at $125 per hour. Pipeline and migration projects are priced after scope is agreed. Other ways to start: the 30-Day Diagnostic ($8,500, credited in full against month 1 of a retainer signed within 90 days) and the monthly retainer ($15,000/mo). It includes a FAQ on the cost of hiring a data engineer. Replies within one business day.
 
 ## Healthcare data engineering (https://cgclabs.org/healthcare-data-engineering)
-Data engineering for hospital data: migration data mapping, data quality checks, scheduled loads for recurring reports and submissions, Tableau Server reporting, and metric definitions. Experience is from a prior in-house BI role at a rural Critical Access Hospital in the Midwestern US, including BI-side work on the Veradigm to Paragon migration alongside Altera. The site makes no compliance claims.
+Data engineering for hospital data: migration data mapping, data quality checks, scheduled loads for recurring reports and submissions, Tableau Server reporting, and metric definitions. Experience is from a prior in-house BI role at a rural Critical Access Hospital in the Midwestern US, including BI-side work on the Veradigm to Paragon migration alongside Altera. Billed from $125 per hour, with the 30-Day Diagnostic ($8,500) and monthly retainer ($15,000/mo) as other ways to start. The site makes no compliance claims.
 
 ## Rural hospital analytics (https://cgclabs.org/rural-hospital-analytics)
-Analytics for rural and Critical Access Hospitals: written KPI definitions (definition, owner, formula, source), automated recurring reports, dashboards, patient experience reporting, and diagnostic analysis. Starts with the 30-Day Diagnostic ($8,500), which leads into the monthly retainer ($15,000/mo). Results cited are from the prior in-house role described on the analytics page.
+Analytics for rural and Critical Access Hospitals: written KPI definitions (definition, owner, formula, source), automated recurring reports, dashboards, patient experience reporting, and diagnostic analysis. Billed from $125 per hour. Starts with the 30-Day Diagnostic ($8,500), which leads into the monthly retainer ($15,000/mo). MeasureMap is $12,500 per deployment plus $125 per seat, with volume pricing and a 12-month payment plan discount available, and is included with the retainer. Results cited are from the prior in-house role described on the analytics page.
 
 ## Business analytics (https://cgclabs.org/analytics)
 - Executive dashboards, reporting the client can maintain (including Tableau Server work), diagnostic analysis, and metric governance (definition, owner, formula, source per metric).
@@ -37,7 +43,4 @@ Analytics for rural and Critical Access Hospitals: written KPI definitions (defi
 Product pages, collections, cart and checkout for independent retailers; migration of listings, variants, prices and photos from Etsy or eBay; payments, tax, shipping and order alerts; weekly product report. The client keeps domain, code, product data and customer list. No monthly fee to CGC Labs.
 
 ## MeasureMap (https://measuremap.cgclabs.org/)
-Self-hosted KPI registry and business glossary. Each metric gets a definition, owner, written formula, source reference and reporting link. Not a BI tool or calculation engine; it documents meaning and ownership while existing tools run the data. Licensed per organization, one-time: $7,500 (team or small organization), $25,000 (large organization), Enterprise (6+ teams or sites) on request. No per-seat fee. CSV import template with ten fields: https://measuremap.cgclabs.org/docs
-
-## About the person
-Christian Callahan: https://www.christiangcallahan.tech/ . Healthcare BI background; SQL, Python, DuckDB, Tableau. Public projects: https://github.com/CCallahan308
+Self-hosted KPI registry and business glossary. Each metric gets a definition, owner, written formula, source reference and reporting link. Not a BI tool or calculation engine; it documents meaning and ownership while existing tools run the data. Pricing: $12,500 per deployment plus $125 per seat, with volume pricing and a 12-month payment plan discount available (contact for volume pricing). Included with the CGC Labs monthly retainer at no separate fee. CSV import template with ten fields: https://measuremap.cgclabs.org/docs

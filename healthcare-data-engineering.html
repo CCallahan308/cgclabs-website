@@ -88,7 +88,42 @@
       "areaServed": {
         "@type": "Country",
         "name": "United States"
-      }
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Hourly data engineering and data analytics",
+          "description": "Hourly rate for data engineering and data analytics work, starting at $125 per hour.",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "125.00",
+            "priceCurrency": "USD",
+            "unitCode": "HUR",
+            "unitText": "hour"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "30-Day Diagnostic",
+          "description": "A written brief on one business question, credited in full against month 1 of a retainer signed within 90 days.",
+          "price": "8500.00",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Monthly Retainer",
+          "description": "Ongoing dashboard and analysis work with metric governance and MeasureMap included. No initiation fee, one-month initial term, then month-to-month with 30 days notice.",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "15000.00",
+            "priceCurrency": "USD",
+            "unitCode": "MON",
+            "unitText": "month"
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -126,7 +161,7 @@
           "name": "Do you have hospital experience?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. I worked as a business intelligence analyst in a rural Critical Access Hospital in the Midwestern US. I built Tableau dashboards, automated recurring reports, created SQL staging for an electronic medical record migration, and wrote validation checks for billing data."
+            "text": "Yes. I worked as a business intelligence analyst in a rural Critical Access Hospital in the Midwestern US. I owned the pipeline layer, automated recurring reports and submissions, and handled BI-side work on the Veradigm to Paragon migration alongside Altera."
           }
         },
         {
@@ -142,15 +177,23 @@
           "name": "Can you work with patient data?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Raise it in your first email. This site makes no compliance claims, and your organization's own privacy and security requirements decide what data I can see and how it is handled. Employer code, internal systems, and patient data from my prior role stay private."
+            "text": "Raise it in your first email. This site makes no compliance claims, and your organization's own privacy and security requirements decide what data I can see and how it is handled."
           }
         },
         {
           "@type": "Question",
-          "name": "How do you price hospital projects?",
+          "name": "How much does a healthcare data engineer cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pipeline and migration projects are priced after we agree on scope, before work starts. The 30-Day Diagnostic is $8,500 and is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month."
+            "text": "I bill data engineering and data analytics starting at $125 per hour. Pipeline and migration projects are priced after we agree on scope, before work starts. The 30-Day Diagnostic is $8,500 and is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need MeasureMap?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. MeasureMap is my self-hosted KPI registry for metric definitions. It is included with the retainer at no separate fee. On its own it is $12,500 per deployment plus $125 per seat, with volume pricing and a 12-month payment plan discount available. Contact me for volume pricing."
           }
         },
         {
@@ -307,6 +350,7 @@
           <p class="price-note">No initiation fee. One-month initial term, then month-to-month with 30 days notice.</p>
         </article>
       </div>
+      <div class="split-note"><h3>Hourly rate</h3><p>Hospital data engineering and analytics work starts at $125 per hour. We agree on the scope and the price before I start.</p></div>
     </div>
   </section>
 
@@ -314,10 +358,9 @@
     <div class="container">
       <div class="section-intro"><span class="eyebrow">Tools and stack</span><h2>Tools I use<br>on hospital data.</h2>
       </div>
-      <div class="split-note"><h3>SQL staging and validation</h3><div><p>In my prior in-house role, I created SQL staging for an electronic medical record migration and validation checks for billing data. That work is described on my <a href="https://www.christiangcallahan.tech/">portfolio</a>.</p></div></div>
-      <div class="split-note"><h3>Python and DuckDB</h3><div><p>My public NY SPARCS project uses Python and DuckDB to normalize annual hospital discharge files into Parquet marts. Field names change between annual releases, so the project documents the schema drift. The code is on <a href="https://github.com/CCallahan308/ny-sparcs-healthcare-bi">GitHub</a>.</p></div></div>
-      <div class="split-note"><h3>Tableau</h3><div><p>I built Tableau dashboards and automated recurring reports in that role. For clients, I include Tableau Server work in reporting that your team can maintain.</p></div></div>
-      <div class="split-note"><h3>What stays private</h3><div><p>Employer code, internal systems, and patient data stay private. The public projects use public or synthetic data.</p></div></div>
+      <div class="split-note"><h3>Tableau Server</h3><div><p>I include Tableau Server work in reporting that your team can maintain. You keep the model and queries.</p></div></div>
+      <div class="split-note"><h3>MeasureMap</h3><div><p><a href="https://measuremap.cgclabs.org/">MeasureMap</a>, my KPI registry, records a definition, owner, formula, and source for each metric, so a number can be traced to its source.</p></div></div>
+      <div class="split-note"><h3>Your stack comes first</h3><div><p>Your systems and your team's skills shape the choices. We settle them while scoping, before I start building.</p></div></div>
     </div>
   </section>
 
@@ -343,11 +386,12 @@
       </div>
       <div class="deliverable-list">
         <article class="deliverable"><span class="item-number">01</span><h3>What is healthcare data engineering?</h3><p>It is the work of moving data out of hospital systems, files, and exports into checked datasets that reports can rely on. That includes migration data mapping, quality checks, scheduled loads, and documentation.</p></article>
-        <article class="deliverable"><span class="item-number">02</span><h3>Do you have hospital experience?</h3><p>Yes. I worked as a business intelligence analyst in a rural Critical Access Hospital in the Midwestern US. I built Tableau dashboards, automated recurring reports, created SQL staging for an electronic medical record migration, and wrote validation checks for billing data.</p></article>
+        <article class="deliverable"><span class="item-number">02</span><h3>Do you have hospital experience?</h3><p>Yes. I worked as a business intelligence analyst in a rural Critical Access Hospital in the Midwestern US. I owned the pipeline layer, automated recurring reports and submissions, and handled BI-side work on the Veradigm to Paragon migration alongside Altera.</p></article>
         <article class="deliverable"><span class="item-number">03</span><h3>Can you help with an EHR migration?</h3><p>My experience is on the BI side: the Veradigm to Paragon migration alongside Altera. I map fields, review duplicates, reconcile record counts, and check that reports still match after the move. I do not replace your software vendor's work.</p></article>
-        <article class="deliverable"><span class="item-number">04</span><h3>Can you work with patient data?</h3><p>Raise it in your first email. This site makes no compliance claims, and your organization's own privacy and security requirements decide what data I can see and how it is handled. Employer code, internal systems, and patient data from my prior role stay private.</p></article>
-        <article class="deliverable"><span class="item-number">05</span><h3>How do you price hospital projects?</h3><p>Pipeline and migration projects are priced after we agree on scope, before work starts. The 30-Day Diagnostic is $8,500 and is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month.</p></article>
-        <article class="deliverable"><span class="item-number">06</span><h3>Do you only work with hospitals?</h3><p>No. Healthcare is my strongest background, but I work with organizations of every size and across industries. The <a href="/hire-a-data-engineer">hire a data engineer</a> page covers the general engagement.</p></article>
+        <article class="deliverable"><span class="item-number">04</span><h3>Can you work with patient data?</h3><p>Raise it in your first email. This site makes no compliance claims, and your organization's own privacy and security requirements decide what data I can see and how it is handled.</p></article>
+        <article class="deliverable"><span class="item-number">05</span><h3>How much does a healthcare data engineer cost?</h3><p>I bill data engineering and data analytics starting at $125 per hour. Pipeline and migration projects are priced after we agree on scope, before work starts. The 30-Day Diagnostic is $8,500 and is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month.</p></article>
+        <article class="deliverable"><span class="item-number">06</span><h3>Do I need MeasureMap?</h3><p>No. MeasureMap is my self-hosted KPI registry for metric definitions. It is included with the retainer at no separate fee. On its own it is $12,500 per deployment plus $125 per seat, with volume pricing and a 12-month payment plan discount available. Contact me for volume pricing.</p></article>
+        <article class="deliverable"><span class="item-number">07</span><h3>Do you only work with hospitals?</h3><p>No. Healthcare is my strongest background, but I work with organizations of every size and across industries. The <a href="/hire-a-data-engineer">hire a data engineer</a> page covers the general engagement.</p></article>
       </div>
     </div>
   </section>

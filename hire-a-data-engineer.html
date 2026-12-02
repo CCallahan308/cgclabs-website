@@ -88,7 +88,42 @@
       "areaServed": {
         "@type": "Country",
         "name": "United States"
-      }
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Hourly data engineering and data analytics",
+          "description": "Hourly rate for data engineering and data analytics work, starting at $125 per hour.",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "125.00",
+            "priceCurrency": "USD",
+            "unitCode": "HUR",
+            "unitText": "hour"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "30-Day Diagnostic",
+          "description": "A written brief on one business question, credited in full against month 1 of a retainer signed within 90 days.",
+          "price": "8500.00",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Monthly Retainer",
+          "description": "Ongoing dashboard and analysis work with metric governance and MeasureMap included. No initiation fee, one-month initial term, then month-to-month with 30 days notice.",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "15000.00",
+            "priceCurrency": "USD",
+            "unitCode": "MON",
+            "unitText": "month"
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -131,10 +166,10 @@
         },
         {
           "@type": "Question",
-          "name": "How much does it cost to hire you?",
+          "name": "How much does it cost to hire a data engineer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pipeline and migration projects are priced after we agree on scope, before work starts. If you begin with a question about your data, the 30-Day Diagnostic is $8,500, and it is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month."
+            "text": "I bill data engineering and data analytics starting at $125 per hour. Pipeline and migration projects are priced after we agree on scope, before work starts. If you begin with a question about your data, the 30-Day Diagnostic is $8,500, and it is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month."
           }
         },
         {
@@ -309,6 +344,7 @@
           <p class="price-note">No initiation fee. One-month initial term, then month-to-month with 30 days notice.</p>
         </article>
       </div>
+      <div class="split-note"><h3>Hourly rate</h3><p>I bill data engineering and data analytics starting at $125 per hour. We agree on the scope and the price before I start.</p></div>
     </div>
   </section>
 
@@ -326,9 +362,8 @@
     <div class="container">
       <div class="section-intro"><span class="eyebrow">Tools and stack</span><h2>Tools your team<br>can read and run.</h2>
       </div>
-      <div class="split-note"><h3>SQL and Python</h3><div><p>I design and build SQL and Python pipelines, data models, and reporting systems, as shown on my <a href="https://www.christiangcallahan.tech/">portfolio</a>.</p></div></div>
-      <div class="split-note"><h3>DuckDB and Parquet</h3><div><p>For analytical work on files, I use Python and DuckDB and write results to Parquet. My public NY SPARCS project does this with hospital discharge files, and the code is on <a href="https://github.com/CCallahan308/ny-sparcs-healthcare-bi">GitHub</a>.</p></div></div>
-      <div class="split-note"><h3>Tableau and MeasureMap</h3><div><p>Dashboards, including Tableau Server work, sit on top of checked data. <a href="https://measuremap.cgclabs.org/">MeasureMap</a>, my KPI registry, records a definition, owner, formula, and source for each metric.</p></div></div>
+      <div class="split-note"><h3>Tableau Server</h3><div><p>Dashboards, including Tableau Server work, sit on top of checked data. You keep the model and queries.</p></div></div>
+      <div class="split-note"><h3>MeasureMap</h3><div><p><a href="https://measuremap.cgclabs.org/">MeasureMap</a>, my KPI registry, records a definition, owner, formula, and source for each metric.</p></div></div>
       <div class="split-note"><h3>Your stack comes first</h3><div><p>Your sources and your team's skills shape the choices. We settle them while scoping, before I start building.</p></div></div>
     </div>
   </section>
@@ -344,7 +379,7 @@
         <div class="stat"><p class="metric">0</p><p class="stat-label">Missed deadlines for those reports and submissions during that role</p></div>
       </div>
       <!-- CASE STUDY SLOT: add an approved client project here (industry, problem, what was built, what the client owns now) once one can be published with permission. Do not add numbers without a source. -->
-      <div class="split-note"><h3>Public projects</h3><p>Independent projects built on public and synthetic data are on my <a href="https://www.christiangcallahan.tech/">portfolio</a>, with code on <a href="https://github.com/CCallahan308">GitHub</a>.</p></div>
+      <div class="split-note"><h3>Where this applies</h3><p>The same pipeline and reporting work is described for <a href="/healthcare-data-engineering">hospital data</a> and for <a href="/rural-hospital-analytics">rural hospital analytics</a>.</p></div>
     </div>
   </section>
 
@@ -355,7 +390,7 @@
       <div class="deliverable-list">
         <article class="deliverable"><span class="item-number">01</span><h3>What does a freelance data engineer do?</h3><p>A freelance data engineer builds and checks the pipelines that move data from where it lives into a form people can report on. For you, that means migration work, scheduled loads, quality checks, and the documentation your team needs to keep it running.</p></article>
         <article class="deliverable"><span class="item-number">02</span><h3>When should I hire a contractor instead of a full-time data engineer?</h3><p>A contractor fits work with a clear start and end, such as a migration, a rebuild of recurring reports, or a new set of loads. If you need someone on call every day for years, a full-time hire may fit better.</p></article>
-        <article class="deliverable"><span class="item-number">03</span><h3>How much does it cost to hire you?</h3><p>Pipeline and migration projects are priced after we agree on scope, before work starts. If you begin with a question about your data, the 30-Day Diagnostic is $8,500, and it is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month.</p></article>
+        <article class="deliverable"><span class="item-number">03</span><h3>How much does it cost to hire a data engineer?</h3><p>I bill data engineering and data analytics starting at $125 per hour. Pipeline and migration projects are priced after we agree on scope, before work starts. If you begin with a question about your data, the 30-Day Diagnostic is $8,500, and it is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month.</p></article>
         <article class="deliverable"><span class="item-number">04</span><h3>What do I own when the work is done?</h3><p>You receive the code, field mappings, quality rules, and a runbook. Your team can follow the steps to run and maintain the pipeline.</p></article>
         <article class="deliverable"><span class="item-number">05</span><h3>Who will I work with?</h3><p>You work directly with me, Christian Callahan, from scope through handoff. I run CGC Labs and handle both the build and the documentation.</p></article>
         <article class="deliverable"><span class="item-number">06</span><h3>Do you work with small organizations?</h3><p>Yes. I work with organizations of every size. The work starts with your sources, your goal, and your timeline, not with your headcount.</p></article>
