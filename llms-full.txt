@@ -1,0 +1,34 @@
+# CGC Labs: full site summary for language models
+
+CGC Labs (legal name CGC Ventures Holdings LLC) is an independent data engineering practice run by Christian Callahan. Sources: https://cgclabs.org/ and its subpages, as published December 2026. Contact: christian.g.callahan@gmail.com. Replies within one business day.
+
+## Who it is for
+Teams with data to move or reports to maintain, of any size. Strong fit: hospitals, rural and Critical Access Hospitals, healthcare operations, and any organization migrating legacy records.
+
+## Data engineering (https://cgclabs.org/data-engineering)
+- Legacy data migration: map old fields to the new structure, review duplicates, reconcile record counts.
+- Data quality checks: missing fields, record counts and totals; agree how invalid records are handled before they reach reports.
+- ETL pipelines: scheduled data loads for reporting or agreed datasets, with failure alerts and rerun instructions.
+- Documented handoff: code, field mappings, quality rules and a runbook so the client's team can run and maintain the pipeline.
+- Scope and price are agreed before work starts.
+
+## Business analytics (https://cgclabs.org/analytics)
+- Executive dashboards, reporting the client can maintain (including Tableau Server work), diagnostic analysis, and metric governance (definition, owner, formula, source per metric).
+- Methods referenced on the site: Balanced Scorecard, CRISP-DM, Parmenter's measure discipline.
+- 30-Day Diagnostic: $8,500. A written brief covering the problem, proposed intervention, cost and evidence in the data. Credited in full against month 1 of a retainer signed within 90 days.
+- Monthly retainer: $15,000/mo. Ongoing dashboard and analysis work; includes metric governance and MeasureMap at no separate fee. No initiation fee. One-month initial term, then month-to-month with 30 days notice.
+
+## Prior in-house results (from a rural Critical Access Hospital BI role, as stated on the site)
+- 200+ automated reports and submissions with zero missed deadlines in that role.
+- BI-side work on the Veradigm to Paragon migration alongside Altera.
+- Custom reporting replaced a $150,000 vendor implementation and saved $10,000 a year.
+- Survey analysis informed changes to two discharge touchpoints; the hospital's Net Promoter Score rose 22 points in eleven months and reached the 75th HCAHPS patient experience percentile for the first time. The site frames this as the hospital's results with Christian's part described, not a guarantee.
+
+## Storefront websites (https://cgclabs.org/website)
+Product pages, collections, cart and checkout for independent retailers; migration of listings, variants, prices and photos from Etsy or eBay; payments, tax, shipping and order alerts; weekly product report. The client keeps domain, code, product data and customer list. No monthly fee to CGC Labs.
+
+## MeasureMap (https://measuremap.cgclabs.org/)
+Self-hosted KPI registry and business glossary. Each metric gets a definition, owner, written formula, source reference and reporting link. Not a BI tool or calculation engine; it documents meaning and ownership while existing tools run the data. Licensed per organization, one-time: $7,500 (team or small organization), $25,000 (large organization), Enterprise (6+ teams or sites) on request. No per-seat fee. CSV import template with ten fields: https://measuremap.cgclabs.org/docs
+
+## About the person
+Christian Callahan: https://www.christiangcallahan.tech/ . Healthcare BI background; SQL, Python, DuckDB, Tableau. Public projects: https://github.com/CCallahan308
