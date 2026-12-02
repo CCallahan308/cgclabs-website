@@ -10,6 +10,7 @@ The library-level rules apply here in full: `../CLAUDE.md` (non-negotiables, bra
 
 ## Files
 - `index.html`, `analytics.html`, `website.html`, `data-engineering.html`: pages
+- `hire-a-data-engineer.html`, `healthcare-data-engineering.html`, `rural-hospital-analytics.html`: SEO service pages (December 2026)
 - `assets/style.css`: all current design tokens and components; see DESIGN.md
 - `assets/site.js`: mobile nav drawer and nav scroll state
 - `assets/favicon.svg`
@@ -18,7 +19,8 @@ The library-level rules apply here in full: `../CLAUDE.md` (non-negotiables, bra
 - Current contact email: `christian.g.callahan@gmail.com`. Use it in displayed addresses, every mailto link, and organization structured data until the user requests another change.
 - Copy: first person, founder-voiced, short sentences. No hype words, no emojis, no em dashes in any new copy.
 - Verified proof points only (see `../CLAUDE.md` #4). Prior employer stays "a rural Critical Access Hospital in the Midwestern US."
-- Prices: only the locked numbers on `analytics.html` ($8,500 diagnostic, $15,000/mo). No prices on other pages.
+- Prices (owner decision, 2026-12-02): the locked numbers on `analytics.html` ($8,500 diagnostic, $15,000/mo retainer), the hourly rate (data analytics and data engineering start at $125/hour), and MeasureMap ($12,500 one-time per deployment plus $125 per seat per month, volume pricing and a 12-month payment plan discount available; never invent discount percentages, say contact for volume pricing). The hourly rate and MeasureMap price appear on the three SEO service pages (`hire-a-data-engineer.html`, `healthcare-data-engineering.html`, `rural-hospital-analytics.html`), `llms.txt` and `llms-full.txt`. No other prices anywhere.
+- No portfolio or GitHub project examples on cgclabs.org (it is the business site for consulting contracts and MeasureMap). Do not link christiangcallahan.tech or GitHub projects, and do not cite work that is only described there.
 - Follow DESIGN.md: Cabinet Grotesk and General Sans, slate ink, cool neutrals, amber contact panel, native workflow schematics, and restrained motion.
 
 ## Commands
