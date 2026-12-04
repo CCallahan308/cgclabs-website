@@ -15,7 +15,7 @@
   var drawer = document.querySelector(".drawer");
   var scrim = document.querySelector(".scrim");
   var closeBtn = document.querySelector(".drawer-close");
-  var desktop = window.matchMedia("(min-width: 900px)");
+  var desktop = window.matchMedia("(min-width: 1200px)");
   var drawerOpen = false;
   var backgroundState = [];
   var previousOverflow = "";

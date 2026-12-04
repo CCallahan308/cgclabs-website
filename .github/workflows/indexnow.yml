@@ -1,0 +1,20 @@
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    name: Ping IndexNow after production deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Wait for the live key file, then submit sitemap URLs
+        run: node scripts/ping-indexnow.mjs --wait
