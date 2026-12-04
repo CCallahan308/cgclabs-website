@@ -1,12 +1,22 @@
 ---
 title: "Insights | CGC Labs"
-description: "Plain-language articles on hospital KPIs, metric definitions, and analytics for rural and community hospitals, by Christian Callahan."
+description: "Plain-language articles on data engineering, KPI definitions, and analytics for small and mid-size organizations, including rural and community hospitals, by Christian Callahan."
 url: https://cgclabs.org/blog
 ---
 
 # Insights.
 
-Plain-language writing on hospital KPIs, metric definitions, and analytics for rural and community hospitals.
+Plain-language writing on data engineering, KPI definitions, and analytics for small and mid-size organizations, including rural and community hospitals.
+
+-
+
+December 4, 2026 11 min read
+
+## [How to Hire a Data Engineer (or a Consultant): What It Costs and What You Should Get](https://cgclabs.org/blog/how-to-hire-a-data-engineer)
+
+No data team? Compare a full-time hire, contractor, and consultant, see what data engineering costs, and learn how to scope the first project.
+
+[Read the article](https://cgclabs.org/blog/how-to-hire-a-data-engineer)
 
 -
 
