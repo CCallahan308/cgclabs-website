@@ -249,17 +249,13 @@ test("agent skills index digests match the SKILL.md files and skills name no API
   }
 });
 
-test("vercel.json negotiates Markdown for every public page and sends discovery Link headers", () => {
+test("vercel.json serves Markdown twins as text/markdown and sends discovery Link headers", () => {
   const config = JSON.parse(read("vercel.json"));
-  const rewrites = config.rewrites ?? [];
-  const sources = rewrites.map((rule) => rule.source).join("|");
-  for (const [, path] of pages) {
-    if (path === "/") assert.ok(rewrites.some((rule) => rule.source === "/" && rule.destination === "/index.md"));
-    else assert.ok(new RegExp(`\\b${path.slice(1)}\\b`).test(sources), `${path}: no Markdown rewrite`);
-  }
-  for (const rule of rewrites) assert.equal(rule.has?.[0]?.key, "accept");
-  const headers = config.headers.flatMap((rule) => rule.headers.map((header) => [rule.source, header.key, header.value]));
+  assert.equal(config.rewrites, undefined, "Vercel rewrites cannot override static files; Markdown negotiation lives in Cloudflare (see RUNBOOK.md)");
+  const headers = config.headers.flatMap((rule) => rule.headers.map((header) => [rule.source, header.key, header.value, rule.has]));
+  assert.ok(headers.every(([, , , has]) => !has), "no conditional header rules that could relabel HTML");
   assert.ok(headers.some(([source, key, value]) => source === "/" && key === "Vary" && value === "Accept"));
   assert.ok(headers.some(([source, key, value]) => source === "/" && key === "Link" && value.includes('rel="describedby"')));
-  assert.ok(headers.some(([, key, value]) => key === "Content-Type" && value.startsWith("text/markdown")));
+  assert.ok(headers.some(([source, key, value]) => source === "/(.*)\\.md" && key === "Content-Type" && value.startsWith("text/markdown")));
+  assert.ok(headers.some(([source, key, value]) => source === "/(.*)\\.md" && key === "Vary" && value === "Accept"));
 });
