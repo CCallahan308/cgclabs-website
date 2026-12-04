@@ -26,6 +26,10 @@ Notes: Pricing below is from the live site. Data analytics and data engineering 
 - Agent skills index: https://cgclabs.org/.well-known/agent-skills/index.json
 - Full site summary with pricing: https://cgclabs.org/llms-full.txt
 
+## Insights
+- [Everyone Says KPI. Few Can Define One.](https://cgclabs.org/blog/what-is-a-kpi-in-healthcare): What a KPI is in healthcare, how process metrics, result measures, and KPIs differ, and a 10-step way to cut hundreds of measures to a handful
+- [All Insights](https://cgclabs.org/blog)
+
 ## Optional
 - [Contact](https://cgclabs.org/contact): Book a 20-minute call or send a project brief
 - [Privacy](https://cgclabs.org/privacy)

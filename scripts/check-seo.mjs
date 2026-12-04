@@ -19,6 +19,8 @@ const pages = new Map([
   ["contact.html", "/contact"],
   ["privacy.html", "/privacy"],
   ["cookies.html", "/cookies"],
+  ["blog/index.html", "/blog"],
+  ["blog/what-is-a-kpi-in-healthcare.html", "/blog/what-is-a-kpi-in-healthcare"],
 ]);
 const read = (file) => readFileSync(resolve(root, file), "utf8");
 const decodeEntities = (value) => value
@@ -102,7 +104,7 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
   assert.match(text, /Credited in full against month 1 of a retainer signed within 90 days\./i);
   assert.match(text, /No initiation fee\./i);
   assert.match(text, /One-month initial term, then month-to-month with 30 days notice\./i);
-  const pricePages = new Set(["analytics.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html"]);
+  const pricePages = new Set(["analytics.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html", "blog/what-is-a-kpi-in-healthcare.html"]);
   for (const [file] of pages) {
     if (file === "contact.html") {
       const allowed = /^\$\s*(?:8,500|125)\b/;
@@ -117,6 +119,12 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
   // price ($12,500 one-time per deployment plus $125 per seat per month), and the prior-role figures.
   const allowed = /^\$\s*(?:8,500|7,500|150,000|10,000|150|125|12,500)\b/;
   for (const file of [...pricePages].filter((name) => name !== "analytics.html")) {
+    if (file === "blog/what-is-a-kpi-in-healthcare.html") {
+      // The article states the prior-role figures as "$150K" and "$10K-per-year" and carries no other prices.
+      const prices = [...visibleText(read(file)).matchAll(/\$\s*\d[\d,]*K?/g)].map(([price]) => price);
+      assert.deepEqual(prices.sort(), ["$10K", "$150K"], `${file}: unexpected price`);
+      continue;
+    }
     for (const [price] of visibleText(read(file)).matchAll(/\$\s*[\d,]+/g)) assert.match(price, allowed, `${file}: unexpected price ${price}`);
   }
 });
