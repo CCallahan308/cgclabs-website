@@ -18,6 +18,7 @@ export const pages = new Map([
   ["healthcare-data-engineering.html", { path: "/healthcare-data-engineering", md: "healthcare-data-engineering.md" }],
   ["rural-hospital-analytics.html", { path: "/rural-hospital-analytics", md: "rural-hospital-analytics.md" }],
   ["website.html", { path: "/website", md: "website.md" }],
+  ["contact.html", { path: "/contact", md: "contact.md" }],
   ["privacy.html", { path: "/privacy", md: "privacy.md" }],
   ["cookies.html", { path: "/cookies", md: "cookies.md" }],
 ]);

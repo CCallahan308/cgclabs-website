@@ -36,7 +36,7 @@ Any static host: Vercel (preset "Other", output dir `.`), Netlify Drop (drag the
 
 The homepage and data engineering page address organizations of every size. Analytics is now a general business offer. Healthcare appears only in historical experience and results. Existing prices and proof figures remain unchanged.
 
-Unique page metadata, clean canonical URLs, linked organization/service/breadcrumb data, `robots.txt`, and a six-page `sitemap.xml` support discovery. Run `node scripts/check-seo.mjs` before release. See RUNBOOK.md for Search Console setup; publishing these files does not confirm indexing or rankings.
+Unique page metadata, clean canonical URLs, linked organization/service/breadcrumb data, `robots.txt`, and the public `sitemap.xml` support discovery. Run `node scripts/check-seo.mjs` before release. See RUNBOOK.md for Search Console setup; publishing these files does not confirm indexing or rankings.
 
 ## UX review fixes (2026-10-21)
 
@@ -48,7 +48,7 @@ The mobile menu hides closed controls from interaction, contains focus while ope
 - Only the verified proof points: 22-point NPS lift, first-ever 75th percentile, $150K vendor replaced, $10K/yr savings, 200+ reports/submissions with zero missed deadlines, Veradigm-to-Paragon BI-side alongside Altera.
 - Attribute historical hospital outcomes to prior in-house employment. Do not claim four years.
 - Prior employer is always "a rural Critical Access Hospital in the Midwestern US." Never named.
-- Prices: $8,500 diagnostic and $15,000/mo retainer appear on analytics.html only, in exactly that form.
+- Prices: $8,500 diagnostic and $7,500/mo retainer appear on analytics.html only, in exactly that form.
 - No hype words, no emojis, no em dashes, first-person founder voice.
 
 ## To fill later

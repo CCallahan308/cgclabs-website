@@ -8,7 +8,7 @@ url: https://cgclabs.org/data-engineering
 
 I build repeatable pipelines for teams moving legacy records or maintaining reports. You receive the code, quality checks, and instructions to run them.
 
-[Email your project](mailto:christian.g.callahan@cgclabs.org) See the deliverables
+[Book a 20-min call](https://calendly.com/christiangcallahan-cgclabs/20min) See the deliverables
 
 Share your sources, goal, and timeline. I'll reply within one business day.
 
@@ -54,6 +54,6 @@ Missed deadlines for those reports and submissions during that role
 
 Send your source systems, the output you need, and your timeline. I'll reply within one business day. We agree on scope and price before work starts.
 
-[Email your project](mailto:christian.g.callahan@cgclabs.org)
+[Book a 20-min call](https://calendly.com/christiangcallahan-cgclabs/20min) [Send a project brief](https://cgclabs.org/contact)
 
 [christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)

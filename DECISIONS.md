@@ -45,3 +45,6 @@ The user requested the old logo because it is on the business cards. Restored th
 ### Contact email update (2026-10-22)
 
 At the user's request, the current public contact is `christian.g.callahan@gmail.com`. This supersedes the earlier domain-email choice until further direction. All six pages use Gmail in displayed addresses, inquiry and plain mailto links, and organization structured data. Inquiry subjects and project prompts are preserved.
+
+
+**Analytics retainer updated to $7,500/month (2026-12-03).** Owner decision: the monthly analytics retainer changes from $15,000/month to $7,500/month. The 30-Day Diagnostic remains $8,500 and is still credited in full against month 1 of a retainer signed within 90 days. No initiation fee, one-month initial term, then month-to-month with 30 days notice. MeasureMap remains included. Updated on analytics and the three SEO service pages, Service offers, Markdown twins, llms files, and search checks.

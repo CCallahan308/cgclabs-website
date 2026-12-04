@@ -1,6 +1,6 @@
 # CGC Labs: full site summary for language models
 
-CGC Labs (legal name CGC Ventures Holdings LLC) is an independent data engineering practice run by Christian Callahan. Sources: https://cgclabs.org/ and its subpages, as published December 2026. Contact: christian.g.callahan@cgclabs.org. Replies within one business day.
+CGC Labs (legal name CGC Ventures Holdings LLC) is an independent data engineering practice run by Christian Callahan, based in McCook, Nebraska. Sources: https://cgclabs.org/ and its subpages, as published December 2026. Contact: christian.g.callahan@cgclabs.org or (516) 366-0716. Book a 20-minute call: https://calendly.com/christiangcallahan-cgclabs/20min. Project brief: https://cgclabs.org/contact. Replies within one business day.
 
 ## Who it is for
 Teams with data to move or reports to maintain, of any size. Strong fit: hospitals, rural and Critical Access Hospitals, healthcare operations, and any organization migrating legacy records.
@@ -8,7 +8,7 @@ Teams with data to move or reports to maintain, of any size. Strong fit: hospita
 ## Pricing summary
 - Hourly: data analytics and data engineering are billed starting at $125 per hour.
 - 30-Day Diagnostic: $8,500, credited in full against month 1 of a retainer signed within 90 days.
-- Monthly retainer: $15,000/mo, no initiation fee, one-month initial term, then month-to-month with 30 days notice. MeasureMap is included.
+- Monthly retainer: $7,500/mo, no initiation fee, one-month initial term, then month-to-month with 30 days notice. MeasureMap is included.
 - MeasureMap on its own: $12,500 one-time per deployment plus $125 per seat per month. Volume pricing and a 12-month payment plan discount are available; contact for volume pricing.
 
 ## Data engineering (https://cgclabs.org/data-engineering)
@@ -19,19 +19,19 @@ Teams with data to move or reports to maintain, of any size. Strong fit: hospita
 - Scope and price are agreed before work starts.
 
 ## Hire a data engineer (https://cgclabs.org/hire-a-data-engineer)
-Guide to hiring an independent contract data engineer (also called a freelance data engineer or data engineering consultant). Covers what the client receives (legacy migration, quality checks, ETL pipelines, maintainable reporting, documented handoff), how an engagement runs (scope it, build it, own it), what to send in a first email (sources, output, timeline), and the reporting tools used (Tableau Server, MeasureMap). Data engineering and data analytics are billed starting at $125 per hour. Pipeline and migration projects are priced after scope is agreed. Other ways to start: the 30-Day Diagnostic ($8,500, credited in full against month 1 of a retainer signed within 90 days) and the monthly retainer ($15,000/mo). It includes a FAQ on the cost of hiring a data engineer. Replies within one business day.
+Guide to hiring an independent contract data engineer (also called a freelance data engineer or data engineering consultant). Covers what the client receives (legacy migration, quality checks, ETL pipelines, maintainable reporting, documented handoff), how an engagement runs (scope it, build it, own it), what to send in a first email (sources, output, timeline), and the reporting tools used (Tableau Server, MeasureMap). Data engineering and data analytics are billed starting at $125 per hour. Pipeline and migration projects are priced after scope is agreed. Other ways to start: the 30-Day Diagnostic ($8,500, credited in full against month 1 of a retainer signed within 90 days) and the monthly retainer ($7,500/mo). It includes a FAQ on the cost of hiring a data engineer. Replies within one business day.
 
 ## Healthcare data engineering (https://cgclabs.org/healthcare-data-engineering)
-Data engineering for hospital data: migration data mapping, data quality checks, scheduled loads for recurring reports and submissions, Tableau Server reporting, and metric definitions. Experience is from a prior in-house BI role at a rural Critical Access Hospital in the Midwestern US, including BI-side work on the Veradigm to Paragon migration alongside Altera. Billed from $125 per hour, with the 30-Day Diagnostic ($8,500) and monthly retainer ($15,000/mo) as other ways to start. The site makes no compliance claims.
+Data engineering for hospital data: migration data mapping, data quality checks, scheduled loads for recurring reports and submissions, Tableau Server reporting, and metric definitions. Experience is from a prior in-house BI role at a rural Critical Access Hospital in the Midwestern US, including BI-side work on the Veradigm to Paragon migration alongside Altera. Billed from $125 per hour, with the 30-Day Diagnostic ($8,500) and monthly retainer ($7,500/mo) as other ways to start. The site makes no compliance claims.
 
 ## Rural hospital analytics (https://cgclabs.org/rural-hospital-analytics)
-Analytics for rural and Critical Access Hospitals: written KPI definitions (definition, owner, formula, source), automated recurring reports, dashboards, patient experience reporting, and diagnostic analysis. Billed from $125 per hour. Starts with the 30-Day Diagnostic ($8,500), which leads into the monthly retainer ($15,000/mo). MeasureMap is $12,500 one-time per deployment plus $125 per seat per month, with volume pricing and a 12-month payment plan discount available, and is included with the retainer. Results cited are from the prior in-house role described on the analytics page.
+Analytics for rural and Critical Access Hospitals: written KPI definitions (definition, owner, formula, source), automated recurring reports, dashboards, patient experience reporting, and diagnostic analysis. Billed from $125 per hour. Starts with the 30-Day Diagnostic ($8,500), which leads into the monthly retainer ($7,500/mo). MeasureMap is $12,500 one-time per deployment plus $125 per seat per month, with volume pricing and a 12-month payment plan discount available, and is included with the retainer. Results cited are from the prior in-house role described on the analytics page.
 
 ## Business analytics (https://cgclabs.org/analytics)
 - Executive dashboards, reporting the client can maintain (including Tableau Server work), diagnostic analysis, and metric governance (definition, owner, formula, source per metric).
 - Methods referenced on the site: Balanced Scorecard, CRISP-DM, Parmenter's measure discipline.
 - 30-Day Diagnostic: $8,500. A written brief covering the problem, proposed intervention, cost and evidence in the data. Credited in full against month 1 of a retainer signed within 90 days.
-- Monthly retainer: $15,000/mo. Ongoing dashboard and analysis work; includes metric governance and MeasureMap at no separate fee. No initiation fee. One-month initial term, then month-to-month with 30 days notice.
+- Monthly retainer: $7,500/mo. Ongoing dashboard and analysis work; includes metric governance and MeasureMap at no separate fee. No initiation fee. One-month initial term, then month-to-month with 30 days notice.
 
 ## Prior in-house results (from a rural Critical Access Hospital BI role, as stated on the site)
 - 200+ automated reports and submissions with zero missed deadlines in that role.
@@ -49,4 +49,7 @@ Self-hosted KPI registry and business glossary. Each metric gets a definition, o
 - Markdown for every page: send `Accept: text/markdown`, or add `.md` to the page path (home page: https://cgclabs.org/index.md).
 - Agent skills index (Agent Skills Discovery 0.2.0): https://cgclabs.org/.well-known/agent-skills/index.json
 - Content usage preferences for crawlers are in https://cgclabs.org/robots.txt (Content-Signal: search=yes, ai-input=yes, ai-train=yes).
-- CGC Labs has no public API, MCP server or agent-to-agent endpoint. Contact is by email.
+- CGC Labs has no public API, MCP server or agent-to-agent endpoint. Contact is by a 20-minute call, the project brief, email, or phone.
+
+## Contact (https://cgclabs.org/contact)
+Book a 20-minute call at https://calendly.com/christiangcallahan-cgclabs/20min, send a project brief on the contact page, email christian.g.callahan@cgclabs.org, or call (516) 366-0716. The brief asks for name, work email, company, role, what is needed, data stack, timeline, budget range, and a message.

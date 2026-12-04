@@ -123,6 +123,126 @@
     }
   }
 
+
+  /* Contact form: FormSubmit when possible, mailto fallback otherwise. */
+  var form = document.querySelector("#inquiry-form");
+  if (form) {
+    var success = document.querySelector("#inquiry-success");
+    var errorBox = document.querySelector("#inquiry-error");
+    var emailTo = "christian.g.callahan@cgclabs.org";
+
+    function fieldValue(name) {
+      var field = form.elements.namedItem(name);
+      if (!field) return "";
+      if (field instanceof RadioNodeList) {
+        return field.value ? String(field.value).trim() : "";
+      }
+      return String(field.value || "").trim();
+    }
+
+    function showError(message) {
+      if (!errorBox) return;
+      errorBox.hidden = false;
+      errorBox.textContent = message;
+    }
+
+    function hideError() {
+      if (!errorBox) return;
+      errorBox.hidden = true;
+      errorBox.textContent = "";
+    }
+
+    function showSuccess() {
+      hideError();
+      if (success) {
+        form.hidden = true;
+        success.hidden = false;
+        success.focus();
+      }
+    }
+
+    function buildMailto() {
+      var lines = [
+        "Name: " + fieldValue("name"),
+        "Work email: " + fieldValue("email"),
+        "Company: " + fieldValue("company"),
+        "Role: " + fieldValue("role"),
+        "Need: " + fieldValue("need"),
+        "Data stack: " + fieldValue("data_stack"),
+        "Timeline: " + fieldValue("timeline"),
+        "Budget range: " + fieldValue("budget"),
+        "",
+        fieldValue("message")
+      ];
+      return "mailto:" + emailTo +
+        "?subject=" + encodeURIComponent("CGC Labs inquiry") +
+        "&body=" + encodeURIComponent(lines.join("\n"));
+    }
+
+    function fallbackToMail(message) {
+      showError(message);
+      window.location.href = buildMailto();
+    }
+
+    if (new URLSearchParams(window.location.search).get("sent") === "1") {
+      showSuccess();
+    }
+
+    form.addEventListener("submit", function (event) {
+      hideError();
+      if (fieldValue("_honey")) {
+        event.preventDefault();
+        showSuccess();
+        return;
+      }
+      if (!form.checkValidity()) {
+        event.preventDefault();
+        form.reportValidity();
+        showError("Please complete the required fields.");
+        return;
+      }
+      event.preventDefault();
+      var payload = {
+        name: fieldValue("name"),
+        email: fieldValue("email"),
+        company: fieldValue("company"),
+        role: fieldValue("role"),
+        need: fieldValue("need"),
+        data_stack: fieldValue("data_stack"),
+        timeline: fieldValue("timeline"),
+        budget: fieldValue("budget"),
+        message: fieldValue("message"),
+        _subject: "CGC Labs inquiry",
+        _template: "table",
+        _captcha: "false"
+      };
+      var button = form.querySelector("button[type='submit']");
+      if (button) button.disabled = true;
+      fetch("https://formsubmit.co/ajax/" + emailTo, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json"
+        },
+        body: JSON.stringify(payload)
+      }).then(function (response) {
+        return response.json().catch(function () { return {}; }).then(function (data) {
+          return { ok: response.ok, data: data };
+        });
+      }).then(function (result) {
+        if (result.ok && String(result.data.success || "").toLowerCase() !== "false") {
+          showSuccess();
+          return;
+        }
+        fallbackToMail("I could not send the form from this browser. Your email app should open with the brief filled in.");
+      }).catch(function () {
+        fallbackToMail("I could not send the form from this browser. Your email app should open with the brief filled in.");
+      }).finally(function () {
+        if (button) button.disabled = false;
+      });
+    });
+  }
+
   /* Footer year */
   var year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());

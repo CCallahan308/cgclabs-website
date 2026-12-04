@@ -23,7 +23,7 @@ Brand identity: retain the original stacked CGC / LABS artwork in `assets/logo.p
 
 Home: split hero and routing artwork, prior-work evidence strip, asymmetric service directory, three delivery steps, founder introduction, concise contact panel. Service pages: distinct schematic, deliverable rows, relevant evidence, contact. Analytics retains its engagement terms. Legal pages use a readable text column.
 
-Navigation includes data engineering, analytics, websites, MeasureMap, and one amber email action. Preserve clean routes, metadata, bookmarks, and accessible dialog behavior. A selectable fallback email and copy action accompany the initial inquiry; the address and reply guidance also accompany the closing action. Copy feedback includes manual-copy guidance when clipboard access fails. Touch targets are at least 44px. No content waits for entrance animation. Footer headings use level two with a compact visual class.
+Navigation includes data engineering, analytics, websites, MeasureMap, and one amber booking action that opens a 20-minute Calendly call. Preserve clean routes, metadata, bookmarks, and accessible dialog behavior. A selectable fallback email and copy action accompany the initial inquiry; the address and reply guidance also accompany the closing action. Copy feedback includes manual-copy guidance when clipboard access fails. Touch targets are at least 44px. No content waits for entrance animation. Footer headings use level two with a compact visual class.
 
 ## Motion and responsive behavior
 
@@ -35,4 +35,4 @@ At 900px navigation changes to a modal drawer. Tablet service heroes stack; the 
 
 The supplied resource informed the order: references, system, components, motion, typography, review. https://www.siteinspire.com/ informed reference selection. https://boc.studio/ informed strong typographic identity; https://thisislandscape.com/ informed sparse framing and editorial pacing. Their assets and layouts are not reproduced. The DESIGN.md approach follows https://github.com/VoltAgent/awesome-design-md.
 
-Review against the supplied 20 UX laws: one inquiry goal, limited choices, visible focus/states, grouped information, clear reading order, progressive service detail. Progress and form-input rules do not apply because the site has no multistep flow or form. Native keyboard and responsive checks are required alongside source tests.
+Review against the supplied 20 UX laws: one inquiry goal, limited choices, visible focus/states, grouped information, clear reading order, progressive service detail. The contact page has a single-page project brief (not a multistep flow) and a Calendly booking action. Form fields use visible labels, required-state text, and a focus ring. Native keyboard and responsive checks are required alongside source tests.

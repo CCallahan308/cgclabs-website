@@ -1,15 +1,15 @@
 # CGC Labs
 
-> CGC Labs is an independent data engineering and analytics practice run by Christian Callahan. It builds ETL pipelines, migrates legacy data, adds data quality checks, and delivers dashboards, with code and a runbook handed to the client. Background: business intelligence at a rural Critical Access Hospital in the Midwestern US. Based in the United States; serves organizations of every size.
+> CGC Labs is an independent data engineering and analytics practice run by Christian Callahan. It builds ETL pipelines, migrates legacy data, adds data quality checks, and delivers dashboards, with code and a runbook handed to the client. Background: business intelligence at a rural Critical Access Hospital in the Midwestern US. Based in McCook, Nebraska; serves organizations of every size.
 
-Notes: Pricing below is from the live site. Data analytics and data engineering are billed from $125 per hour. Contact: christian.g.callahan@cgclabs.org (reply within one business day).
+Notes: Pricing below is from the live site. Data analytics and data engineering are billed from $125 per hour. Contact: christian.g.callahan@cgclabs.org or (516) 366-0716 (reply within one business day). Book a 20-minute call: https://calendly.com/christiangcallahan-cgclabs/20min. Project brief: https://cgclabs.org/contact.
 
 ## Services
 - [Data engineering](https://cgclabs.org/data-engineering): Legacy data migration, data quality checks, ETL pipelines, documented handoff
-- [Hire a data engineer](https://cgclabs.org/hire-a-data-engineer): How to hire an independent contract data engineer: scope, deliverables, what to send, what you own at handoff. From $125/hour; 30-Day Diagnostic $8,500; monthly retainer $15,000/mo
+- [Hire a data engineer](https://cgclabs.org/hire-a-data-engineer): How to hire an independent contract data engineer: scope, deliverables, what to send, what you own at handoff. From $125/hour; 30-Day Diagnostic $8,500; monthly retainer $7,500/mo
 - [Healthcare data engineering](https://cgclabs.org/healthcare-data-engineering): Migration data mapping, quality checks, scheduled loads, and reporting for hospital data. From $125/hour
-- [Rural hospital analytics](https://cgclabs.org/rural-hospital-analytics): KPI definitions, automated recurring reports, and dashboards for rural and Critical Access Hospitals. From $125/hour; 30-Day Diagnostic $8,500; monthly retainer $15,000/mo
-- [Business analytics](https://cgclabs.org/analytics): Executive dashboards, diagnostic analysis, metric governance. 30-Day Diagnostic $8,500; monthly retainer $15,000/mo (MeasureMap included)
+- [Rural hospital analytics](https://cgclabs.org/rural-hospital-analytics): KPI definitions, automated recurring reports, and dashboards for rural and Critical Access Hospitals. From $125/hour; 30-Day Diagnostic $8,500; monthly retainer $7,500/mo
+- [Business analytics](https://cgclabs.org/analytics): Executive dashboards, diagnostic analysis, metric governance. 30-Day Diagnostic $8,500; monthly retainer $7,500/mo (MeasureMap included)
 - [Storefront websites](https://cgclabs.org/website): Storefronts for independent retailers and Etsy/eBay catalog migration; client keeps domain, code and customer list
 
 ## Product
@@ -19,7 +19,7 @@ Notes: Pricing below is from the live site. Data analytics and data engineering 
 - Use when a team needs an independent data engineering or analytics consultant: legacy data migration, ETL pipelines, data quality checks, dashboards, or KPI reporting, including for hospitals and rural Critical Access Hospitals.
 - Use MeasureMap when a team needs a self-hosted registry of metric definitions, owners, formulas and sources. It is not a BI tool.
 - Not a fit: full-time hires, large staffed teams, or 24/7 operations support.
-- To start: email christian.g.callahan@cgclabs.org with the sources, the output wanted and the timeline.
+- To start: book a 20-minute call at https://calendly.com/christiangcallahan-cgclabs/20min, send a project brief at https://cgclabs.org/contact, email christian.g.callahan@cgclabs.org, or call (516) 366-0716.
 
 ## For agents
 - Every page is also available as Markdown: send `Accept: text/markdown`, or add `.md` to the page path (the home page is https://cgclabs.org/index.md).
@@ -27,5 +27,6 @@ Notes: Pricing below is from the live site. Data analytics and data engineering 
 - Full site summary with pricing: https://cgclabs.org/llms-full.txt
 
 ## Optional
+- [Contact](https://cgclabs.org/contact): Book a 20-minute call or send a project brief
 - [Privacy](https://cgclabs.org/privacy)
 - [Cookies](https://cgclabs.org/cookies)

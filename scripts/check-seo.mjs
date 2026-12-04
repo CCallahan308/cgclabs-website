@@ -16,6 +16,7 @@ const pages = new Map([
   ["healthcare-data-engineering.html", "/healthcare-data-engineering"],
   ["rural-hospital-analytics.html", "/rural-hospital-analytics"],
   ["website.html", "/website"],
+  ["contact.html", "/contact"],
   ["privacy.html", "/privacy"],
   ["cookies.html", "/cookies"],
 ]);
@@ -53,6 +54,10 @@ for (const [file, path] of pages) {
     assert.ok(page, `${file}: WebPage structured data missing`);
     const organization = schema(file)["@graph"].find((node) => node["@type"] === "Organization");
     assert.equal(organization?.email, "christian.g.callahan@cgclabs.org", `${file}: organization contact email is stale`);
+    assert.equal(organization?.telephone, "+1-516-366-0716", `${file}: organization telephone is missing`);
+    assert.equal(organization?.address?.addressLocality, "McCook", `${file}: organization locality is missing`);
+    assert.equal(organization?.address?.addressRegion, "NE", `${file}: organization region is missing`);
+    assert.equal(organization?.address?.streetAddress, undefined, `${file}: public street address must stay hidden`);
     assert.equal(page.url, origin + path);
     assert.equal(page.name, decodeEntities(html.match(/<title>([^<]+)<\/title>/)[1]));
     assert.equal(page.description, decodeEntities(html.match(/<meta name="description" content="([^"]+)"/)[1]));
@@ -93,17 +98,24 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
   const text = visibleText(read("analytics.html"));
   assert.match(text, /\$\s*8,500\b/);
   assert.match(text, /30-Day Diagnostic/i);
-  assert.match(text, /\$\s*15,000\s*\/mo\b/);
+  assert.match(text, /\$\s*7,500\s*\/mo\b/);
   assert.match(text, /Credited in full against month 1 of a retainer signed within 90 days\./i);
   assert.match(text, /No initiation fee\./i);
   assert.match(text, /One-month initial term, then month-to-month with 30 days notice\./i);
   const pricePages = new Set(["analytics.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html"]);
   for (const [file] of pages) {
+    if (file === "contact.html") {
+      const allowed = /^\$\s*(?:8,500|125)\b/;
+      for (const [price] of visibleText(read(file)).matchAll(/\$\s*[\d,]+/g)) {
+        assert.match(price, allowed, `${file}: unexpected price ${price}`);
+      }
+      continue;
+    }
     if (!pricePages.has(file)) assert.doesNotMatch(visibleText(read(file)), /\$\s*\d/, `${file}: price outside analytics`);
   }
   // Service pages may repeat only the locked analytics prices, the $125 hourly rate, the MeasureMap
   // price ($12,500 one-time per deployment plus $125 per seat per month), and the prior-role figures.
-  const allowed = /^\$\s*(?:8,500|15,000|150,000|10,000|150|125|12,500)\b/;
+  const allowed = /^\$\s*(?:8,500|7,500|150,000|10,000|150|125|12,500)\b/;
   for (const file of [...pricePages].filter((name) => name !== "analytics.html")) {
     for (const [price] of visibleText(read(file)).matchAll(/\$\s*[\d,]+/g)) assert.match(price, allowed, `${file}: unexpected price ${price}`);
   }
@@ -116,7 +128,7 @@ test("service pages carry the hourly rate in copy, FAQ, and Service offers, with
     const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])["@graph"];
     const service = graph.find((node) => node["@type"] === "Service");
     const prices = (service?.offers ?? []).map((offer) => Number(offer.price ?? offer.priceSpecification?.price));
-    assert.deepEqual(prices.sort((a, b) => a - b), [125, 8500, 15000], `${file}: Service offers are stale`);
+    assert.deepEqual(prices.sort((a, b) => a - b), [125, 7500, 8500], `${file}: Service offers are stale`);
     assert.doesNotMatch(html, /christiangcallahan\.tech|github\.com|NY SPARCS|DuckDB|Parquet/i, `${file}: portfolio or GitHub reference`);
   }
   assert.match(visibleText(read("hire-a-data-engineer.html")), /How much does it cost to hire a data engineer\?/);
@@ -126,7 +138,7 @@ test("MeasureMap pricing is current and portfolio links are absent in the model 
   for (const file of ["llms.txt", "llms-full.txt"]) {
     const text = read(file);
     assert.match(text, /\$12,500 one-time per deployment plus \$125 per seat per month/, `${file}: MeasureMap price missing`);
-    assert.doesNotMatch(text, /7,500|25,000|christiangcallahan\.tech|github\.com/i, `${file}: stale price or portfolio link`);
+    assert.doesNotMatch(text, /\$15,000|25,000|christiangcallahan\.tech|github\.com/i, `${file}: stale price or portfolio link`);
   }
   assert.match(visibleText(read("rural-hospital-analytics.html")), /\$12,500 one-time per deployment plus \$125 per seat per month/);
 });
@@ -305,4 +317,12 @@ test("IndexNow key file is present at the site root and matches its filename", (
   const config = JSON.parse(read("vercel.json"));
   const sources = config.headers.map((rule) => rule.source).join("\n");
   assert.match(sources, new RegExp(key.replaceAll(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\.txt"));
+});
+
+test("Wyoming virtual office address is absent from public pages and model files", () => {
+  const files = [...pages.keys(), "llms.txt", "llms-full.txt", "privacy.md", "contact.md", "index.md"];
+  for (const file of files) {
+    const body = read(file);
+    assert.doesNotMatch(body, /Gould|Sheridan|82801|\bWY\b|Wyoming/i, `${file}: Wyoming virtual office address remains`);
+  }
 });

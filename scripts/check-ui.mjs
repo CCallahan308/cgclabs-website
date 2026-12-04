@@ -7,7 +7,7 @@ import { runInNewContext } from "node:vm";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const source = readFileSync(resolve(root, "assets/site.js"), "utf8");
-const pages = ["index.html", "data-engineering.html", "analytics.html", "website.html", "privacy.html", "cookies.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html"];
+const pages = ["index.html", "data-engineering.html", "analytics.html", "website.html", "contact.html", "privacy.html", "cookies.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html"];
 
 // Drawer and clipboard UI behavior are modeled. Live browser checks must also
 // verify layout, native Tab order, actual inert behavior, and clipboard permission.
@@ -321,25 +321,26 @@ for (const file of pages) {
     assert.match(drawer, /\binert(?:\s|=|>)/);
     assert.match(drawer, /\baria-hidden="true"/);
     assert.match(drawer, /\brole="dialog"/);
-    assert.doesNotMatch(html, /Book a call|message sent|call booked|booking confirmed/i);
+    assert.doesNotMatch(html, /message sent|call booked|booking confirmed/i);
     assert.doesNotMatch(html, /christian\.g\.callahan@gmail\.com/i, `${file}: obsolete Gmail contact remains`);
     assert.doesNotMatch(html, /christian\.g\.callahan@cgclabs\.io/i, `${file}: obsolete contact address remains`);
+    assert.doesNotMatch(html, /Gould|Sheridan|82801/i, `${file}: Wyoming virtual office address remains`);
+    const calendly = "https://calendly.com/christiangcallahan-cgclabs/20min";
+    assert.match(html, new RegExp(`class="btn btn-primary nav-cta" href="${calendly.replaceAll("/", "\\/")}"`));
+    assert.match(html, /Book a 20-min call/);
+    assert.match(html, /href="\/contact"/);
+    const phoneLinks = [...html.matchAll(/href="(tel:[^"]+)"/g)].map(([, raw]) => raw);
+    assert.ok(phoneLinks.length >= 1, `${file}: telephone link missing`);
+    for (const href of phoneLinks) assert.equal(href, "tel:+15163660716", `${file}: unexpected telephone href`);
+    assert.match(html, /\(516\) 366-0716/);
     const emailLinks = [...html.matchAll(/href="(mailto:[^"]+)"/g)]
       .map(([, raw]) => new URL(raw.replaceAll("&amp;", "&")));
     for (const url of emailLinks) assert.equal(url.pathname, "christian.g.callahan@cgclabs.org");
-    const inquiryLinks = emailLinks.filter((url) => url.searchParams.has("subject"));
-    assert.ok(inquiryLinks.length >= 2, `${file}: contextual inquiry links missing`);
-    for (const url of inquiryLinks) {
-      assert.equal(url.pathname, "christian.g.callahan@cgclabs.org");
-      assert.ok(url.searchParams.get("subject"));
-      const body = url.searchParams.get("body");
-      assert.ok(body, `${file}: email prompts missing`);
-      for (const prompt of ["Sources:", "Goal:", "Timeline:"]) assert.ok(body.includes(prompt), `${file}: ${prompt} prompt missing`);
-    }
+    assert.ok(emailLinks.length >= 1, `${file}: email links missing`);
     assert.equal([...html.matchAll(/<h2 class="footer-heading">(?:Services|About)<\/h2>/g)].length, 2, `${file}: footer heading structure changed`);
     assert.doesNotMatch(html, /<h6\b/);
-    assert.match(html, /assets\/style\.css\?v=20261129-wada-140/);
-    assert.match(html, /assets\/site\.js\?v=20261128-visual-1/);
+    assert.match(html, /assets\/style\.css\?v=20261203-contact-1/);
+    assert.match(html, /assets\/site\.js\?v=20261203-contact-1/);
     if (file !== "privacy.html" && file !== "cookies.html") {
       const fallback = html.match(/<div class="email-fallback">([\s\S]*?)<\/div>/)?.[1];
       assert.ok(fallback, `${file}: static email fallback missing`);
