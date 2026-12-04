@@ -1,6 +1,6 @@
 # CGC Labs: full site summary for language models
 
-CGC Labs (legal name CGC Ventures Holdings LLC) is an independent data engineering practice run by Christian Callahan. Sources: https://cgclabs.org/ and its subpages, as published December 2026. Contact: christian.g.callahan@cgclabs.org. Replies within one business day.
+CGC Labs (legal name CGC Ventures Holdings LLC) is an independent data engineering practice run by Christian Callahan, based in McCook, Nebraska. Sources: https://cgclabs.org/ and its subpages, as published December 2026. Contact: christian.g.callahan@cgclabs.org or (516) 366-0716. Book a 20-minute call: https://calendly.com/christiangcallahan-cgclabs/20min. Project brief: https://cgclabs.org/contact. Replies within one business day.
 
 ## Who it is for
 Teams with data to move or reports to maintain, of any size. Strong fit: hospitals, rural and Critical Access Hospitals, healthcare operations, and any organization migrating legacy records.
@@ -49,4 +49,7 @@ Self-hosted KPI registry and business glossary. Each metric gets a definition, o
 - Markdown for every page: send `Accept: text/markdown`, or add `.md` to the page path (home page: https://cgclabs.org/index.md).
 - Agent skills index (Agent Skills Discovery 0.2.0): https://cgclabs.org/.well-known/agent-skills/index.json
 - Content usage preferences for crawlers are in https://cgclabs.org/robots.txt (Content-Signal: search=yes, ai-input=yes, ai-train=yes).
-- CGC Labs has no public API, MCP server or agent-to-agent endpoint. Contact is by email.
+- CGC Labs has no public API, MCP server or agent-to-agent endpoint. Contact is by a 20-minute call, the project brief, email, or phone.
+
+## Contact (https://cgclabs.org/contact)
+Book a 20-minute call at https://calendly.com/christiangcallahan-cgclabs/20min, send a project brief on the contact page, email christian.g.callahan@cgclabs.org, or call (516) 366-0716. The brief asks for name, work email, company, role, what is needed, data stack, timeline, budget range, and a message.

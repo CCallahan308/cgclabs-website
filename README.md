@@ -36,7 +36,7 @@ Any static host: Vercel (preset "Other", output dir `.`), Netlify Drop (drag the
 
 The homepage and data engineering page address organizations of every size. Analytics is now a general business offer. Healthcare appears only in historical experience and results. Existing prices and proof figures remain unchanged.
 
-Unique page metadata, clean canonical URLs, linked organization/service/breadcrumb data, `robots.txt`, and a six-page `sitemap.xml` support discovery. Run `node scripts/check-seo.mjs` before release. See RUNBOOK.md for Search Console setup; publishing these files does not confirm indexing or rankings.
+Unique page metadata, clean canonical URLs, linked organization/service/breadcrumb data, `robots.txt`, and the public `sitemap.xml` support discovery. Run `node scripts/check-seo.mjs` before release. See RUNBOOK.md for Search Console setup; publishing these files does not confirm indexing or rankings.
 
 ## UX review fixes (2026-10-21)
 

@@ -8,7 +8,7 @@ url: https://cgclabs.org/website
 
 I build storefronts for independent retailers and move listings from Etsy or eBay. Your store runs on your domain, with your catalog and checkout.
 
-[Email your store link](mailto:christian.g.callahan@cgclabs.org) See what's included
+[Book a 20-min call](https://calendly.com/christiangcallahan-cgclabs/20min) See what's included
 
 Send your current store link and what you want to change. I'll reply within one business day.
 
@@ -38,6 +38,6 @@ You keep your domain, code, product data, and customer list. I provide a short r
 
 Send your store link, product count, and timeline. We can discuss catalog migration, ongoing costs, and the handoff. I'll reply within one business day.
 
-[Email your store link](mailto:christian.g.callahan@cgclabs.org)
+[Book a 20-min call](https://calendly.com/christiangcallahan-cgclabs/20min) [Send a project brief](https://cgclabs.org/contact)
 
 [christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)

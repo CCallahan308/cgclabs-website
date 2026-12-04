@@ -16,6 +16,7 @@ const pages = new Map([
   ["healthcare-data-engineering.html", "/healthcare-data-engineering"],
   ["rural-hospital-analytics.html", "/rural-hospital-analytics"],
   ["website.html", "/website"],
+  ["contact.html", "/contact"],
   ["privacy.html", "/privacy"],
   ["cookies.html", "/cookies"],
 ]);
@@ -53,6 +54,10 @@ for (const [file, path] of pages) {
     assert.ok(page, `${file}: WebPage structured data missing`);
     const organization = schema(file)["@graph"].find((node) => node["@type"] === "Organization");
     assert.equal(organization?.email, "christian.g.callahan@cgclabs.org", `${file}: organization contact email is stale`);
+    assert.equal(organization?.telephone, "+1-516-366-0716", `${file}: organization telephone is missing`);
+    assert.equal(organization?.address?.addressLocality, "McCook", `${file}: organization locality is missing`);
+    assert.equal(organization?.address?.addressRegion, "NE", `${file}: organization region is missing`);
+    assert.equal(organization?.address?.streetAddress, undefined, `${file}: public street address must stay hidden`);
     assert.equal(page.url, origin + path);
     assert.equal(page.name, decodeEntities(html.match(/<title>([^<]+)<\/title>/)[1]));
     assert.equal(page.description, decodeEntities(html.match(/<meta name="description" content="([^"]+)"/)[1]));
@@ -99,6 +104,13 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
   assert.match(text, /One-month initial term, then month-to-month with 30 days notice\./i);
   const pricePages = new Set(["analytics.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html"]);
   for (const [file] of pages) {
+    if (file === "contact.html") {
+      const allowed = /^\$\s*(?:8,500|125)\b/;
+      for (const [price] of visibleText(read(file)).matchAll(/\$\s*[\d,]+/g)) {
+        assert.match(price, allowed, `${file}: unexpected price ${price}`);
+      }
+      continue;
+    }
     if (!pricePages.has(file)) assert.doesNotMatch(visibleText(read(file)), /\$\s*\d/, `${file}: price outside analytics`);
   }
   // Service pages may repeat only the locked analytics prices, the $125 hourly rate, the MeasureMap
@@ -305,4 +317,12 @@ test("IndexNow key file is present at the site root and matches its filename", (
   const config = JSON.parse(read("vercel.json"));
   const sources = config.headers.map((rule) => rule.source).join("\n");
   assert.match(sources, new RegExp(key.replaceAll(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\.txt"));
+});
+
+test("Wyoming virtual office address is absent from public pages and model files", () => {
+  const files = [...pages.keys(), "llms.txt", "llms-full.txt", "privacy.md", "contact.md", "index.md"];
+  for (const file of files) {
+    const body = read(file);
+    assert.doesNotMatch(body, /Gould|Sheridan|82801|\bWY\b|Wyoming/i, `${file}: Wyoming virtual office address remains`);
+  }
 });

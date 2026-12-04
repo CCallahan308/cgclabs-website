@@ -8,7 +8,7 @@ url: https://cgclabs.org/analytics
 
 I build dashboards and define the metrics behind them. Trace a change to its source before deciding what to do.
 
-[Email your question](mailto:christian.g.callahan@cgclabs.org) See in-house results
+[Book a 20-min call](https://calendly.com/christiangcallahan-cgclabs/20min) See in-house results
 
 Send the metric you need to understand. I'll reply within one business day.
 
@@ -90,6 +90,6 @@ I build white-label dashboards and analysis in your format. NDA, MSA, and IC agr
 
 Send your question, data sources, and timeline. I'll reply within one business day so we can discuss the scope.
 
-[Email your question](mailto:christian.g.callahan@cgclabs.org)
+[Book a 20-min call](https://calendly.com/christiangcallahan-cgclabs/20min) [Send a project brief](https://cgclabs.org/contact)
 
 [christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)

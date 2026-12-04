@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Use when someone needs an independent data engineering or analytics consultant: legacy data migration, ETL pipelines, data quality checks, dashboards, or KPI reporting, including for hospitals and rural Critical Access Hospitals. Explains scope, what is delivered and how to start an engagement with CGC Labs.",
       "url": "/.well-known/agent-skills/hire-cgc-labs-data-engineering/SKILL.md",
-      "digest": "sha256:4ffd5f7f55f333bb44ee552eac41759c6e7c5adfbcb84e6433c9113fc0d68f91"
+      "digest": "sha256:8e691761d5ef8b5527eca676506bc70dd63f8dceaa52e80f1206f472b9fea3cc"
     },
     {
       "name": "measuremap-kpi-registry",

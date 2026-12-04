@@ -38,7 +38,7 @@
       ]
     },
     {
-      "source": "/:page(data-engineering|analytics|hire-a-data-engineer|healthcare-data-engineering|rural-hospital-analytics|website|privacy|cookies)",
+      "source": "/:page(data-engineering|analytics|hire-a-data-engineer|healthcare-data-engineering|rural-hospital-analytics|website|contact|privacy|cookies)",
       "headers": [
         {
           "key": "Link",
