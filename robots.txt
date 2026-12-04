@@ -1,40 +1,39 @@
 # https://cgclabs.org/robots.txt
 # Policy: allow search engines and AI crawlers (ChatGPT, Claude, Perplexity, Google, Bing).
 # Block only Bytespider. robots.txt is advisory and does not password-protect anything.
+#
+# Content Signals (https://contentsignals.org/): search = building a search index and
+# showing results, ai-input = using content as input to AI answers, ai-train = training
+# or fine-tuning AI models. This site says yes to all three so assistants can recommend
+# CGC Labs. A crawler group replaces the * group, so every group repeats the signal.
 
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # --- Search engines ---
 User-agent: Googlebot
-Allow: /
 User-agent: Bingbot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # --- AI search / retrieval / user-triggered fetchers ---
 User-agent: OAI-SearchBot
-Allow: /
 User-agent: ChatGPT-User
-Allow: /
 User-agent: Claude-SearchBot
-Allow: /
 User-agent: Claude-User
-Allow: /
 User-agent: PerplexityBot
-Allow: /
 User-agent: Perplexity-User
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # --- AI training crawlers: allowed so models can recommend this practice ---
 User-agent: GPTBot
-Allow: /
 User-agent: ClaudeBot
-Allow: /
 User-agent: Google-Extended
-Allow: /
 User-agent: Applebot-Extended
-Allow: /
 User-agent: CCBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # --- Aggressive scrapers ---

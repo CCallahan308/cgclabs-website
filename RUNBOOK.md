@@ -35,6 +35,14 @@ At the audit, `www.cgclabs.org` did not resolve and was absent from this Vercel 
 
 References: [Google's SEO guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), [sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap).
 
+## Agent readiness (Markdown for agents, Link headers, agent skills)
+
+- Markdown twins (`index.md`, `analytics.md`, ...) and `.well-known/agent-skills/index.json` are generated: run `node scripts/build-agent-files.mjs` after any page, skill or contact-email edit. `node scripts/check-seo.mjs` fails if they are stale.
+- `Accept: text/markdown` negotiation is done in Cloudflare, not Vercel (Vercel rewrites do not override static files, and Cloudflare's own Markdown for Agents needs a paid plan). Two zone Transform Rules (URL rewrite, phase `http_request_transform`) rewrite `/` to `/index.md` and `/<page>` to `/<page>.md` when the Accept header contains `text/markdown`. Rule descriptions start with "Markdown for agents". If a page is added, add it to the page list in the second rule, to `pages` in `scripts/build-agent-files.mjs`, and to `vercel.json`.
+- Verify: `curl -i -H 'Accept: text/markdown' https://cgclabs.org/` returns `content-type: text/markdown` and `vary: Accept`; the same request without the header returns HTML.
+- Scan: `curl -s -X POST https://isitagentready.com/api/scan -H 'content-type: application/json' -d '{"url":"https://cgclabs.org"}'`.
+- No A2A card, MCP server card, API catalog or OAuth metadata is published because no such endpoints exist. Add them only if CGC Labs ships one.
+
 ## [to fill]
 - Calendly URL (swap the mailto CTAs when available)
 - OG image (1200x630) if social previews are wanted

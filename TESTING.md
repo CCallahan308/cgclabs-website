@@ -16,3 +16,5 @@ Run `node scripts/check-seo.mjs`. This checks canonical and social URLs, crawl f
 ## Interaction regression checks
 
 Run `node scripts/check-ui.mjs`. The dependency-free tests exercise menu focus, background isolation, close paths, preserved state, desktop resize, and initial dialog/email contracts on all six pages. Browser checks must also verify native Tab order and inert behavior, visible focus, and responsive layout.
+
+After any page, skill or contact-email change, run `node scripts/build-agent-files.mjs` first. The search checks fail when the Markdown twins or the skills index digests are stale.
