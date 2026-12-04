@@ -12,6 +12,7 @@ The library-level rules apply here in full: `../CLAUDE.md` (non-negotiables, bra
 - `index.html`, `analytics.html`, `website.html`, `data-engineering.html`: pages
 - `hire-a-data-engineer.html`, `healthcare-data-engineering.html`, `rural-hospital-analytics.html`: SEO service pages (December 2026)
 - `*.md` next to each page (`index.md`, `analytics.md`, ...) and `.well-known/agent-skills/`: generated Markdown twins and the agent skills index. Served for `Accept: text/markdown` through the rewrites in `vercel.json`. After editing any page, SKILL.md, or the contact email, run `node scripts/build-agent-files.mjs` and commit the output (`--check` verifies it, and `scripts/check-seo.mjs` fails if it is stale). The two SKILL.md files are hand-written and carry no prices and the current contact email.
+- `blog/index.html` and `blog/*.html`: Insights (blog). Served at `/blog` and `/blog/<slug>` through `cleanUrls`. Each post carries BlogPosting and FAQPage JSON-LD, is listed in `sitemap.xml`, `llms.txt`, and the page maps in `scripts/`, and has a Markdown twin under `blog/`. Prior-employer rule applies: never name or identify the former hospital.
 - `assets/style.css`: all current design tokens and components; see DESIGN.md
 - `assets/site.js`: mobile nav drawer and nav scroll state
 - `assets/favicon.svg`

@@ -38,7 +38,7 @@
       ]
     },
     {
-      "source": "/:page(data-engineering|analytics|hire-a-data-engineer|healthcare-data-engineering|rural-hospital-analytics|website|contact|privacy|cookies)",
+      "source": "/:page(data-engineering|analytics|hire-a-data-engineer|healthcare-data-engineering|rural-hospital-analytics|website|contact|privacy|cookies|blog|blog/what-is-a-kpi-in-healthcare)",
       "headers": [
         {
           "key": "Link",
