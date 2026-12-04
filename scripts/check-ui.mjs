@@ -93,7 +93,7 @@ class Element {
   getClientRects() { return this.hidden ? [] : [{}]; }
 }
 
-function fixture({ activePage = false, email = false, clipboard, emailHref = "mailto:christian.g.callahan@gmail.com?subject=Project" } = {}) {
+function fixture({ activePage = false, email = false, clipboard, emailHref = "mailto:christian.g.callahan@cgclabs.org?subject=Project" } = {}) {
   const document = new Element("document");
   const body = new Element("body");
   const header = new Element("header", "nav");
@@ -106,14 +106,14 @@ function fixture({ activePage = false, email = false, clipboard, emailHref = "ma
   const first = new Element("a", "logo", { href: "/" });
   const close = new Element("button", "drawer-close");
   const service = new Element("a", "", { href: "/data-engineering" });
-  const last = new Element("a", "btn", { href: "mailto:christian.g.callahan@gmail.com" });
+  const last = new Element("a", "btn", { href: "mailto:christian.g.callahan@cgclabs.org" });
   const main = new Element("main");
   const backgroundLink = new Element("a", "", { href: "/analytics" });
   const emailFallback = new Element("div", "email-fallback");
   const emailLink = new Element("a", "", { href: emailHref });
   const emailCopy = new Element("button", "email-copy", { type: "button" });
   const emailStatus = new Element("span", "email-copy-status", { role: "status" });
-  emailLink.textContent = "christian.g.callahan@gmail.com";
+  emailLink.textContent = "christian.g.callahan@cgclabs.org";
   emailCopy.hidden = true;
   const existingInert = new Element("section");
   existingInert.inert = true;
@@ -265,7 +265,7 @@ test("missing clipboard access gives manual-copy guidance and keeps the address"
   const ui = fixture({ email: true });
   await clickCopy(ui);
   assert.equal(ui.emailStatus.textContent, "Select the email address and copy it manually.");
-  assert.equal(ui.emailLink.textContent, "christian.g.callahan@gmail.com");
+  assert.equal(ui.emailLink.textContent, "christian.g.callahan@cgclabs.org");
   assert.equal(ui.emailCopy.disabled, false);
 });
 
@@ -322,14 +322,15 @@ for (const file of pages) {
     assert.match(drawer, /\baria-hidden="true"/);
     assert.match(drawer, /\brole="dialog"/);
     assert.doesNotMatch(html, /Book a call|message sent|call booked|booking confirmed/i);
-    assert.doesNotMatch(html, /christian\.g\.callahan@cgclabs\.(?:org|io)/i, `${file}: obsolete contact address remains`);
+    assert.doesNotMatch(html, /christian\.g\.callahan@gmail\.com/i, `${file}: obsolete Gmail contact remains`);
+    assert.doesNotMatch(html, /christian\.g\.callahan@cgclabs\.io/i, `${file}: obsolete contact address remains`);
     const emailLinks = [...html.matchAll(/href="(mailto:[^"]+)"/g)]
       .map(([, raw]) => new URL(raw.replaceAll("&amp;", "&")));
-    for (const url of emailLinks) assert.equal(url.pathname, "christian.g.callahan@gmail.com");
+    for (const url of emailLinks) assert.equal(url.pathname, "christian.g.callahan@cgclabs.org");
     const inquiryLinks = emailLinks.filter((url) => url.searchParams.has("subject"));
     assert.ok(inquiryLinks.length >= 2, `${file}: contextual inquiry links missing`);
     for (const url of inquiryLinks) {
-      assert.equal(url.pathname, "christian.g.callahan@gmail.com");
+      assert.equal(url.pathname, "christian.g.callahan@cgclabs.org");
       assert.ok(url.searchParams.get("subject"));
       const body = url.searchParams.get("body");
       assert.ok(body, `${file}: email prompts missing`);
@@ -342,7 +343,7 @@ for (const file of pages) {
     if (file !== "privacy.html" && file !== "cookies.html") {
       const fallback = html.match(/<div class="email-fallback">([\s\S]*?)<\/div>/)?.[1];
       assert.ok(fallback, `${file}: static email fallback missing`);
-      assert.match(fallback, /<a href="mailto:[^"]+">christian\.g\.callahan@gmail\.com<\/a>/);
+      assert.match(fallback, /<a href="mailto:[^"]+">christian\.g\.callahan@cgclabs\.org<\/a>/);
       assert.match(fallback, /<button[^>]+\bhidden>Copy email<\/button>/);
       assert.match(fallback, /role="status" aria-live="polite"/);
     }

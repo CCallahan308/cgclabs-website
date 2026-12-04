@@ -23,4 +23,4 @@ MeasureMap is not a BI tool or a calculation engine. It documents meaning and ow
 - Pricing: https://measuremap.cgclabs.org/pricing
 - Docs and the CSV import template: https://measuremap.cgclabs.org/docs
 - MeasureMap is also included with the CGC Labs monthly analytics retainer: https://cgclabs.org/analytics
-- Questions or volume pricing: christian.g.callahan@gmail.com
+- Questions or volume pricing: christian.g.callahan@cgclabs.org

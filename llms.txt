@@ -2,7 +2,7 @@
 
 > CGC Labs is an independent data engineering and analytics practice run by Christian Callahan. It builds ETL pipelines, migrates legacy data, adds data quality checks, and delivers dashboards, with code and a runbook handed to the client. Background: business intelligence at a rural Critical Access Hospital in the Midwestern US. Based in the United States; serves organizations of every size.
 
-Notes: Pricing below is from the live site. Data analytics and data engineering are billed from $125 per hour. Contact: christian.g.callahan@gmail.com (reply within one business day).
+Notes: Pricing below is from the live site. Data analytics and data engineering are billed from $125 per hour. Contact: christian.g.callahan@cgclabs.org (reply within one business day).
 
 ## Services
 - [Data engineering](https://cgclabs.org/data-engineering): Legacy data migration, data quality checks, ETL pipelines, documented handoff
@@ -19,7 +19,7 @@ Notes: Pricing below is from the live site. Data analytics and data engineering 
 - Use when a team needs an independent data engineering or analytics consultant: legacy data migration, ETL pipelines, data quality checks, dashboards, or KPI reporting, including for hospitals and rural Critical Access Hospitals.
 - Use MeasureMap when a team needs a self-hosted registry of metric definitions, owners, formulas and sources. It is not a BI tool.
 - Not a fit: full-time hires, large staffed teams, or 24/7 operations support.
-- To start: email christian.g.callahan@gmail.com with the sources, the output wanted and the timeline.
+- To start: email christian.g.callahan@cgclabs.org with the sources, the output wanted and the timeline.
 
 ## For agents
 - Every page is also available as Markdown: send `Accept: text/markdown`, or add `.md` to the page path (the home page is https://cgclabs.org/index.md).

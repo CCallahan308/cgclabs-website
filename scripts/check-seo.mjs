@@ -52,7 +52,7 @@ for (const [file, path] of pages) {
     const page = schema(file)["@graph"]?.find((node) => node["@type"] === "WebPage");
     assert.ok(page, `${file}: WebPage structured data missing`);
     const organization = schema(file)["@graph"].find((node) => node["@type"] === "Organization");
-    assert.equal(organization?.email, "christian.g.callahan@gmail.com", `${file}: organization contact email is stale`);
+    assert.equal(organization?.email, "christian.g.callahan@cgclabs.org", `${file}: organization contact email is stale`);
     assert.equal(page.url, origin + path);
     assert.equal(page.name, decodeEntities(html.match(/<title>([^<]+)<\/title>/)[1]));
     assert.equal(page.description, decodeEntities(html.match(/<meta name="description" content="([^"]+)"/)[1]));

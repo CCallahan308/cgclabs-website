@@ -8,11 +8,11 @@ url: https://cgclabs.org/rural-hospital-analytics
 
 I build the reports, dashboards, and metric definitions that a small hospital team can run. I learned the job as the in-house BI analyst at a rural Critical Access Hospital.
 
-[Email your question](mailto:christian.g.callahan@gmail.com) See in-house results
+[Email your question](mailto:christian.g.callahan@cgclabs.org) See in-house results
 
 Send the metric you need to trust. I'll reply within one business day.
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)
 
 *A table row shows one metric with its owner and its source system, so anyone can trace the number.*
 
@@ -188,6 +188,6 @@ All services in one place.
 
 Send your question, data sources, and timeline. I'll reply within one business day so we can discuss the scope.
 
-[Email your question](mailto:christian.g.callahan@gmail.com)
+[Email your question](mailto:christian.g.callahan@cgclabs.org)
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)

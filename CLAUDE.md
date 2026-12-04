@@ -17,7 +17,7 @@ The library-level rules apply here in full: `../CLAUDE.md` (non-negotiables, bra
 - `assets/favicon.svg`
 
 ## Conventions
-- Current contact email: `christian.g.callahan@gmail.com`. Use it in displayed addresses, every mailto link, and organization structured data until the user requests another change.
+- Current contact email: `christian.g.callahan@cgclabs.org`. Use it in displayed addresses, every mailto link, and organization structured data until the user requests another change.
 - Copy: first person, founder-voiced, short sentences. No hype words, no emojis, no em dashes in any new copy.
 - Verified proof points only (see `../CLAUDE.md` #4). Prior employer stays "a rural Critical Access Hospital in the Midwestern US."
 - Prices (owner decision, 2026-12-02): the locked numbers on `analytics.html` ($8,500 diagnostic, $15,000/mo retainer), the hourly rate (data analytics and data engineering start at $125/hour), and MeasureMap ($12,500 one-time per deployment plus $125 per seat per month, volume pricing and a 12-month payment plan discount available; never invent discount percentages, say contact for volume pricing). The hourly rate and MeasureMap price appear on the three SEO service pages (`hire-a-data-engineer.html`, `healthcare-data-engineering.html`, `rural-hospital-analytics.html`), `llms.txt` and `llms-full.txt`. No other prices anywhere.

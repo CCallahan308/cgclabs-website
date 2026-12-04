@@ -8,11 +8,11 @@ url: https://cgclabs.org/healthcare-data-engineering
 
 I build and check the data pipelines behind hospital reporting. My background is business intelligence inside a rural Critical Access Hospital, so I know how a mismatched record count or a late submission lands on a small team.
 
-[Email your project](mailto:christian.g.callahan@gmail.com) See what you receive
+[Email your project](mailto:christian.g.callahan@cgclabs.org) See what you receive
 
 Name the systems, the report, and the deadline. I'll reply within one business day.
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)
 
 *Records from several hospital systems pass through quality checks before they reach a report.*
 
@@ -182,6 +182,6 @@ All services in one place.
 
 Send the systems involved, the report that depends on them, and your deadline. I'll reply within one business day so we can discuss the scope.
 
-[Email your project](mailto:christian.g.callahan@gmail.com)
+[Email your project](mailto:christian.g.callahan@cgclabs.org)
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)
