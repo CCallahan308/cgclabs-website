@@ -74,7 +74,7 @@ Credited in full against month 1 of a retainer signed within 90 days.
 
 ### Monthly Retainer
 
-$15,000/mo
+$7,500/mo
 
 For ongoing dashboard and analysis work. The retainer includes metric governance and [MeasureMap](https://measuremap.cgclabs.org/) at no separate fee.
 
@@ -144,7 +144,7 @@ A contractor fits work with a clear start and end, such as a migration, a rebuil
 
 ### How much does it cost to hire a data engineer?
 
-I bill data engineering and data analytics starting at $125 per hour. Pipeline and migration projects are priced after we agree on scope, before work starts. If you begin with a question about your data, the 30-Day Diagnostic is $8,500, and it is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month.
+I bill data engineering and data analytics starting at $125 per hour. Pipeline and migration projects are priced after we agree on scope, before work starts. If you begin with a question about your data, the 30-Day Diagnostic is $8,500, and it is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $7,500 per month.
 
 ### What do I own when the work is done?
 

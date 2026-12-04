@@ -88,7 +88,7 @@ Credited in full against month 1 of a retainer signed within 90 days.
 
 ### Monthly Retainer
 
-$15,000/mo
+$7,500/mo
 
 For ongoing dashboard and analysis work. The retainer includes metric governance and [MeasureMap](https://measuremap.cgclabs.org/) at no separate fee.
 
@@ -148,7 +148,7 @@ In my prior role, custom reporting replaced a $150,000 vendor implementation and
 
 ### How much does rural hospital analytics cost?
 
-I bill data analytics and data engineering starting at $125 per hour. The 30-Day Diagnostic is $8,500 and is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month, with no initiation fee, a one-month initial term, then month-to-month with 30 days notice.
+I bill data analytics and data engineering starting at $125 per hour. The 30-Day Diagnostic is $8,500 and is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $7,500 per month, with no initiation fee, a one-month initial term, then month-to-month with 30 days notice.
 
 ### Do I need MeasureMap?
 

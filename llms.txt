@@ -6,10 +6,10 @@ Notes: Pricing below is from the live site. Data analytics and data engineering 
 
 ## Services
 - [Data engineering](https://cgclabs.org/data-engineering): Legacy data migration, data quality checks, ETL pipelines, documented handoff
-- [Hire a data engineer](https://cgclabs.org/hire-a-data-engineer): How to hire an independent contract data engineer: scope, deliverables, what to send, what you own at handoff. From $125/hour; 30-Day Diagnostic $8,500; monthly retainer $15,000/mo
+- [Hire a data engineer](https://cgclabs.org/hire-a-data-engineer): How to hire an independent contract data engineer: scope, deliverables, what to send, what you own at handoff. From $125/hour; 30-Day Diagnostic $8,500; monthly retainer $7,500/mo
 - [Healthcare data engineering](https://cgclabs.org/healthcare-data-engineering): Migration data mapping, quality checks, scheduled loads, and reporting for hospital data. From $125/hour
-- [Rural hospital analytics](https://cgclabs.org/rural-hospital-analytics): KPI definitions, automated recurring reports, and dashboards for rural and Critical Access Hospitals. From $125/hour; 30-Day Diagnostic $8,500; monthly retainer $15,000/mo
-- [Business analytics](https://cgclabs.org/analytics): Executive dashboards, diagnostic analysis, metric governance. 30-Day Diagnostic $8,500; monthly retainer $15,000/mo (MeasureMap included)
+- [Rural hospital analytics](https://cgclabs.org/rural-hospital-analytics): KPI definitions, automated recurring reports, and dashboards for rural and Critical Access Hospitals. From $125/hour; 30-Day Diagnostic $8,500; monthly retainer $7,500/mo
+- [Business analytics](https://cgclabs.org/analytics): Executive dashboards, diagnostic analysis, metric governance. 30-Day Diagnostic $8,500; monthly retainer $7,500/mo (MeasureMap included)
 - [Storefront websites](https://cgclabs.org/website): Storefronts for independent retailers and Etsy/eBay catalog migration; client keeps domain, code and customer list
 
 ## Product

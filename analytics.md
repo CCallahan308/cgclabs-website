@@ -74,7 +74,7 @@ Credited in full against month 1 of a retainer signed within 90 days.
 
 ### Monthly Retainer
 
-$15,000/mo
+$7,500/mo
 
 For ongoing dashboard and analysis work. The retainer includes metric governance and MeasureMap at no separate fee.
 

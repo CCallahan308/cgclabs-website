@@ -74,7 +74,7 @@ Credited in full against month 1 of a retainer signed within 90 days.
 
 ### Monthly Retainer
 
-$15,000/mo
+$7,500/mo
 
 For ongoing dashboard and analysis work. The retainer includes metric governance and [MeasureMap](https://measuremap.cgclabs.org/) at no separate fee.
 
@@ -142,7 +142,7 @@ Raise it in your first email. This site makes no compliance claims, and your org
 
 ### How much does a healthcare data engineer cost?
 
-I bill data engineering and data analytics starting at $125 per hour. Pipeline and migration projects are priced after we agree on scope, before work starts. The 30-Day Diagnostic is $8,500 and is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $15,000 per month.
+I bill data engineering and data analytics starting at $125 per hour. Pipeline and migration projects are priced after we agree on scope, before work starts. The 30-Day Diagnostic is $8,500 and is credited in full against month 1 of a retainer signed within 90 days. The monthly retainer is $7,500 per month.
 
 ### Do I need MeasureMap?
 

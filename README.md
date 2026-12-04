@@ -48,7 +48,7 @@ The mobile menu hides closed controls from interaction, contains focus while ope
 - Only the verified proof points: 22-point NPS lift, first-ever 75th percentile, $150K vendor replaced, $10K/yr savings, 200+ reports/submissions with zero missed deadlines, Veradigm-to-Paragon BI-side alongside Altera.
 - Attribute historical hospital outcomes to prior in-house employment. Do not claim four years.
 - Prior employer is always "a rural Critical Access Hospital in the Midwestern US." Never named.
-- Prices: $8,500 diagnostic and $15,000/mo retainer appear on analytics.html only, in exactly that form.
+- Prices: $8,500 diagnostic and $7,500/mo retainer appear on analytics.html only, in exactly that form.
 - No hype words, no emojis, no em dashes, first-person founder voice.
 
 ## To fill later
