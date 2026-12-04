@@ -10,12 +10,12 @@ Christian Callahan / CGC Labs
 
 I am a contract data engineer and BI analyst. I build pipelines, move legacy records, and turn checked data into reports your team can use.
 
-[Email your project](mailto:christian.g.callahan@gmail.com) [See data engineering](https://cgclabs.org/data-engineering)
+[Email your project](mailto:christian.g.callahan@cgclabs.org) [See data engineering](https://cgclabs.org/data-engineering)
 
 For teams with data to move or reports to maintain.
 I'll reply within one business day.
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)
 
 *Databases, files, and legacy systems feed a pipeline with quality checks, then documented datasets for analytics and AI. Code and runbook are included in the handoff.*
 
@@ -78,6 +78,6 @@ I run CGC Labs and handle the build and documentation. You work directly with me
 
 Tell me where your data lives, what you need from it, and your timeline. I'll reply within one business day to discuss scope.
 
-[Email your project](mailto:christian.g.callahan@gmail.com)
+[Email your project](mailto:christian.g.callahan@cgclabs.org)
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)

@@ -8,11 +8,11 @@ url: https://cgclabs.org/analytics
 
 I build dashboards and define the metrics behind them. Trace a change to its source before deciding what to do.
 
-[Email your question](mailto:christian.g.callahan@gmail.com) See in-house results
+[Email your question](mailto:christian.g.callahan@cgclabs.org) See in-house results
 
 Send the metric you need to understand. I'll reply within one business day.
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)
 
 *Source data is organized around a defined metric, then used to ask what changed, why, and what comes next.*
 
@@ -84,12 +84,12 @@ No initiation fee. One-month initial term, then month-to-month with 30 days noti
 
 I build white-label dashboards and analysis in your format. NDA, MSA, and IC agreements are ready. Each engagement is quoted separately.
 
-[Discuss a workstream](mailto:christian.g.callahan@gmail.com)
+[Discuss a workstream](mailto:christian.g.callahan@cgclabs.org)
 
 ## Which metric needs a closer look?
 
 Send your question, data sources, and timeline. I'll reply within one business day so we can discuss the scope.
 
-[Email your question](mailto:christian.g.callahan@gmail.com)
+[Email your question](mailto:christian.g.callahan@cgclabs.org)
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)

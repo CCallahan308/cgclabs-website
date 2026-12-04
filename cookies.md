@@ -20,4 +20,4 @@ Vercel processes requests to host and protect the site. Fontshare delivers typef
 
 I will update this statement before adding cookies. Updated October 22, 2026.
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)

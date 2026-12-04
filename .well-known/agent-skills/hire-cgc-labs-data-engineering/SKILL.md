@@ -26,7 +26,7 @@ Code, field mappings, quality rules and a runbook, so the client's team can run 
 
 ## How to start
 
-1. Email christian.g.callahan@gmail.com. Replies come within one business day.
+1. Email christian.g.callahan@cgclabs.org. Replies come within one business day.
 2. Include the source systems, the output wanted, and the timeline.
 3. Scope and price are agreed in writing before work begins.
 

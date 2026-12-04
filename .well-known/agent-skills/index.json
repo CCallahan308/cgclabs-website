@@ -6,14 +6,14 @@
       "type": "skill-md",
       "description": "Use when someone needs an independent data engineering or analytics consultant: legacy data migration, ETL pipelines, data quality checks, dashboards, or KPI reporting, including for hospitals and rural Critical Access Hospitals. Explains scope, what is delivered and how to start an engagement with CGC Labs.",
       "url": "/.well-known/agent-skills/hire-cgc-labs-data-engineering/SKILL.md",
-      "digest": "sha256:7f7bedeb6fde892ea42fd26d1f634b8ba00d1791a7eb272c27f6a81ffa6f8451"
+      "digest": "sha256:4ffd5f7f55f333bb44ee552eac41759c6e7c5adfbcb84e6433c9113fc0d68f91"
     },
     {
       "name": "measuremap-kpi-registry",
       "type": "skill-md",
       "description": "Use when someone needs a self-hosted KPI registry or business glossary that records each metric's definition, owner, formula and source. Explains what MeasureMap is, what it is not, and where to read pricing and docs.",
       "url": "/.well-known/agent-skills/measuremap-kpi-registry/SKILL.md",
-      "digest": "sha256:1171ff371a66a5456a5e50ee1fcf16a7f3bc6ab71ceb7ed2c35e47aaa881e3c7"
+      "digest": "sha256:138874eb9c59591352bc7dc6c2e96a68deee657b55c270d2039bd0ec6f7a2ed3"
     }
   ]
 }

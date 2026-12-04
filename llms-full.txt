@@ -1,6 +1,6 @@
 # CGC Labs: full site summary for language models
 
-CGC Labs (legal name CGC Ventures Holdings LLC) is an independent data engineering practice run by Christian Callahan. Sources: https://cgclabs.org/ and its subpages, as published December 2026. Contact: christian.g.callahan@gmail.com. Replies within one business day.
+CGC Labs (legal name CGC Ventures Holdings LLC) is an independent data engineering practice run by Christian Callahan. Sources: https://cgclabs.org/ and its subpages, as published December 2026. Contact: christian.g.callahan@cgclabs.org. Replies within one business day.
 
 ## Who it is for
 Teams with data to move or reports to maintain, of any size. Strong fit: hospitals, rural and Critical Access Hospitals, healthcare operations, and any organization migrating legacy records.

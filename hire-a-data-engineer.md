@@ -8,11 +8,11 @@ url: https://cgclabs.org/hire-a-data-engineer
 
 I am an independent contract data engineer, sometimes called a freelance data engineer or a data engineering consultant. I build the pipeline, check the data, and hand over the code and a runbook.
 
-[Email your project](mailto:christian.g.callahan@gmail.com) See what you receive
+[Email your project](mailto:christian.g.callahan@cgclabs.org) See what you receive
 
 Share your sources, goal, and timeline. I'll reply within one business day.
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)
 
 *A scoped request becomes a checked build, then a handoff of code and a runbook to your team.*
 
@@ -192,6 +192,6 @@ All services in one place.
 
 Send your source systems, the output you need, and your timeline. I'll reply within one business day. We agree on scope and price before work starts.
 
-[Email your project](mailto:christian.g.callahan@gmail.com)
+[Email your project](mailto:christian.g.callahan@cgclabs.org)
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)

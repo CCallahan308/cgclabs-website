@@ -8,11 +8,11 @@ url: https://cgclabs.org/website
 
 I build storefronts for independent retailers and move listings from Etsy or eBay. Your store runs on your domain, with your catalog and checkout.
 
-[Email your store link](mailto:christian.g.callahan@gmail.com) See what's included
+[Email your store link](mailto:christian.g.callahan@cgclabs.org) See what's included
 
 Send your current store link and what you want to change. I'll reply within one business day.
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)
 
 *Product listings move into a storefront with a checkout and order operations, while ownership stays with the retailer.*
 
@@ -38,6 +38,6 @@ You keep your domain, code, product data, and customer list. I provide a short r
 
 Send your store link, product count, and timeline. We can discuss catalog migration, ongoing costs, and the handoff. I'll reply within one business day.
 
-[Email your store link](mailto:christian.g.callahan@gmail.com)
+[Email your store link](mailto:christian.g.callahan@cgclabs.org)
 
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)

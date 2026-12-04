@@ -26,4 +26,4 @@ I will update this statement before adding data collection. Updated October 22, 
 
 CGC Ventures Holdings LLC, trading as CGC Labs.
 30 N Gould St #46383, Sheridan, WY 82801.
-[christian.g.callahan@gmail.com](mailto:christian.g.callahan@gmail.com)
+[christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)
