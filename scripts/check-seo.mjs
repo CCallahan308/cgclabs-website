@@ -3,6 +3,8 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
+import { createHash } from "node:crypto";
+import { expectedFiles } from "./build-agent-files.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const origin = "https://cgclabs.org";
@@ -215,4 +217,49 @@ test("local links, resources, and fragment targets exist", () => {
       }
     }
   }
+});
+
+test("robots.txt declares Content Signals for every crawler group except the blocked one", () => {
+  const groups = read("robots.txt").split(/\n\s*\n/).filter((block) => /^User-agent:/m.test(block));
+  assert.ok(groups.length >= 4);
+  for (const group of groups) {
+    if (/^User-agent: Bytespider$/m.test(group)) continue;
+    assert.match(group, /^Content-Signal: search=yes, ai-input=yes, ai-train=yes$/m);
+  }
+});
+
+test("Markdown twins and the agent skills index are up to date (run scripts/build-agent-files.mjs)", () => {
+  for (const [file, content] of expectedFiles()) {
+    assert.ok(existsSync(resolve(root, file)), `${file}: missing`);
+    assert.equal(read(file), content, `${file}: out of date`);
+  }
+});
+
+test("agent skills index digests match the SKILL.md files and skills name no API or MCP endpoint", () => {
+  const index = JSON.parse(read(".well-known/agent-skills/index.json"));
+  assert.equal(index.$schema, "https://schemas.agentskills.io/discovery/0.2.0/schema.json");
+  assert.ok(index.skills.length >= 1);
+  for (const skill of index.skills) {
+    assert.match(skill.name, /^[a-z0-9]+(-[a-z0-9]+)*$/);
+    assert.equal(skill.type, "skill-md");
+    const body = read(skill.url.slice(1));
+    assert.equal(skill.digest, "sha256:" + createHash("sha256").update(readFileSync(resolve(root, skill.url.slice(1)))).digest("hex"));
+    assert.match(body, new RegExp(`^name: ${skill.name}$`, "m"));
+    assert.doesNotMatch(body, /\$\s*\d|christiangcallahan\.tech|github\.com|[\u2013\u2014]/, `${skill.name}: price, portfolio link or dash`);
+  }
+});
+
+test("vercel.json negotiates Markdown for every public page and sends discovery Link headers", () => {
+  const config = JSON.parse(read("vercel.json"));
+  const rewrites = config.rewrites ?? [];
+  const sources = rewrites.map((rule) => rule.source).join("|");
+  for (const [, path] of pages) {
+    if (path === "/") assert.ok(rewrites.some((rule) => rule.source === "/" && rule.destination === "/index.md"));
+    else assert.ok(new RegExp(`\\b${path.slice(1)}\\b`).test(sources), `${path}: no Markdown rewrite`);
+  }
+  for (const rule of rewrites) assert.equal(rule.has?.[0]?.key, "accept");
+  const headers = config.headers.flatMap((rule) => rule.headers.map((header) => [rule.source, header.key, header.value]));
+  assert.ok(headers.some(([source, key, value]) => source === "/" && key === "Vary" && value === "Accept"));
+  assert.ok(headers.some(([source, key, value]) => source === "/" && key === "Link" && value.includes('rel="describedby"')));
+  assert.ok(headers.some(([, key, value]) => key === "Content-Type" && value.startsWith("text/markdown")));
 });

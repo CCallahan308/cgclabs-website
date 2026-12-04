@@ -44,3 +44,9 @@ Product pages, collections, cart and checkout for independent retailers; migrati
 
 ## MeasureMap (https://measuremap.cgclabs.org/)
 Self-hosted KPI registry and business glossary. Each metric gets a definition, owner, written formula, source reference and reporting link. Not a BI tool or calculation engine; it documents meaning and ownership while existing tools run the data. Pricing: $12,500 one-time per deployment plus $125 per seat per month, with volume pricing and a 12-month payment plan discount available (contact for volume pricing). Included with the CGC Labs monthly retainer at no separate fee. CSV import template with ten fields: https://measuremap.cgclabs.org/docs
+
+## Machine-readable access
+- Markdown for every page: send `Accept: text/markdown`, or add `.md` to the page path (home page: https://cgclabs.org/index.md).
+- Agent skills index (Agent Skills Discovery 0.2.0): https://cgclabs.org/.well-known/agent-skills/index.json
+- Content usage preferences for crawlers are in https://cgclabs.org/robots.txt (Content-Signal: search=yes, ai-input=yes, ai-train=yes).
+- CGC Labs has no public API, MCP server or agent-to-agent endpoint. Contact is by email.
