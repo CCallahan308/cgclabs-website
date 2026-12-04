@@ -3,7 +3,7 @@
   "trailingSlash": false,
   "headers": [
     {
-      "source": "/(robots.txt|llms.txt|llms-full.txt)",
+      "source": "/(robots.txt|llms.txt|llms-full.txt|0870b715cf9096e766244c342a2ff107.txt)",
       "headers": [
         {
           "key": "Cache-Control",

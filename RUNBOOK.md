@@ -46,3 +46,12 @@ References: [Google's SEO guide](https://developers.google.com/search/docs/funda
 ## [to fill]
 - Calendly URL (swap the mailto CTAs when available)
 - OG image (1200x630) if social previews are wanted
+
+## IndexNow
+
+Bing (and partners that use the IndexNow protocol) are notified of published URLs by a GitHub Action on push to `main`.
+
+- The key file is a 32-character hex file at the site root, currently `0870b715cf9096e766244c342a2ff107.txt`, also served at `https://cgclabs.org/0870b715cf9096e766244c342a2ff107.txt`. The file body is the key itself.
+- `.github/workflows/indexnow.yml` waits until that file returns HTTP 200 with the matching body, then POSTs every URL in `sitemap.xml` to `https://api.indexnow.org/indexnow`.
+- To run the same ping locally after a deploy: `node scripts/ping-indexnow.mjs --wait`.
+- If you rotate the key, replace the `.txt` file, update the filename in the `vercel.json` text-file header source, and keep a single hex-named key file in the site root.

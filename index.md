@@ -56,6 +56,18 @@ I build repeatable data loads with quality checks and instructions your team can
 
 [I build your storefront and move your catalog from Etsy or eBay. You keep the code and product data.](https://cgclabs.org/website)
 
+### Hire a data engineer
+
+[I work as an independent consultant. We agree on scope and price first. You keep the code and the runbook.](https://cgclabs.org/hire-a-data-engineer)
+
+### Healthcare data engineering
+
+[Migration mapping, quality checks, and reports for hospitals, from my prior work as a hospital BI analyst.](https://cgclabs.org/healthcare-data-engineering)
+
+### Rural hospital analytics
+
+[KPI definitions and automated reports for rural and Critical Access Hospitals.](https://cgclabs.org/rural-hospital-analytics)
+
 ## Agree on the work. Keep what I build.
 
 ### Scope it.

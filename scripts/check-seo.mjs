@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
@@ -258,4 +258,51 @@ test("vercel.json serves Markdown twins as text/markdown and sends discovery Lin
   assert.ok(headers.some(([source, key, value]) => source === "/" && key === "Link" && value.includes('rel="describedby"')));
   assert.ok(headers.some(([source, key, value]) => source === "/(.*)\\.md" && key === "Content-Type" && value.startsWith("text/markdown")));
   assert.ok(headers.some(([source, key, value]) => source === "/(.*)\\.md" && key === "Vary" && value === "Accept"));
+});
+
+test("homepage, nav, and footer link to the service and focus pages", () => {
+  const needed = [
+    "/data-engineering",
+    "/analytics",
+    "/hire-a-data-engineer",
+    "/healthcare-data-engineering",
+    "/rural-hospital-analytics",
+  ];
+  for (const [file] of pages) {
+    const html = read(file);
+    const nav = html.match(/<ul class="nav-links">([\s\S]*?)<\/ul>/)?.[1] ?? "";
+    const drawer = html.match(/<ul class="drawer-links">([\s\S]*?)<\/ul>/)?.[1] ?? "";
+    const footer = html.match(/<footer class="footer">([\s\S]*?)<\/footer>/)?.[1] ?? "";
+    for (const path of needed) {
+      const href = `href="${path}"`;
+      assert.match(nav, new RegExp(href.replaceAll("/", "\\/")), `${file}: nav missing ${path}`);
+      assert.match(drawer, new RegExp(href.replaceAll("/", "\\/")), `${file}: drawer missing ${path}`);
+      assert.match(footer, new RegExp(href.replaceAll("/", "\\/")), `${file}: footer missing ${path}`);
+    }
+  }
+  const home = read("index.html");
+  const main = home.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? "";
+  for (const path of needed) {
+    assert.match(main, new RegExp(`href="${path.replaceAll("/", "\\/")}"`), `index.html main missing ${path}`);
+  }
+});
+
+test("sitemap lastmod dates are present and valid", () => {
+  const xml = read("sitemap.xml");
+  const dates = [...xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((match) => match[1]);
+  assert.equal(dates.length, pages.size);
+  for (const date of dates) {
+    assert.match(date, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(!Number.isNaN(Date.parse(`${date}T00:00:00Z`)), `invalid lastmod ${date}`);
+  }
+});
+
+test("IndexNow key file is present at the site root and matches its filename", () => {
+  const names = readdirSync(root).filter((name) => /^[a-f0-9]{8,128}\.txt$/i.test(name));
+  assert.equal(names.length, 1, "expected one IndexNow key file in the site root");
+  const key = names[0].slice(0, -4);
+  assert.equal(read(names[0]).trim(), key);
+  const config = JSON.parse(read("vercel.json"));
+  const sources = config.headers.map((rule) => rule.source).join("\n");
+  assert.match(sources, new RegExp(key.replaceAll(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\.txt"));
 });
