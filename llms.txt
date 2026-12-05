@@ -32,6 +32,7 @@ Notes: Pricing below is from the live site. Data analytics and data engineering 
 - [All Insights](https://cgclabs.org/blog)
 
 ## Optional
+- [About Christian Callahan](https://cgclabs.org/about): Who runs CGC Labs, background, training, and how to start
 - [Contact](https://cgclabs.org/contact): Book a 20-minute call or send a project brief
 - [Privacy](https://cgclabs.org/privacy)
 - [Cookies](https://cgclabs.org/cookies)

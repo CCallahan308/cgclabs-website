@@ -51,5 +51,8 @@ Self-hosted KPI registry and business glossary. Each metric gets a definition, o
 - Content usage preferences for crawlers are in https://cgclabs.org/robots.txt (Content-Signal: search=yes, ai-input=yes, ai-train=yes).
 - CGC Labs has no public API, MCP server or agent-to-agent endpoint. Contact is by a 20-minute call, the project brief, email, or phone.
 
+## About (https://cgclabs.org/about)
+Christian Callahan is a data engineering and data analytics consultant in McCook, Nebraska, and the founder of CGC Labs and MeasureMap. The page covers his background in hospital analytics, his training (bachelor's degree in business administration; Master's in Data Science and MBA in progress), and his view that a small set of well-defined measures beats a wall of tiles.
+
 ## Contact (https://cgclabs.org/contact)
 Book a 20-minute call at https://calendly.com/christiangcallahan-cgclabs/20min, send a project brief on the contact page, email christian.g.callahan@cgclabs.org, or call (516) 366-0716. The brief asks for name, work email, company, role, what is needed, data stack, timeline, budget range, and a message.
