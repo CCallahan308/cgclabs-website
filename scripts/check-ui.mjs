@@ -339,8 +339,8 @@ for (const file of pages) {
     assert.ok(emailLinks.length >= 1, `${file}: email links missing`);
     assert.equal([...html.matchAll(/<h2 class="footer-heading">(?:Services|About)<\/h2>/g)].length, 2, `${file}: footer heading structure changed`);
     assert.doesNotMatch(html, /<h6\b/);
-    assert.match(html, /assets\/style\.css\?v=20261204-blog-1/);
-    assert.match(html, /assets\/site\.js\?v=20261204-blog-1/);
+    assert.match(html, /assets\/style\.css\?v=20261205-ga-1/);
+    assert.match(html, /assets\/site\.js\?v=20261205-ga-1/);
     if (file !== "privacy.html" && file !== "cookies.html" && !file.startsWith("blog/")) {
       const fallback = html.match(/<div class="email-fallback">([\s\S]*?)<\/div>/)?.[1];
       assert.ok(fallback, `${file}: static email fallback missing`);

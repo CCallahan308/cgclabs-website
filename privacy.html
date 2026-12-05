@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy | CGC Labs</title>
-<meta name="description" content="How CGC Labs handles contact form submissions, email, hosting requests, and fonts. No advertising trackers or visitor accounts.">
+<meta name="description" content="How CGC Labs handles contact form submissions, email, hosting requests, fonts, and site analytics. How to opt out of analytics, including with Global Privacy Control.">
 <link rel="canonical" href="https://cgclabs.org/privacy">
 <meta property="og:title" content="Privacy | CGC Labs">
-<meta property="og:description" content="How CGC Labs handles contact form submissions, email, hosting requests, and fonts. No advertising trackers or visitor accounts.">
+<meta property="og:description" content="How CGC Labs handles contact form submissions, email, hosting requests, fonts, and site analytics. How to opt out of analytics, including with Global Privacy Control.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cgclabs.org/privacy">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261022-2">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800&amp;display=swap">
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&amp;display=swap">
-<link rel="stylesheet" href="assets/style.css?v=20261204-blog-1">
+<link rel="stylesheet" href="assets/style.css?v=20261205-ga-1">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:site_name" content="CGC Labs">
 <script type="application/ld+json">
@@ -58,7 +58,7 @@
       "@id": "https://cgclabs.org/privacy#webpage",
       "name": "Privacy | CGC Labs",
       "url": "https://cgclabs.org/privacy",
-      "description": "How CGC Labs handles contact form submissions, email, hosting requests, and fonts. No advertising trackers or visitor accounts.",
+      "description": "How CGC Labs handles contact form submissions, email, hosting requests, fonts, and site analytics. How to opt out of analytics, including with Global Privacy Control.",
       "isPartOf": {
         "@id": "https://cgclabs.org/#website"
       },
@@ -140,8 +140,8 @@
 </aside>
 
 <main id="main">
-  <section class="legal-hero"><div class="container"><span class="eyebrow">CGC Labs / Legal</span><h1>Privacy.</h1><p class="lead">No accounts, analytics, or advertising trackers. You can book a call, send a project brief, or email me.</p></div></section>
-  <section class="legal-section"><div class="container legal-layout"><span class="eyebrow">Updated December 3, 2026</span><div class="legal-copy"><h2 class="h3">Contact form and email</h2>
+  <section class="legal-hero"><div class="container"><span class="eyebrow">CGC Labs / Legal</span><h1>Privacy.</h1><p class="lead">Some analytics are tracked and logged to understand site traffic and improve search visibility. There are no accounts and no ads. You can opt out at any time.</p></div></section>
+  <section class="legal-section"><div class="container legal-layout"><span class="eyebrow">Updated December 5, 2026</span><div class="legal-copy"><h2 class="h3">Contact form and email</h2>
       <p>If you send the project brief on the <a href="/contact">contact page</a>, I receive your name, work email, company, role, what you need, data stack, timeline, budget range, and message. The form is delivered by <a href="https://formsubmit.co/">FormSubmit</a>, which sends those answers to my email. I use that information to reply and complete the work discussed. I keep correspondence only as long as needed. I do not add you to mailing lists, or share or sell your address. Email me to request deletion.</p>
       <p>You can also email me directly. I use your address and message the same way.</p>
 
@@ -151,11 +151,26 @@
       <h2 class="h3">Hosting and fonts</h2>
       <p>Vercel processes your IP address, requested page, and request time to serve and protect the site. See <a href="https://vercel.com/legal/privacy-policy">Vercel's privacy notice</a>. Fontshare receives font requests, including your IP address, directly from your browser.</p>
 
+      <h2 class="h3" id="analytics">Analytics</h2>
+      <p>This site uses Google Analytics 4 to count visits and see how people find and use the site. Some of your activity is tracked and logged for that purpose, so I can understand site traffic and improve search visibility. I do not use it to identify you, and I do not run advertising or retargeting.</p>
+      <p>Google Analytics collects the pages you view, when you view them, the page that referred you, your approximate location (country, region, and city, taken from your IP address), your browser, device, and screen type, and interactions such as scrolling, outbound link clicks, file downloads, and clicks on the "Book a 20-min call" links. Google does not log or store full IP addresses in Google Analytics 4. Google signals and ad personalization are turned off, and ad storage is denied. Analytics data is not combined with the details you send through the contact form.</p>
+      <p>Analytics records are kept for 14 months and then deleted automatically. Google processes this data on my behalf under <a href="https://policies.google.com/privacy">Google's privacy policy</a>; see also <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>.</p>
+      <p>Analytics sets cookies in your browser. The <a href="/cookies">cookie statement</a> lists them.</p>
+
+      <h2 class="h3" id="opt-out">How to opt out</h2>
+      <p>There is no consent banner that blocks the page, so here are three ways to switch analytics off:</p>
+      <ul>
+        <li>Use the "Opt out of analytics" button below or in the footer of any page. It stops analytics in this browser and removes the analytics cookies.</li>
+        <li>Turn on <a href="https://globalprivacycontrol.org/">Global Privacy Control</a> in your browser or with a privacy extension. When this site sees that signal, it does not load Google Analytics at all.</li>
+        <li>Install Google's <a href="https://tools.google.com/dlpage/gaoptout">Analytics opt-out browser add-on</a>, or block scripts from googletagmanager.com.</li>
+      </ul>
+      <p><button type="button" class="footer-optout legal-optout" data-analytics-toggle>Opt out of analytics</button> <span data-analytics-status role="status" aria-live="polite"></span></p>
+
       <h2 class="h3">Cookies and storage</h2>
-      <p>This site sets no cookies and writes nothing to browser storage. See the <a href="/cookies">cookie statement</a>.</p>
+      <p>Analytics sets the cookies <code>_ga</code> and <code>_ga_*</code> on this site. If you opt out with the button, the site stores one small entry named <code>cgc-analytics-optout</code> in your browser's local storage so it can remember your choice. The menu stores nothing. See the <a href="/cookies">cookie statement</a>.</p>
 
       <h2 class="h3">Updates and contact</h2>
-      <p>I will update this statement before adding other data collection. Updated December 3, 2026.</p>
+      <p>I will update this statement before adding other data collection. Updated December 5, 2026.</p>
       <p>CGC Ventures Holdings LLC, trading as CGC Labs.<br>McCook, Nebraska.<br><a href="mailto:christian.g.callahan@cgclabs.org">christian.g.callahan@cgclabs.org</a><br><a href="tel:+15163660716">(516) 366-0716</a></p>
     </div></div></section>
 </main>
@@ -191,12 +206,13 @@
       </nav>
     </div>
     <div class="footer-fine">
-      <span>&copy; <span data-year>2026</span> CGC Ventures Holdings LLC. McCook, Nebraska.</span>
-      <span><a href="/privacy">Privacy</a> &middot; <a href="/cookies">Cookies</a></span>
+      <span>&copy; <span data-year>2026</span> CGC Ventures Holdings LLC. McCook, Nebraska.<br>This site uses analytics to understand traffic and improve search visibility. <a href="/privacy#analytics">Details</a>.</span>
+      <span><a href="/privacy">Privacy</a> &middot; <a href="/cookies">Cookies</a> &middot; <button type="button" class="footer-optout" data-analytics-toggle>Opt out of analytics</button></span>
     </div>
   </div>
 </footer>
 
-<script src="assets/site.js?v=20261204-blog-1"></script>
+<script src="assets/analytics.js?v=20261205-ga-1"></script>
+<script src="assets/site.js?v=20261205-ga-1"></script>
 </body>
 </html>
