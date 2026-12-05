@@ -7,7 +7,7 @@ import { runInNewContext } from "node:vm";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const source = readFileSync(resolve(root, "assets/site.js"), "utf8");
-const pages = ["index.html", "data-engineering.html", "analytics.html", "website.html", "contact.html", "privacy.html", "cookies.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html", "blog/index.html", "blog/what-is-a-kpi-in-healthcare.html"];
+const pages = ["index.html", "data-engineering.html", "analytics.html", "website.html", "contact.html", "privacy.html", "cookies.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html", "blog/index.html", "blog/what-is-a-kpi-in-healthcare.html", "blog/how-to-hire-a-data-engineer.html"];
 
 // Drawer and clipboard UI behavior are modeled. Live browser checks must also
 // verify layout, native Tab order, actual inert behavior, and clipboard permission.
