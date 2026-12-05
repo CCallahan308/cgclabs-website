@@ -2,6 +2,7 @@
    - Not loaded at all when the browser sends Global Privacy Control.
    - Not loaded when the visitor used the footer opt-out (stored as cgc-analytics-optout in local storage).
    - Google signals and ad personalization are off; ad storage is denied.
+   - Only runs on cgclabs.org, so previews and local copies send nothing.
    - Fires generate_lead when someone clicks a Calendly link. */
 (function () {
   "use strict";
@@ -34,7 +35,9 @@
 
   var gpc = window.navigator && window.navigator.globalPrivacyControl === true;
   var optedOut = readOptOut();
-  var enabled = !gpc && !optedOut;
+  var host = window.location.hostname;
+  var onSite = host === "cgclabs.org" || /\.cgclabs\.org$/.test(host);
+  var enabled = onSite && !gpc && !optedOut;
 
   function setupToggle() {
     var buttons = doc.querySelectorAll("[data-analytics-toggle]");
