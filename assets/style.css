@@ -781,7 +781,7 @@ h4,.h4 {
   font-size:15px;
   max-width:550px;
 }
-.deliverable p a,.split-note a,.legal-copy p a {
+.deliverable p a,.split-note a,.legal-copy p a,.legal-copy li a {
   text-decoration:underline;
   text-underline-offset:3px;
 }
@@ -963,9 +963,28 @@ h4,.h4 {
 .legal-copy h2:first-child {
   margin-top:0;
 }
-.legal-copy p {
+.legal-copy p,
+.legal-copy li {
   font-size:16px;
   color:var(--muted);
+}
+.legal-copy ul {
+  list-style:disc;
+  margin:0 0 16px;
+  padding-left:22px;
+}
+.legal-copy li {
+  margin-bottom:8px;
+}
+.legal-copy code {
+  font-size:14px;
+  color:var(--ink);
+}
+.legal-optout {
+  color:var(--ink);
+  font-weight:600;
+  min-height:44px;
+  margin-right:12px;
 }
 .footer {
   padding:48px 0 24px;
@@ -1033,6 +1052,25 @@ h4,.h4 {
   display:inline-block;
   min-height:44px;
   padding-top:0;
+}
+.footer-optout {
+  display:inline-block;
+  min-height:44px;
+  padding:0;
+  border:0;
+  background:none;
+  color:inherit;
+  font:inherit;
+  text-decoration:underline;
+  cursor:pointer;
+}
+.footer-optout:disabled {
+  cursor:default;
+  text-decoration:none;
+}
+.footer-optout:focus-visible {
+  outline:2px solid var(--ink);
+  outline-offset:2px;
 }
 .footer-wordmark {
   font-family:var(--display);
@@ -1545,7 +1583,8 @@ h4,.h4 {
   .footer-fine>span+span {
     margin-top:12px;
   }
-  .footer-fine a {
+  .footer-fine a,
+  .footer-fine .footer-optout {
     padding:8px 0;
   }
   .footer-wordmark {
