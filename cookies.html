@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cookie Policy | CGC Labs</title>
-<meta name="description" content="CGC Labs sets no cookies and uses no browser storage. Details on hosting requests, Fontshare, and contacting the practice.">
+<meta name="description" content="The analytics cookies CGC Labs uses (_ga and _ga_*), how long they last, and how to opt out, including with Global Privacy Control.">
 <link rel="canonical" href="https://cgclabs.org/cookies">
 <meta property="og:title" content="Cookie Policy | CGC Labs">
-<meta property="og:description" content="CGC Labs sets no cookies and uses no browser storage. Details on hosting requests, Fontshare, and contacting the practice.">
+<meta property="og:description" content="The analytics cookies CGC Labs uses (_ga and _ga_*), how long they last, and how to opt out, including with Global Privacy Control.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cgclabs.org/cookies">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261022-2">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800&amp;display=swap">
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&amp;display=swap">
-<link rel="stylesheet" href="assets/style.css?v=20261204-blog-1">
+<link rel="stylesheet" href="assets/style.css?v=20261205-ga-1">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:site_name" content="CGC Labs">
 <script type="application/ld+json">
@@ -58,7 +58,7 @@
       "@id": "https://cgclabs.org/cookies#webpage",
       "name": "Cookie Policy | CGC Labs",
       "url": "https://cgclabs.org/cookies",
-      "description": "CGC Labs sets no cookies and uses no browser storage. Details on hosting requests, Fontshare, and contacting the practice.",
+      "description": "The analytics cookies CGC Labs uses (_ga and _ga_*), how long they last, and how to opt out, including with Global Privacy Control.",
       "isPartOf": {
         "@id": "https://cgclabs.org/#website"
       },
@@ -140,16 +140,28 @@
 </aside>
 
 <main id="main">
-  <section class="legal-hero"><div class="container"><span class="eyebrow">CGC Labs / Legal</span><h1>Cookies.</h1><p class="lead">This site sets no cookies and runs no analytics or advertising trackers.</p></div></section>
-  <section class="legal-section"><div class="container legal-layout"><span class="eyebrow">Updated December 3, 2026</span><div class="legal-copy"><h2 class="h3">Browser storage</h2>
-      <p>Nothing is written to local storage, session storage, or IndexedDB. The menu stores nothing.</p>
+  <section class="legal-hero"><div class="container"><span class="eyebrow">CGC Labs / Legal</span><h1>Cookies.</h1><p class="lead">This site sets two analytics cookies so some visits are tracked and logged to understand traffic and improve search visibility. You can opt out.</p></div></section>
+  <section class="legal-section"><div class="container legal-layout"><span class="eyebrow">Updated December 5, 2026</span><div class="legal-copy"><h2 class="h3">Analytics cookies</h2>
+      <p>This site uses Google Analytics 4 to understand site traffic and improve search visibility. It sets these first-party cookies in your browser:</p>
+      <ul>
+        <li><code>_ga</code>: distinguishes one browser from another so visits and returning visits can be counted. Expires after up to two years.</li>
+        <li><code>_ga_*</code> (the name ends with the analytics property ID): keeps the state of the current session. Expires after up to two years.</li>
+      </ul>
+      <p>Cookie lifetime and data retention are different. Analytics records tied to these cookies are kept for 14 months and then deleted automatically. Google signals and ad personalization are turned off, and ad storage is denied, so these cookies are not used for advertising.</p>
+
+      <h2 class="h3">How to opt out</h2>
+      <p>Use the button below or the "Opt out of analytics" button in the footer of any page. It stops analytics in this browser and removes the analytics cookies. You can also turn on <a href="https://globalprivacycontrol.org/">Global Privacy Control</a> in your browser or a privacy extension; when this site sees that signal, it does not load Google Analytics at all. Google also offers an <a href="https://tools.google.com/dlpage/gaoptout">opt-out browser add-on</a>.</p>
+      <p><button type="button" class="footer-optout legal-optout" data-analytics-toggle>Opt out of analytics</button> <span data-analytics-status role="status" aria-live="polite"></span></p>
+
+      <h2 class="h3">Browser storage</h2>
+      <p>If you opt out, the site stores one small entry named <code>cgc-analytics-optout</code> in local storage to remember that choice. Nothing else is written to local storage, session storage, or IndexedDB. The menu stores nothing.</p>
 
       <h2 class="h3">Third parties</h2>
-      <p>Vercel processes requests to host and protect the site. Fontshare delivers typefaces. These requests do not set cookies through this site.</p>
-      <p>If you submit the project brief, your browser sends the answers to FormSubmit, which emails them to me. FormSubmit may set cookies on its own domain. Booking a call opens Calendly in a new tab; Calendly may set cookies there. This site still sets none.</p>
+      <p>Vercel processes requests to host and protect the site. Fontshare delivers typefaces. These requests do not set cookies through this site. Google receives analytics data as described in the <a href="/privacy#analytics">privacy statement</a>.</p>
+      <p>If you submit the project brief, your browser sends the answers to FormSubmit, which emails them to me. FormSubmit may set cookies on its own domain. Booking a call opens Calendly in a new tab; Calendly may set cookies there. Apart from the analytics cookies above, this site sets none.</p>
 
       <h2 class="h3">Updates and contact</h2>
-      <p>I will update this statement before adding cookies. Updated December 3, 2026.</p>
+      <p>I will update this statement before adding other cookies. Updated December 5, 2026.</p>
       <p><a href="mailto:christian.g.callahan@cgclabs.org">christian.g.callahan@cgclabs.org</a></p>
     </div></div></section>
 </main>
@@ -185,12 +197,13 @@
       </nav>
     </div>
     <div class="footer-fine">
-      <span>&copy; <span data-year>2026</span> CGC Ventures Holdings LLC. McCook, Nebraska.</span>
-      <span><a href="/privacy">Privacy</a> &middot; <a href="/cookies">Cookies</a></span>
+      <span>&copy; <span data-year>2026</span> CGC Ventures Holdings LLC. McCook, Nebraska.<br>This site uses analytics to understand traffic and improve search visibility. <a href="/privacy#analytics">Details</a>.</span>
+      <span><a href="/privacy">Privacy</a> &middot; <a href="/cookies">Cookies</a> &middot; <button type="button" class="footer-optout" data-analytics-toggle>Opt out of analytics</button></span>
     </div>
   </div>
 </footer>
 
-<script src="assets/site.js?v=20261204-blog-1"></script>
+<script src="assets/analytics.js?v=20261205-ga-1"></script>
+<script src="assets/site.js?v=20261205-ga-1"></script>
 </body>
 </html>
