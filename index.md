@@ -84,7 +84,7 @@ You receive the code, source mappings, field definitions, and instructions to ru
 
 ### Christian Callahan. Your engineer.
 
-I run CGC Labs and handle the build and documentation. You work directly with me from scope through handoff.
+I run CGC Labs and handle the build and documentation. You work directly with me from scope through handoff. [More about me.](https://cgclabs.org/about)
 
 ## Where is your data stuck?
 

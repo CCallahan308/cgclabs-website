@@ -16,6 +16,7 @@ const pages = new Map([
   ["healthcare-data-engineering.html", "/healthcare-data-engineering"],
   ["rural-hospital-analytics.html", "/rural-hospital-analytics"],
   ["website.html", "/website"],
+  ["about.html", "/about"],
   ["contact.html", "/contact"],
   ["privacy.html", "/privacy"],
   ["cookies.html", "/cookies"],
@@ -53,7 +54,7 @@ for (const [file, path] of pages) {
     assert.match(html, /<meta name="description" content="[^"]+"/);
     assert.equal([...html.matchAll(/<h1\b/g)].length, 1);
     assert.doesNotMatch(html, /<meta[^>]+(?:noindex|nofollow)/i);
-    const page = schema(file)["@graph"]?.find((node) => node["@type"] === "WebPage");
+    const page = schema(file)["@graph"]?.find((node) => node["@type"] === "WebPage" || node["@type"] === "AboutPage");
     assert.ok(page, `${file}: WebPage structured data missing`);
     const organization = schema(file)["@graph"].find((node) => node["@type"] === "Organization");
     assert.equal(organization?.email, "christian.g.callahan@cgclabs.org", `${file}: organization contact email is stale`);
@@ -112,6 +113,12 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
       for (const [price] of visibleText(read(file)).matchAll(/\$\s*[\d,]+/g)) {
         assert.match(price, allowed, `${file}: unexpected price ${price}`);
       }
+      continue;
+    }
+    if (file === "about.html") {
+      // The About page states the prior-role figures as "$150K" and "$10K-per-year" and carries no other prices.
+      const prices = [...visibleText(read(file)).matchAll(/\$\s*\d[\d,]*K?/g)].map(([price]) => price);
+      assert.deepEqual(prices.sort(), ["$10K", "$150K"], `${file}: unexpected price`);
       continue;
     }
     if (!pricePages.has(file)) assert.doesNotMatch(visibleText(read(file)), /\$\s*\d/, `${file}: price outside analytics`);
@@ -339,5 +346,30 @@ test("Wyoming virtual office address is absent from public pages and model files
   for (const file of files) {
     const body = read(file);
     assert.doesNotMatch(body, /Gould|Sheridan|82801|\bWY\b|Wyoming/i, `${file}: Wyoming virtual office address remains`);
+  }
+});
+
+test("every public page has a 1200x630 link preview image under 200 KB and complete social tags", () => {
+  const slugs = new Set();
+  for (const [file, path] of pages) {
+    const html = read(file);
+    const og = (name) => html.match(new RegExp(`<meta property="og:${name}" content="([^"]+)"`))?.[1];
+    const tw = (name) => html.match(new RegExp(`<meta name="twitter:${name}" content="([^"]+)"`))?.[1];
+    const image = og("image");
+    assert.match(image ?? "", /^https:\/\/cgclabs\.org\/og\/[a-z0-9-]+\.png$/, `${file}: og:image must be an absolute https URL under /og/`);
+    assert.ok(!slugs.has(image), `${file}: og:image is shared with another page`);
+    slugs.add(image);
+    const local = resolve(root, image.replace(origin + "/", ""));
+    assert.ok(existsSync(local), `${file}: ${image} is missing`);
+    const bytes = readFileSync(local);
+    assert.equal(bytes.readUInt32BE(16), 1200, `${file}: image width`);
+    assert.equal(bytes.readUInt32BE(20), 630, `${file}: image height`);
+    assert.ok(bytes.length < 200 * 1024, `${file}: image is ${bytes.length} bytes`);
+    assert.equal(og("image:width"), "1200");
+    assert.equal(og("image:height"), "630");
+    assert.ok(og("image:alt"), `${file}: og:image:alt missing`);
+    assert.ok(og("title") && og("description") && og("type") && og("url"), `${file}: core og tags missing`);
+    assert.equal(tw("card"), "summary_large_image", `${file}: twitter:card`);
+    assert.equal(tw("image"), image, `${file}: twitter:image`);
   }
 });
