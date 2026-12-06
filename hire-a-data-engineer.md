@@ -6,7 +6,7 @@ url: https://cgclabs.org/hire-a-data-engineer
 
 # Hire a data engineer. Keep what I build.
 
-I am an independent contract data engineer, sometimes called a freelance data engineer or a data engineering consultant. I build the pipeline, check the data, and hand over the code and a runbook.
+I work as a freelance and independent data engineer through CGC Labs. I build the pipeline, check the data, and hand over the code and a runbook.
 
 [Book a 20-min call](https://calendly.com/christiangcallahan-cgclabs/20min) See what you receive
 

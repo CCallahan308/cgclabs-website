@@ -34,6 +34,10 @@ I build scheduled data loads for reporting or agreed dataset requirements. Failu
 
 You receive the code, field mappings, quality rules, and a runbook. Your team can follow the steps to run and maintain the pipeline.
 
+### Hire a freelance data engineer.
+
+I work as a freelance, independent data engineer through CGC Labs. The [hire a freelance data engineer](https://cgclabs.org/hire-a-data-engineer) page covers how an engagement runs, what you receive, and how we agree on scope and price first.
+
 ## Experience behind the work.
 
 In my prior BI role at a rural Critical Access Hospital in the Midwestern US, I owned the pipeline layer. I also handled BI-side work on the Veradigm to Paragon migration alongside Altera.

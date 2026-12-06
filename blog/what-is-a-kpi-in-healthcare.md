@@ -19,7 +19,7 @@ By Christian Callahan December 3, 2026 7 min read
 5. Where CGC Labs and MeasureMap fit
 6. Frequently asked questions
 
-I've sat through plenty of meetings where every number on the slide got called a KPI. At a community hospital I worked at, I finally asked the question out loud: "Okay, which of these are actually our KPIs?" Blank stares.
+I've sat through plenty of meetings where every number on the slide got called a KPI. Nursing KPIs get the same treatment: falls, pressure injuries, nurse staffing hours per patient day, turnover. Each one matters. That does not make each one a KPI. At a community hospital I worked at, I finally asked the question out loud: "Okay, which of these are actually our KPIs?" Blank stares.
 
 It shouldn't have been a hard question. We'd already done the heavy lifting. An outside vendor had built 30+ dashboards for us, each with three to five measures, at a cost of $150K plus a $10K-per-year license. In my first year, I improved on that work and [built replacements in-house in Tableau](https://cgclabs.org/analytics), which replaced the vendor build and its license. We also cut our measure inventory from more than 700 measures down to about 300.
 
