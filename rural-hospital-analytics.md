@@ -22,7 +22,7 @@ A Critical Access Hospital is a small rural hospital with a federal Medicare des
 
 Three problems are common in small teams. Reports are rebuilt by hand each cycle, so one absence stops them. Metrics are defined in someone's head, so two people calculate the same measure two ways. And a vendor implementation can cost far more than the question needed.
 
-The fix is not a bigger tool. It is a metric with a written definition, a pipeline that builds the report the same way every time, and a person who can trace any number back to its source.
+The fix is not a bigger tool. It is a metric with a written definition, a pipeline that builds the report the same way every time, and a person who can trace any number back to its source. I also wrote about [what a KPI is in healthcare, including nursing KPIs](https://cgclabs.org/blog/what-is-a-kpi-in-healthcare), and how to tell a true KPI from the rest of the measure list.
 
 ## Follow the metric back to the data.
 

@@ -36,7 +36,7 @@ I record a [definition, owner, formula, and source for each metric](https://meas
 
 ### Agree how each metric works.
 
-I define the measures with you before building the views. Balanced Scorecard, CRISP-DM, and Parmenter's measure discipline guide the work.
+I define the measures with you before building the views. Balanced Scorecard, CRISP-DM, and Parmenter's measure discipline guide the work. For hospital teams, I wrote about [what a KPI is in healthcare, including nursing KPIs](https://cgclabs.org/blog/what-is-a-kpi-in-healthcare).
 
 ## Results with context.
 

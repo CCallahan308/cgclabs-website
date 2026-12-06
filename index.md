@@ -68,6 +68,10 @@ I build repeatable data loads with quality checks and instructions your team can
 
 [KPI definitions and automated reports for rural and Critical Access Hospitals.](https://cgclabs.org/rural-hospital-analytics)
 
+### What counts as a KPI.
+
+I wrote about [what a KPI is in healthcare, including nursing KPIs](https://cgclabs.org/blog/what-is-a-kpi-in-healthcare), and how to tell a true KPI from the rest of the measure list.
+
 ## Agree on the work. Keep what I build.
 
 ### Scope it.

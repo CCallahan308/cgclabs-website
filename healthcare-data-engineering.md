@@ -44,7 +44,7 @@ I build the automated reporting behind your dashboards, including Tableau Server
 
 ### Metric definitions that hold up
 
-I record a definition, owner, formula, and source for each metric in [MeasureMap](https://measuremap.cgclabs.org/), so two departments stop reporting two versions of one number.
+I record a definition, owner, formula, and source for each metric in [MeasureMap](https://measuremap.cgclabs.org/), so two departments stop reporting two versions of one number. If the question is what belongs on that list, I wrote about [what a KPI is in healthcare, including nursing KPIs](https://cgclabs.org/blog/what-is-a-kpi-in-healthcare).
 
 ## Scope it. Build it. Own it.
 
