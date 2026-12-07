@@ -24,6 +24,7 @@ export const pages = new Map([
   ["cookies.html", { path: "/cookies", md: "cookies.md" }],
   ["blog/index.html", { path: "/blog", md: "blog/index.md" }],
   ["blog/how-to-hire-a-data-engineer.html", { path: "/blog/how-to-hire-a-data-engineer", md: "blog/how-to-hire-a-data-engineer.md" }],
+  ["blog/how-to-cut-a-hospital-measure-list.html", { path: "/blog/how-to-cut-a-hospital-measure-list", md: "blog/how-to-cut-a-hospital-measure-list.md" }],
   ["blog/what-is-a-kpi-in-healthcare.html", { path: "/blog/what-is-a-kpi-in-healthcare", md: "blog/what-is-a-kpi-in-healthcare.md" }],
   ["blog/dont-build-the-hospital-dashboard-first.html", { path: "/blog/dont-build-the-hospital-dashboard-first", md: "blog/dont-build-the-hospital-dashboard-first.md" }],
 ]);
