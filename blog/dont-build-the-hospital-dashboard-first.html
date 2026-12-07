@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Don't Build the Hospital Dashboard First: A Better Healthcare Analytics Process</title>
+<meta name="description" content="Hospital dashboards fail when they start with the screen. A practical healthcare analytics process, based on the public CRISP-DM method, that starts with the decision.">
+<link rel="canonical" href="https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first">
+<meta property="og:title" content="Don't Build the Hospital Dashboard First: A Better Healthcare Analytics Process">
+<meta property="og:description" content="Hospital dashboards fail when they start with the screen. A practical healthcare analytics process, based on the public CRISP-DM method, that starts with the decision.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first">
+<meta property="og:site_name" content="CGC Labs">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://cgclabs.org/og/blog-dont-build-the-hospital-dashboard-first.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CGC Labs: Don't Build the Hospital Dashboard First">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Don't Build the Hospital Dashboard First: A Better Healthcare Analytics Process">
+<meta name="twitter:description" content="Hospital dashboards fail when they start with the screen. A practical healthcare analytics process, based on the public CRISP-DM method, that starts with the decision.">
+<meta name="twitter:image" content="https://cgclabs.org/og/blog-dont-build-the-hospital-dashboard-first.png">
+<meta name="twitter:image:alt" content="CGC Labs: Don't Build the Hospital Dashboard First">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:modified_time" content="2026-12-10">
+<meta property="article:author" content="Christian Callahan">
+<meta property="article:section" content="Healthcare analytics">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261022-2">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800&amp;display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&amp;display=swap">
+<link rel="stylesheet" href="/assets/style.css?v=20261205-ga-1">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cgclabs.org/#organization",
+      "name": "CGC Labs",
+      "legalName": "CGC Ventures Holdings LLC",
+      "url": "https://cgclabs.org/",
+      "email": "christian.g.callahan@cgclabs.org",
+      "telephone": "+1-516-366-0716",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "McCook",
+        "addressRegion": "NE",
+        "addressCountry": "US"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cgclabs.org/assets/logo.png",
+        "width": 314,
+        "height": 160
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cgclabs.org/#website",
+      "name": "CGC Labs",
+      "url": "https://cgclabs.org/",
+      "publisher": {
+        "@id": "https://cgclabs.org/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first#webpage",
+      "name": "Don't Build the Hospital Dashboard First: A Better Healthcare Analytics Process",
+      "url": "https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first",
+      "description": "Hospital dashboards fail when they start with the screen. A practical healthcare analytics process, based on the public CRISP-DM method, that starts with the decision.",
+      "isPartOf": {
+        "@id": "https://cgclabs.org/#website"
+      },
+      "publisher": {
+        "@id": "https://cgclabs.org/#organization"
+      },
+      "inLanguage": "en-US",
+      "mainEntity": {
+        "@id": "https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first#article"
+      },
+      "breadcrumb": {
+        "@id": "https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first#article",
+      "mainEntityOfPage": {
+        "@id": "https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first#webpage"
+      },
+      "headline": "Don't Build the Hospital Dashboard First",
+      "alternativeHeadline": "Don't Build the Hospital Dashboard First: A Better Healthcare Analytics Process",
+      "description": "Hospital dashboards fail when they start with the screen. A practical healthcare analytics process, based on the public CRISP-DM method, that starts with the decision.",
+      "url": "https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "inLanguage": "en-US",
+      "wordCount": 1552,
+      "author": {
+        "@type": "Person",
+        "name": "Christian Callahan"
+      },
+      "publisher": {
+        "@id": "https://cgclabs.org/#organization"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cgclabs.org/og/blog-dont-build-the-hospital-dashboard-first.png",
+        "width": 1200,
+        "height": 630
+      },
+      "isPartOf": {
+        "@id": "https://cgclabs.org/blog#blog"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is CRISP-DM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CRISP-DM is the Cross-Industry Standard Process for Data Mining, a public methodology for analytics projects. It describes six iterative phases: business understanding, data understanding, data preparation, modeling, evaluation, and deployment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a small or rural hospital need a formal analytics process?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A small team benefits from a defined sequence more than a large one, because it has less capacity to absorb rework. The process need not be elaborate. A one-page statement of the decision, a profile of the source data, and written definitions will prevent most of the problems described here."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should the work before the dashboard take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the state of the data and the number of measures involved. The aim is not to delay delivery. It is to make sure that the first version delivered is one that people continue to use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can CGC Labs help with this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. CGC Labs offers a 30-Day Diagnostic for $8,500 that works through a specific business question from definition to delivery, and rural hospital analytics support for KPI definitions and automated reporting. Hourly work starts at $125 per hour."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "CGC Labs",
+          "item": "https://cgclabs.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://cgclabs.org/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Don't Build the Hospital Dashboard First",
+          "item": "https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="text/plain" href="https://cgclabs.org/llms.txt" title="LLM-readable site summary">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="/" aria-label="CGC Labs, home"><img src="/assets/logo.png" width="314" height="160" alt="CGC Labs"></a>
+    <ul class="nav-links">
+      <li><a href="/data-engineering">Data engineering</a></li>
+      <li><a href="/hire-a-data-engineer">Hire a data engineer</a></li>
+      <li><a href="/healthcare-data-engineering">Healthcare</a></li>
+      <li><a href="/rural-hospital-analytics">Rural hospitals</a></li>
+      <li><a href="/analytics">Analytics</a></li>
+      <li><a href="/website">Websites</a></li>
+      <li><a href="/blog" aria-current="page">Insights</a></li>
+      <li><a href="https://measuremap.cgclabs.org/">MeasureMap</a></li>
+    </ul>
+    <a class="btn btn-primary nav-cta" href="https://calendly.com/christiangcallahan-cgclabs/20min" target="_blank" rel="noopener noreferrer">Book a 20-min call</a>
+    <button class="hamburger" aria-expanded="false" aria-controls="drawer" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-label="Menu" inert aria-hidden="true">
+  <div class="drawer-head">
+    <a class="logo" href="/"><img src="/assets/logo.png" width="314" height="160" alt="CGC Labs"></a>
+    <button class="drawer-close" aria-label="Close menu">&times;</button>
+  </div>
+  <ul class="drawer-links">
+    <li><a href="/data-engineering">Data engineering</a></li>
+    <li><a href="/hire-a-data-engineer">Hire a data engineer</a></li>
+    <li><a href="/healthcare-data-engineering">Healthcare</a></li>
+    <li><a href="/rural-hospital-analytics">Rural hospitals</a></li>
+    <li><a href="/analytics">Analytics</a></li>
+    <li><a href="/website">Websites</a></li>
+    <li><a href="/blog" aria-current="page">Insights</a></li>
+    <li><a href="https://measuremap.cgclabs.org/">MeasureMap</a></li>
+  </ul>
+    <div class="drawer-cta">
+    <a class="btn btn-primary" href="https://calendly.com/christiangcallahan-cgclabs/20min" target="_blank" rel="noopener noreferrer">Book a 20-min call</a>
+    <a class="btn btn-text" href="/contact">Send a project brief</a>
+    <p class="drawer-note">Independent data engineering.<br>For organizations of every size.</p>
+  </div>
+</aside>
+
+<main id="main">
+  <section class="post-hero">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">CGC Labs</a><span aria-hidden="true">/</span><a href="/blog">Insights</a></nav>
+      <span class="eyebrow">Healthcare analytics</span>
+      <h1>Don't Build the Hospital Dashboard First</h1>
+      <p class="post-meta"><span>By <span class="post-author">Christian Callahan</span></span>
+<span aria-hidden="true" class="post-dot"></span>
+<time datetime="2026-12-10">December 10, 2026</time>
+<span aria-hidden="true" class="post-dot"></span>
+<span>8 min read</span></p>
+    </div>
+  </section>
+  <section class="post-section">
+    <div class="container post-layout">
+      <aside class="post-toc" aria-label="On this page">
+        <h2 class="post-toc-title">On this page</h2>
+        <ol>
+          <li><a href="#why-dashboard-first-projects-stall">Why dashboard-first projects stall</a></li>
+          <li><a href="#a-process-that-already-exists">A process that already exists</a></li>
+          <li><a href="#start-with-the-decision">Start with the decision</a></li>
+          <li><a href="#understand-the-data-before-you-promise-anything">Understand the data before you promise anything</a></li>
+          <li><a href="#preparation-is-most-of-the-work">Preparation is most of the work</a></li>
+          <li><a href="#analysis-then-a-test-against-the-original-question">Analysis, then a test against the original question</a></li>
+          <li><a href="#deployment-means-someone-owns-it">Deployment means someone owns it</a></li>
+          <li><a href="#a-short-checklist-before-anyone-opens-tableau">A short checklist before anyone opens Tableau</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+        </ol>
+      </aside>
+      <article class="post-body">
+<p>A request arrives in nearly every hospital analytics department in the same form: we need a dashboard for this. The request is reasonable. Leaders want to see what is happening, and a dashboard is the most familiar way to see anything. The difficulty is that the dashboard is usually the last thing that should be built, and in many projects it is the first.</p>
+<p>When the screen comes first, the project inherits every question nobody asked. Which patients count? Which system is the source of record? Who acts when the number moves? Those questions do not disappear. They surface later, in a meeting where two departments bring two versions of the same figure, and the dashboard loses credibility it rarely recovers.</p>
+<h2 id="why-dashboard-first-projects-stall">Why dashboard-first projects stall</h2>
+<p>A dashboard is a container. It displays whatever logic sits underneath it, and it displays that logic persuasively, which is precisely the risk. A chart built on an unsettled definition looks exactly as authoritative as one built on a settled definition.</p>
+<p>Dashboard-first projects tend to stall in a recognizable pattern. The first version is delivered quickly and reviewed with enthusiasm. Then a manager notices that a count does not match the figure she reports to a payer. A second filter is added, then a third. The requester asks for one more view. After a few months the dashboard contains a dozen tabs, and the people it was built for have returned to the spreadsheet they trust.</p>
+<p>None of this reflects a lack of skill in building visualizations. It reflects a sequence problem.</p>
+<aside class="pullquote" aria-hidden="true"><p>It reflects a sequence problem.</p></aside>
+<h2 id="a-process-that-already-exists">A process that already exists</h2>
+<p>Analytics teams do not need to invent a sequence. The Cross-Industry Standard Process for Data Mining, usually shortened to CRISP-DM, was developed in the late 1990s and remains one of the most widely used outlines for analytics work. Its six phases are business understanding, data understanding, data preparation, modeling, evaluation, and deployment. The phases are iterative: findings in a later phase routinely send a team back to an earlier one.</p>
+<p>The method was written for data mining, but its logic applies to almost any hospital analytics request. Read in plain terms, it says that a project should clarify the question, inspect the data, prepare the data, analyze it, confirm that the analysis answers the question, and only then put the result in front of the people who will use it. A dashboard belongs to that final phase. It is a delivery mechanism, not a starting point.</p>
+<p>What follows is how I apply that public process to hospital work, in my own terms.</p>
+<h2 id="start-with-the-decision">Start with the decision</h2>
+<p>The most useful opening question is not what the dashboard should show. It is what decision the work should inform, who makes that decision, and how often.</p>
+<p>A request such as "a length-of-stay dashboard" becomes far more tractable once it is restated as a decision. Perhaps a nursing director needs to know each morning which units have patients who are medically ready for discharge but still occupy a bed. That framing settles a great deal immediately. The audience is one role. The cadence is daily. The relevant population is current inpatients, not a twelve-month history. The action is a specific conversation with case management.</p>
+<p>It also exposes requests that are not decisions at all. Some measures exist because a regulator or payer requires them. Those measures should be reported accurately and on time, but they rarely need an interactive dashboard built around them. Separating required reporting from management information at this stage prevents much of the clutter that accumulates later. I wrote about that distinction in more depth in <a href="/blog/what-is-a-kpi-in-healthcare">Everyone Says KPI. Few Can Define One.</a></p>
+<p>Before moving on, the team should be able to write a single sentence: this work will help this person decide this thing at this frequency. If that sentence cannot be written, the project is not ready for data work.</p>
+<h2 id="understand-the-data-before-you-promise-anything">Understand the data before you promise anything</h2>
+<p>The second phase is an inspection, not a build. Where does each required field originate? Is a discharge time recorded when the order is written, when the patient leaves, or when someone remembers to enter it? Does the electronic health record agree with the financial system on how an observation stay is classified?</p>
+<p>Hospitals rarely have a single clean source. Clinical, financial, and staffing data usually live in different systems, maintained by different teams, refreshed on different schedules. A short profiling exercise, examining row counts, missing values, date ranges, and obvious inconsistencies, will reveal most of the obstacles that would otherwise appear after launch.</p>
+<p>This is also the moment to state constraints honestly. If a field is entered inconsistently, the measure built on it will be inconsistent, and no visualization will correct that. It is better for leaders to hear this in week two than to discover it in month four.</p>
+<h2 id="preparation-is-most-of-the-work">Preparation is most of the work</h2>
+<p>Data preparation is the least visible phase and usually the longest. It includes joining sources, resolving identifiers, applying inclusion and exclusion rules, handling late or corrected records, and documenting each decision.</p>
+<p>The documentation matters as much as the code. Every measure should carry a written definition: the numerator, the denominator, the exclusions, the source, the refresh schedule, and a named owner. When that definition is written down and agreed, disputes about the number become disputes about the definition, which are far easier to resolve. A <a href="https://measuremap.cgclabs.org/kpi-data-dictionary">KPI data dictionary</a> is one practical way to keep those definitions in a single place.</p>
+<h2 id="analysis-then-a-test-against-the-original-question">Analysis, then a test against the original question</h2>
+<p>In CRISP-DM this phase is called modeling. In most hospital work it is simpler than the word suggests: calculations, trends, comparisons, and occasionally a statistical model. The technique should be the simplest one that answers the question stated in the first phase.</p>
+<p>Evaluation then asks whether the result actually answers that question. It is a deliberate checkpoint, and it is often skipped. The team returns to the decision sentence and to the person who owns the decision. Does the output arrive in time to be useful? Does it match what the owner sees on the floor? Would it change what anyone does tomorrow? If the answer is no, the right response is to return to an earlier phase, not to add another chart.</p>
+<h2 id="deployment-means-someone-owns-it">Deployment means someone owns it</h2>
+<p>Only now does the dashboard, report, or alert get built, and by this point it is usually a modest piece of work. The definitions are settled, the data is prepared, and the audience is known. The design follows from the decision: a daily operational view looks very different from a quarterly board summary.</p>
+<p>Deployment also includes the parts that keep the work alive after the analyst moves on. Someone owns the measure. Someone is notified when a load fails. A short runbook explains how the data is refreshed and how a definition is changed. A dashboard without those arrangements tends to decay quietly until nobody trusts it.</p>
+<p>This sequence is also how in-house work can replace expensive vendor builds. In my first year at a community hospital, I rebuilt a vendor's set of more than 30 dashboards in-house in Tableau, replacing a $150K vendor project and a $10K annual license. The visual layer was not the difficult part. Knowing what each dashboard was for, and what each number meant, was.</p>
+<h2 id="a-short-checklist-before-anyone-opens-tableau">A short checklist before anyone opens Tableau</h2>
+<ul class="post-list-bullets">
+<li>Can you name the decision, the person who makes it, and how often it is made?</li>
+<li>Is this management information, or required reporting that only needs to be accurate and on time?</li>
+<li>Do you know the source system for every field, and has someone examined the data itself?</li>
+<li>Does each measure have a written definition and a named owner?</li>
+<li>Has the decision owner confirmed that a draft output would change what they do?</li>
+<li>Is there a plan for refreshes, failures, and definition changes after launch?</li>
+</ul>
+<p>A project that can answer yes to most of these is ready for a dashboard. A project that cannot is ready for a conversation.</p>
+<section class="post-faq" aria-labelledby="faq">
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq-item">
+<h3>What is CRISP-DM?</h3>
+<p>CRISP-DM is the Cross-Industry Standard Process for Data Mining, a public methodology for analytics projects. It describes six iterative phases: business understanding, data understanding, data preparation, modeling, evaluation, and deployment.</p>
+</div>
+<div class="faq-item">
+<h3>Does a small or rural hospital need a formal analytics process?</h3>
+<p>A small team benefits from a defined sequence more than a large one, because it has less capacity to absorb rework. The process need not be elaborate. A one-page statement of the decision, a profile of the source data, and written definitions will prevent most of the problems described here.</p>
+</div>
+<div class="faq-item">
+<h3>How long should the work before the dashboard take?</h3>
+<p>It depends on the state of the data and the number of measures involved. The aim is not to delay delivery. It is to make sure that the first version delivered is one that people continue to use.</p>
+</div>
+<div class="faq-item">
+<h3>Can CGC Labs help with this?</h3>
+<p>Yes. CGC Labs offers a <a href="/analytics">30-Day Diagnostic</a> for $8,500 that works through a specific business question from definition to delivery, and <a href="/rural-hospital-analytics">rural hospital analytics</a> support for KPI definitions and automated reporting. Hourly work starts at $125 per hour.</p>
+</div>
+</section>
+<section class="post-cta" aria-labelledby="where-cgc-labs-fits">
+          <span class="eyebrow">Next step</span>
+          <h2 id="where-cgc-labs-fits">Where CGC Labs fits</h2>
+          <p>If your team has a dashboard request waiting and an unsettled question underneath it, a short conversation is a reasonable first step. <a href="https://calendly.com/christiangcallahan-cgclabs/20min" target="_blank" rel="noopener noreferrer">Book a 20-minute call</a> or <a href="/contact">send a project brief</a>.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://calendly.com/christiangcallahan-cgclabs/20min" target="_blank" rel="noopener noreferrer">Book a 20-minute call <span class="arr" aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn-text" href="/contact">Send a project brief</a>
+          </div>
+        </section>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/" aria-label="CGC Labs, home"><img src="/assets/logo.png" width="314" height="160" alt="CGC Labs"></a>
+        <p class="footer-tag">Data engineering for organizations of every size.</p>
+        <p class="footer-contact"><a href="mailto:christian.g.callahan@cgclabs.org">christian.g.callahan@cgclabs.org</a><br><a href="tel:+15163660716">(516) 366-0716</a><br>Reply within one business day.</p>
+      </div>
+      <nav aria-label="Services">
+        <h2 class="footer-heading">Services</h2>
+        <ul class="footer-links">
+          <li><a href="/data-engineering">Data engineering</a></li>
+          <li><a href="/hire-a-data-engineer">Hire a data engineer</a></li>
+          <li><a href="/healthcare-data-engineering">Healthcare data engineering</a></li>
+          <li><a href="/rural-hospital-analytics">Rural hospital analytics</a></li>
+          <li><a href="/analytics">Business analytics</a></li>
+          <li><a href="/website">Websites</a></li>
+          <li><a href="https://measuremap.cgclabs.org/">MeasureMap</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="About">
+        <h2 class="footer-heading">About</h2>
+        <ul class="footer-links">
+          <li><a href="/#method">How I work</a></li>
+          <li><a href="/about">About Christian</a></li>
+          <li><a href="/#operator">Background</a></li>
+          <li><a href="/blog">Insights</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-fine">
+      <span>&copy; <span data-year>2026</span> CGC Ventures Holdings LLC. McCook, Nebraska.<br>This site uses analytics to understand traffic and improve search visibility. <a href="/privacy#analytics">Details</a>.</span>
+      <span><a href="/privacy">Privacy</a> &middot; <a href="/cookies">Cookies</a> &middot; <button type="button" class="footer-optout" data-analytics-toggle>Opt out of analytics</button></span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/analytics.js?v=20261205-ga-1"></script>
+<script src="/assets/site.js?v=20261205-ga-1"></script>
+</body>
+</html>

@@ -27,6 +27,7 @@ Notes: Pricing below is from the live site. Data analytics and data engineering 
 - Full site summary with pricing: https://cgclabs.org/llms-full.txt
 
 ## Insights
+- [Don't Build the Hospital Dashboard First](https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first): Hospital dashboards fail when they start with the screen. A practical healthcare analytics process, based on the public CRISP-DM method, that starts with the decision.
 - [How to Hire a Data Engineer (or a Consultant): What It Costs and What You Should Get](https://cgclabs.org/blog/how-to-hire-a-data-engineer): How to tell whether you need a data engineer or an analyst, how a full-time hire, contractor and consultant differ, what a good engagement delivers, how to scope a first project, and questions to ask before hiring
 - [Everyone Says KPI. Few Can Define One.](https://cgclabs.org/blog/what-is-a-kpi-in-healthcare): What a KPI is in healthcare, how process metrics, result measures, and KPIs differ, and a 10-step way to cut hundreds of measures to a handful
 - [All Insights](https://cgclabs.org/blog)

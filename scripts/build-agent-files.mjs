@@ -25,6 +25,7 @@ export const pages = new Map([
   ["blog/index.html", { path: "/blog", md: "blog/index.md" }],
   ["blog/how-to-hire-a-data-engineer.html", { path: "/blog/how-to-hire-a-data-engineer", md: "blog/how-to-hire-a-data-engineer.md" }],
   ["blog/what-is-a-kpi-in-healthcare.html", { path: "/blog/what-is-a-kpi-in-healthcare", md: "blog/what-is-a-kpi-in-healthcare.md" }],
+  ["blog/dont-build-the-hospital-dashboard-first.html", { path: "/blog/dont-build-the-hospital-dashboard-first", md: "blog/dont-build-the-hospital-dashboard-first.md" }],
 ]);
 const skillsDir = ".well-known/agent-skills";
 const skillDescriptions = {
