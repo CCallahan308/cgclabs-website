@@ -152,7 +152,7 @@ Take these into the first call. If someone can't answer them plainly, that's use
 
 ## Where CGC Labs fits
 
-I'm an independent data engineer, and I run CGC Labs out of McCook, Nebraska. I build the pipelines, move the legacy data, put checks on it, and hand you the dashboards along with the code and a runbook. You work with me, not a team I hand you off to. There's more on the [data engineering](https://cgclabs.org/data-engineering) page, and [rural hospital analytics](https://cgclabs.org/rural-hospital-analytics) covers KPI definitions and recurring reports for smaller hospitals.
+I'm an independent data engineer, and I run CGC Labs. I build the pipelines, move the legacy data, put checks on it, and hand you the dashboards along with the code and a runbook. You work with me, not a team I hand you off to. There's more on the [data engineering](https://cgclabs.org/data-engineering) page, and [rural hospital analytics](https://cgclabs.org/rural-hospital-analytics) covers KPI definitions and recurring reports for smaller hospitals.
 
 I'm not the right person for everything. If you need a full-time hire, a big staffed team, or someone on call around the clock, I'll tell you that on the first call.
 

@@ -1,6 +1,6 @@
 # CGC Labs
 
-> CGC Labs is an independent data engineering and analytics practice run by Christian Callahan. It builds ETL pipelines, migrates legacy data, adds data quality checks, and delivers dashboards, with code and a runbook handed to the client. Background: business intelligence at a rural Critical Access Hospital in the Midwestern US. Based in McCook, Nebraska; serves organizations of every size.
+> CGC Labs is an independent data engineering and analytics practice run by Christian Callahan. It builds ETL pipelines, migrates legacy data, adds data quality checks, and delivers dashboards, with code and a runbook handed to the client. Background: business intelligence at a rural Critical Access Hospital in the Midwestern US. Serves organizations of every size.
 
 Notes: Pricing below is from the live site. Data analytics and data engineering are billed from $125 per hour. Contact: christian.g.callahan@cgclabs.org or (516) 366-0716 (reply within one business day). Book a 20-minute call: https://calendly.com/christiangcallahan-cgclabs/20min. Project brief: https://cgclabs.org/contact.
 

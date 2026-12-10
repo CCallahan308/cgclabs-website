@@ -1,6 +1,6 @@
 ---
 title: "About Christian Callahan | CGC Labs"
-description: "Christian Callahan is a data engineering and analytics consultant in McCook, Nebraska, and the founder of CGC Labs and MeasureMap."
+description: "Christian Callahan is a data engineering and analytics consultant and the founder of CGC Labs and MeasureMap."
 url: https://cgclabs.org/about
 ---
 
@@ -8,7 +8,7 @@ url: https://cgclabs.org/about
 
 # About Christian Callahan.
 
-Data engineering and analytics consultant. Founder of CGC Labs and MeasureMap. McCook, Nebraska.
+Data engineering and analytics consultant. Founder of CGC Labs and MeasureMap.
 
 ## On this page
 
@@ -20,7 +20,7 @@ Data engineering and analytics consultant. Founder of CGC Labs and MeasureMap. M
 
 ## Who I am
 
-I'm Christian Callahan, a data engineering and data analytics consultant based in McCook, Nebraska. I founded CGC Labs to help organizations move their data, agree on what it means, and report it in a way people can check.
+I'm Christian Callahan, a data engineering and data analytics consultant. I founded CGC Labs to help organizations move their data, agree on what it means, and report it in a way people can check.
 
 The practice covers data engineering, analytics and KPI work, and websites and search engine optimization for business clients. I also build [MeasureMap](https://measuremap.cgclabs.org/), a product for defining and documenting KPIs. The thread running through all of it is simple. A number is only useful when someone can say where it came from and what it means.
 
