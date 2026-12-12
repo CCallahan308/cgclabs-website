@@ -10,6 +10,16 @@ Plain-language writing on data engineering, KPI definitions, and analytics for s
 
 -
 
+December 10, 2026 8 min read
+
+## [Don't Build the Hospital Dashboard First](https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first)
+
+Hospital dashboards fail when they start with the screen. A practical healthcare analytics process, based on the public CRISP-DM method, that starts with the decision.
+
+[Read the article](https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first)
+
+-
+
 December 4, 2026 11 min read
 
 ## [How to Hire a Data Engineer (or a Consultant): What It Costs and What You Should Get](https://cgclabs.org/blog/how-to-hire-a-data-engineer)

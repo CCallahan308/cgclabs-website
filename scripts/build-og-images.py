@@ -26,6 +26,7 @@ PAGES = [
     ("blog", "CGC Labs / Insights", "Insights on data engineering, KPIs, and analytics."),
     ("blog-what-is-a-kpi-in-healthcare", "CGC Labs / Insights", "Everyone Says KPI. Few Can Define One."),
     ("blog-how-to-hire-a-data-engineer", "CGC Labs / Insights", "How to Hire a Data Engineer (or a Consultant)"),
+    ("blog-dont-build-the-hospital-dashboard-first", "CGC Labs / Insights", "Don't Build the Hospital Dashboard First"),
     ("privacy", "CGC Labs / Legal", "Privacy."),
     ("cookies", "CGC Labs / Legal", "Cookies."),
 ]
@@ -114,7 +115,10 @@ def main():
     logo = Image.open(ROOT / "assets/logo.png").convert("RGBA")
     with tempfile.TemporaryDirectory() as t:
         fonts = fetch_fonts(Path(t))
+        only = set(sys.argv[1:])
         for slug, eyebrow, title in PAGES:
+            if only and slug not in only:
+                continue
             out, n = render(fonts, logo, slug, eyebrow, title)
             print(f"wrote {out.relative_to(ROOT)} ({out.stat().st_size // 1024} KB, {n} title lines)")
 
