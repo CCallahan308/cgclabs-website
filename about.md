@@ -1,6 +1,6 @@
 ---
 title: "About Christian Callahan | CGC Labs"
-description: "Christian Callahan is a data engineering and analytics consultant in McCook, Nebraska, and the founder of CGC Labs and MeasureMap."
+description: "Christian Callahan is a data engineering and analytics consultant and the founder of CGC Labs and MeasureMap."
 url: https://cgclabs.org/about
 ---
 
@@ -8,7 +8,7 @@ url: https://cgclabs.org/about
 
 # About Christian Callahan.
 
-Data engineering and analytics consultant. Founder of CGC Labs and MeasureMap. McCook, Nebraska.
+Data engineering and analytics consultant. Founder of CGC Labs and MeasureMap.
 
 ## On this page
 
@@ -20,13 +20,13 @@ Data engineering and analytics consultant. Founder of CGC Labs and MeasureMap. M
 
 ## Who I am
 
-I'm Christian Callahan, a data engineering and data analytics consultant based in McCook, Nebraska. I founded CGC Labs to help organizations move their data, agree on what it means, and report it in a way people can check.
+I'm Christian Callahan, a data engineering and data analytics consultant. I founded CGC Labs to help organizations move their data, agree on what it means, and report it in a way people can check.
 
 The practice covers data engineering, analytics and KPI work, and websites and search engine optimization for business clients. I also build [MeasureMap](https://measuremap.cgclabs.org/), a product for defining and documenting KPIs. The thread running through all of it is simple. A number is only useful when someone can say where it came from and what it means.
 
 ## Where I learned it
 
-Most of what I know about analytics, I learned working in an analytics role at a rural community hospital in the Midwest. In my first year there, I built Tableau dashboards in house that replaced an outside vendor's build of more than 30 dashboards, which had cost $150K and carried a $10K-per-year license.
+Most of what I know about analytics, I learned working in an analytics role at a rural hospital in the Midwest. In my first year there, I built Tableau dashboards in house that replaced an outside vendor's build of more than 30 dashboards, which had cost $150K and carried a $10K-per-year license.
 
 Building dashboards turned out to be the easier problem. The organization was tracking more than 700 measures, and few people could say which of them mattered most. I helped cut that set to about 300, and I kept pressing the organization to separate three things that tend to blur together: process metrics, performance or outcome measures, and true KPIs.
 

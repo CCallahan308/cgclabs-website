@@ -104,7 +104,7 @@ def render(fonts, logo, slug, eyebrow, title):
     d.rectangle([72, y + 20, 72 + 131, y + 27], fill=AMBER)
     d.line([72, H - 52 - 46, W - 72, H - 52 - 46], fill=RULE, width=2)
     foot = ImageFont.truetype(str(fonts[("General Sans", 500)]), 25)
-    draw_tracked(d, (72, H - 52 - 30), "Independent data engineering and analytics. McCook, Nebraska.", foot, MUTED, 0)
+    draw_tracked(d, (72, H - 52 - 30), "Independent data engineering and analytics.", foot, MUTED, 0)
     out = ROOT / "og" / f"{slug}.png"
     img.quantize(colors=48, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).save(out, optimize=True)
     return out, len(lines)

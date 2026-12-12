@@ -24,7 +24,7 @@ By Christian Callahan December 4, 2026 11 min read
 
 Somebody in the building says you need a data engineer. Maybe a report came out wrong again. Maybe one person still spends two days every month building it by hand. Maybe you're replacing a system and nobody can tell you whether the numbers will match on the other side. Then you're stuck with the real question: what does that hire even mean, and what should you have when they're done?
 
-I've been on both sides of this. In my first year at a community hospital, I replaced a vendor's 30+ dashboards. That was a $150K project plus a $10K-per-year license. I [built the replacements in-house in Tableau](https://cgclabs.org/analytics). The work got done, and we didn't keep paying for a tool we couldn't change. That's most of what I care about when someone asks me how to hire for this.
+I've been on both sides of this. In my first year at a hospital, I replaced a vendor's 30+ dashboards. That was a $150K project plus a $10K-per-year license. I [built the replacements in-house in Tableau](https://cgclabs.org/analytics). The work got done, and we didn't keep paying for a tool we couldn't change. That's most of what I care about when someone asks me how to hire for this.
 
 ## Do you need a data engineer or a data analyst?
 
@@ -152,7 +152,7 @@ Take these into the first call. If someone can't answer them plainly, that's use
 
 ## Where CGC Labs fits
 
-I'm an independent data engineer, and I run CGC Labs out of McCook, Nebraska. I build the pipelines, move the legacy data, put checks on it, and hand you the dashboards along with the code and a runbook. You work with me, not a team I hand you off to. There's more on the [data engineering](https://cgclabs.org/data-engineering) page, and [rural hospital analytics](https://cgclabs.org/rural-hospital-analytics) covers KPI definitions and recurring reports for smaller hospitals.
+I'm an independent data engineer, and I run CGC Labs. I build the pipelines, move the legacy data, put checks on it, and hand you the dashboards along with the code and a runbook. You work with me, not a team I hand you off to. There's more on the [data engineering](https://cgclabs.org/data-engineering) page, and [rural hospital analytics](https://cgclabs.org/rural-hospital-analytics) covers KPI definitions and recurring reports for smaller hospitals.
 
 I'm not the right person for everything. If you need a full-time hire, a big staffed team, or someone on call around the clock, I'll tell you that on the first call.
 

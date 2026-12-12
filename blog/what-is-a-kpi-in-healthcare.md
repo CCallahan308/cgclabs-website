@@ -19,7 +19,7 @@ By Christian Callahan December 3, 2026 7 min read
 5. Where CGC Labs and MeasureMap fit
 6. Frequently asked questions
 
-I've sat through plenty of meetings where every number on the slide got called a KPI. Nursing KPIs get the same treatment: falls, pressure injuries, nurse staffing hours per patient day, turnover. Each one matters. That does not make each one a KPI. At a community hospital I worked at, I finally asked the question out loud: "Okay, which of these are actually our KPIs?" Blank stares.
+I've sat through plenty of meetings where every number on the slide got called a KPI. Nursing KPIs get the same treatment: falls, pressure injuries, nurse staffing hours per patient day, turnover. Each one matters. That does not make each one a KPI. At a hospital I worked at, I finally asked the question out loud: "Okay, which of these are actually our KPIs?" Blank stares.
 
 It shouldn't have been a hard question. We'd already done the heavy lifting. An outside vendor had built 30+ dashboards for us, each with three to five measures, at a cost of $150K plus a $10K-per-year license. In my first year, I improved on that work and [built replacements in-house in Tableau](https://cgclabs.org/analytics), which replaced the vendor build and its license. We also cut our measure inventory from more than 700 measures down to about 300.
 
@@ -106,7 +106,7 @@ Here's how I'd run it today, knowing what I know now and borrowing from Parmente
 
 ## Where CGC Labs and MeasureMap fit
 
-This is what I do now. At CGC Labs, I help rural and community hospitals sort out their measures and build the data pipelines and dashboards behind them. I built MeasureMap because the definition step is where everything stalls. It's one place to document each measure, its tier, its owner, and how it's calculated, so you have the "what's a KPI here?" argument once instead of every quarter.
+This is what I do now. At CGC Labs, I help rural hospitals sort out their measures and build the data pipelines and dashboards behind them. I built MeasureMap because the definition step is where everything stalls. It's one place to document each measure, its tier, its owner, and how it's calculated, so you have the "what's a KPI here?" argument once instead of every quarter.
 
 If nobody in your building can name your real KPIs, you're in good company. Start with definitions. You can see how I work with smaller hospitals at [CGC Labs rural hospital analytics](https://cgclabs.org/rural-hospital-analytics), or check out how MeasureMap handles measure definitions at [MeasureMap KPI definitions](https://measuremap.cgclabs.org/kpi-definitions). Happy to talk through your own list, too.
 

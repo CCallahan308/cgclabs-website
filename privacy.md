@@ -49,6 +49,5 @@ Analytics sets the cookies _ga and _ga_* on this site. If you opt out with the b
 I will update this statement before adding other data collection. Updated December 5, 2026.
 
 CGC Ventures Holdings LLC, trading as CGC Labs.
-McCook, Nebraska.
 [christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)
 [(516) 366-0716](tel:+15163660716)

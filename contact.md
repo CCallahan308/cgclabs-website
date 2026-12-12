@@ -10,7 +10,7 @@ Book a 20-minute call, or send a short brief. I'll reply within one business day
 
 [Book a 20-min call](https://calendly.com/christiangcallahan-cgclabs/20min) Send a project brief
 
-Based in McCook, Nebraska. I work with teams across the United States.
+I work with teams across the United States.
 
 [christian.g.callahan@cgclabs.org](mailto:christian.g.callahan@cgclabs.org)
 
