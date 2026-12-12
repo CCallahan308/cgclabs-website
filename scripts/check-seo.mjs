@@ -22,6 +22,7 @@ const pages = new Map([
   ["cookies.html", "/cookies"],
   ["blog/index.html", "/blog"],
   ["blog/how-to-hire-a-data-engineer.html", "/blog/how-to-hire-a-data-engineer"],
+  ["blog/how-to-cut-a-hospital-measure-list.html", "/blog/how-to-cut-a-hospital-measure-list"],
   ["blog/what-is-a-kpi-in-healthcare.html", "/blog/what-is-a-kpi-in-healthcare"],
   ["blog/dont-build-the-hospital-dashboard-first.html", "/blog/dont-build-the-hospital-dashboard-first"],
 ]);
@@ -60,9 +61,13 @@ for (const [file, path] of pages) {
     const organization = schema(file)["@graph"].find((node) => node["@type"] === "Organization");
     assert.equal(organization?.email, "christian.g.callahan@cgclabs.org", `${file}: organization contact email is stale`);
     assert.equal(organization?.telephone, "+1-516-366-0716", `${file}: organization telephone is missing`);
-    assert.equal(organization?.address?.addressLocality, "McCook", `${file}: organization locality is missing`);
-    assert.equal(organization?.address?.addressRegion, "NE", `${file}: organization region is missing`);
     assert.equal(organization?.address?.streetAddress, undefined, `${file}: public street address must stay hidden`);
+    if (file === "blog/dont-build-the-hospital-dashboard-first.html" || file === "blog/how-to-cut-a-hospital-measure-list.html") {
+      assert.equal(organization?.address, undefined, `${file}: organization address must stay off this article`);
+    } else {
+      assert.equal(organization?.address?.addressLocality, "McCook", `${file}: organization locality is missing`);
+      assert.equal(organization?.address?.addressRegion, "NE", `${file}: organization region is missing`);
+    }
     assert.equal(page.url, origin + path);
     assert.equal(page.name, decodeEntities(html.match(/<title>([^<]+)<\/title>/)[1]));
     assert.equal(page.description, decodeEntities(html.match(/<meta name="description" content="([^"]+)"/)[1]));
@@ -107,7 +112,7 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
   assert.match(text, /Credited in full against month 1 of a retainer signed within 90 days\./i);
   assert.match(text, /No initiation fee\./i);
   assert.match(text, /One-month initial term, then month-to-month with 30 days notice\./i);
-  const pricePages = new Set(["analytics.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html", "blog/what-is-a-kpi-in-healthcare.html", "blog/how-to-hire-a-data-engineer.html", "blog/dont-build-the-hospital-dashboard-first.html"]);
+  const pricePages = new Set(["analytics.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html", "blog/what-is-a-kpi-in-healthcare.html", "blog/how-to-hire-a-data-engineer.html", "blog/dont-build-the-hospital-dashboard-first.html", "blog/how-to-cut-a-hospital-measure-list.html"]);
   for (const [file] of pages) {
     if (file === "contact.html") {
       const allowed = /^\$\s*(?:8,500|125)\b/;
@@ -132,6 +137,12 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
       // The article states the prior-role figures as "$150K" and "$10K-per-year" and carries no other prices.
       const prices = [...visibleText(read(file)).matchAll(/\$\s*\d[\d,]*K?/g)].map(([price]) => price);
       assert.deepEqual(prices.sort(), ["$10K", "$150K"], `${file}: unexpected price`);
+      continue;
+    }
+    if (file === "blog/how-to-cut-a-hospital-measure-list.html") {
+      // Locked prices only: the $8,500 diagnostic and the $7,500 monthly retainer.
+      const prices = new Set([...visibleText(read(file)).matchAll(/\$\s*\d(?:[\d,]*\d)?K?/g)].map(([price]) => price));
+      assert.deepEqual([...prices].sort(), ["$7,500", "$8,500"], `${file}: unexpected price`);
       continue;
     }
     if (file === "blog/how-to-hire-a-data-engineer.html") {

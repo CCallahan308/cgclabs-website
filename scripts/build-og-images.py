@@ -25,6 +25,7 @@ PAGES = [
     ("rural-hospital-analytics", "CGC Labs / Rural hospitals", "Rural hospital analytics. Metrics you can trace."),
     ("blog", "CGC Labs / Insights", "Insights on data engineering, KPIs, and analytics."),
     ("blog-what-is-a-kpi-in-healthcare", "CGC Labs / Insights", "Everyone Says KPI. Few Can Define One."),
+    ("blog-how-to-cut-a-hospital-measure-list", "CGC Labs / Insights", "How to Cut a Hospital Measure List Without Losing What Matters"),
     ("blog-how-to-hire-a-data-engineer", "CGC Labs / Insights", "How to Hire a Data Engineer (or a Consultant)"),
     ("blog-dont-build-the-hospital-dashboard-first", "CGC Labs / Insights", "Don't Build the Hospital Dashboard First"),
     ("privacy", "CGC Labs / Legal", "Privacy."),

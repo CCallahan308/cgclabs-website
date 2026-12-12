@@ -78,7 +78,7 @@ Only now does the dashboard, report, or alert get built, and by this point it is
 
 Deployment also includes the parts that keep the work alive after the analyst moves on. Someone owns the measure. Someone is notified when a load fails. A short runbook explains how the data is refreshed and how a definition is changed. A dashboard without those arrangements tends to decay quietly until nobody trusts it.
 
-This sequence is also how in-house work can replace expensive vendor builds. In my first year at a community hospital, I rebuilt a vendor's set of more than 30 dashboards in-house in Tableau, replacing a $150K vendor project and a $10K annual license. The visual layer was not the difficult part. Knowing what each dashboard was for, and what each number meant, was.
+This sequence is also how in-house work can replace expensive vendor builds. In my first year at a hospital, I rebuilt a vendor's set of more than 30 dashboards in-house in Tableau, replacing a $150K vendor project and a $10K annual license. The visual layer was not the difficult part. Knowing what each dashboard was for, and what each number meant, was.
 
 ## A short checklist before anyone opens Tableau
 
