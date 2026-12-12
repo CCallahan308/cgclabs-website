@@ -10,6 +10,16 @@ Plain-language writing on data engineering, KPI definitions, and analytics for s
 
 -
 
+December 14, 2026 7 min read
+
+## [How to Cut a Hospital Measure List Without Losing What Matters](https://cgclabs.org/blog/how-to-cut-a-hospital-measure-list)
+
+Most hospitals track far more measures than leaders can use. A practical way to inventory, sort, and retire measures so the ones that remain get attention.
+
+[Read the article](https://cgclabs.org/blog/how-to-cut-a-hospital-measure-list)
+
+-
+
 December 10, 2026 8 min read
 
 ## [Don't Build the Hospital Dashboard First](https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first)
