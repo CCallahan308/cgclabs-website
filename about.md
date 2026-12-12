@@ -26,7 +26,7 @@ The practice covers data engineering, analytics and KPI work, and websites and s
 
 ## Where I learned it
 
-Most of what I know about analytics, I learned working in an analytics role at a rural community hospital in the Midwest. In my first year there, I built Tableau dashboards in house that replaced an outside vendor's build of more than 30 dashboards, which had cost $150K and carried a $10K-per-year license.
+Most of what I know about analytics, I learned working in an analytics role at a rural hospital in the Midwest. In my first year there, I built Tableau dashboards in house that replaced an outside vendor's build of more than 30 dashboards, which had cost $150K and carried a $10K-per-year license.
 
 Building dashboards turned out to be the easier problem. The organization was tracking more than 700 measures, and few people could say which of them mattered most. I helped cut that set to about 300, and I kept pressing the organization to separate three things that tend to blur together: process metrics, performance or outcome measures, and true KPIs.
 

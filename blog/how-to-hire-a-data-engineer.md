@@ -24,7 +24,7 @@ By Christian Callahan December 4, 2026 11 min read
 
 Somebody in the building says you need a data engineer. Maybe a report came out wrong again. Maybe one person still spends two days every month building it by hand. Maybe you're replacing a system and nobody can tell you whether the numbers will match on the other side. Then you're stuck with the real question: what does that hire even mean, and what should you have when they're done?
 
-I've been on both sides of this. In my first year at a community hospital, I replaced a vendor's 30+ dashboards. That was a $150K project plus a $10K-per-year license. I [built the replacements in-house in Tableau](https://cgclabs.org/analytics). The work got done, and we didn't keep paying for a tool we couldn't change. That's most of what I care about when someone asks me how to hire for this.
+I've been on both sides of this. In my first year at a hospital, I replaced a vendor's 30+ dashboards. That was a $150K project plus a $10K-per-year license. I [built the replacements in-house in Tableau](https://cgclabs.org/analytics). The work got done, and we didn't keep paying for a tool we couldn't change. That's most of what I care about when someone asks me how to hire for this.
 
 ## Do you need a data engineer or a data analyst?
 

@@ -1,12 +1,12 @@
 ---
 title: "Insights | CGC Labs"
-description: "Plain-language articles on data engineering, KPI definitions, and analytics for small and mid-size organizations, including rural and community hospitals, by Christian Callahan."
+description: "Plain-language articles on data engineering, KPI definitions, and analytics for small and mid-size organizations, including rural hospitals, by Christian Callahan."
 url: https://cgclabs.org/blog
 ---
 
 # Insights.
 
-Plain-language writing on data engineering, KPI definitions, and analytics for small and mid-size organizations, including rural and community hospitals.
+Plain-language writing on data engineering, KPI definitions, and analytics for small and mid-size organizations, including rural hospitals.
 
 -
 
