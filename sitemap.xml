@@ -38,7 +38,11 @@
   </url>
   <url>
     <loc>https://cgclabs.org/blog</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://cgclabs.org/blog/dont-build-the-hospital-dashboard-first</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://cgclabs.org/blog/how-to-hire-a-data-engineer</loc>

@@ -23,6 +23,7 @@ const pages = new Map([
   ["blog/index.html", "/blog"],
   ["blog/how-to-hire-a-data-engineer.html", "/blog/how-to-hire-a-data-engineer"],
   ["blog/what-is-a-kpi-in-healthcare.html", "/blog/what-is-a-kpi-in-healthcare"],
+  ["blog/dont-build-the-hospital-dashboard-first.html", "/blog/dont-build-the-hospital-dashboard-first"],
 ]);
 const read = (file) => readFileSync(resolve(root, file), "utf8");
 const decodeEntities = (value) => value
@@ -106,7 +107,7 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
   assert.match(text, /Credited in full against month 1 of a retainer signed within 90 days\./i);
   assert.match(text, /No initiation fee\./i);
   assert.match(text, /One-month initial term, then month-to-month with 30 days notice\./i);
-  const pricePages = new Set(["analytics.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html", "blog/what-is-a-kpi-in-healthcare.html", "blog/how-to-hire-a-data-engineer.html"]);
+  const pricePages = new Set(["analytics.html", "hire-a-data-engineer.html", "healthcare-data-engineering.html", "rural-hospital-analytics.html", "blog/what-is-a-kpi-in-healthcare.html", "blog/how-to-hire-a-data-engineer.html", "blog/dont-build-the-hospital-dashboard-first.html"]);
   for (const [file] of pages) {
     if (file === "contact.html") {
       const allowed = /^\$\s*(?:8,500|125)\b/;
@@ -137,6 +138,12 @@ test("analytics retains its diagnostic and retainer prices and payment terms", (
       // The hiring guide states the prior-role figures as "$150K" and "$10K-per-year" and the locked CGC Labs prices, with no other prices.
       const prices = new Set([...visibleText(read(file)).matchAll(/\$\s*\d(?:[\d,]*\d)?K?/g)].map(([price]) => price));
       assert.deepEqual([...prices].sort(), ["$10K", "$125", "$150K", "$7,500", "$8,500"], `${file}: unexpected price`);
+      continue;
+    }
+    if (file === "blog/dont-build-the-hospital-dashboard-first.html") {
+      // Prior-role figures are "$150K" and "$10K". Locked prices are the $8,500 diagnostic and the $125 hourly rate.
+      const prices = new Set([...visibleText(read(file)).matchAll(/\$\s*\d(?:[\d,]*\d)?K?/g)].map(([price]) => price));
+      assert.deepEqual([...prices].sort(), ["$10K", "$125", "$150K", "$8,500"], `${file}: unexpected price`);
       continue;
     }
     for (const [price] of visibleText(read(file)).matchAll(/\$\s*[\d,]+/g)) assert.match(price, allowed, `${file}: unexpected price ${price}`);
