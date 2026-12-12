@@ -20,9 +20,9 @@ By Christian Callahan December 14, 2026 7 min read
 6. Keeping the list short
 7. Frequently asked questions
 
-At a community hospital where I worked, the organization tracked more than 700 measures. We reduced that list to about 300. The reduction was worthwhile, and it was also instructive, because it showed how a measure list grows and why it seldom shrinks without deliberate effort.
+At a hospital where I worked, the organization tracked more than 700 measures. We reduced that list to about 300. The reduction was worthwhile, and it was also instructive, because it showed how a measure list grows and why it seldom shrinks without deliberate effort.
 
-This article describes how I would approach that work today. It is written for quality directors, analysts, and executives at rural and community hospitals who suspect that their own list has grown beyond what anyone can use.
+This article describes how I would approach that work today. It is written for quality directors, analysts, and executives at rural and independent hospitals who suspect that their own list has grown beyond what anyone can use.
 
 ## How a measure list grows
 
